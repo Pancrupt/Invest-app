@@ -1,5 +1,5 @@
 {
- "ts": 1795884271,
+ "ts": 1795899060,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1795884271,
+     "ts": 1795899060,
      "equity": 998.6,
-     "bench_hold": 1012.78,
-     "basket_hold": 1031.28
+     "bench_hold": 1010.58,
+     "basket_hold": 1028.82
     },
     "rules": {
      "log": [],
-     "ts": 1795884271,
+     "ts": 1795899060,
      "equity": 982.28,
-     "bench_hold": 1012.78,
-     "basket_hold": 1031.28
+     "bench_hold": 1010.58,
+     "basket_hold": 1028.82
     }
    }
   },
@@ -27,17 +27,18 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1795884271,
+     "ts": 1795899060,
      "equity": 1003.61,
      "bench_hold": 1012.17,
      "basket_hold": 1018.16
     },
     "rules": {
      "log": [
+      "AAPL: вышел срок удержания (+0.94%)",
       "TSLA: рынок закрыт"
      ],
-     "ts": 1795884271,
-     "equity": 1003.29,
+     "ts": 1795899060,
+     "equity": 1002.83,
      "bench_hold": 1012.17,
      "basket_hold": 1018.16
     }
