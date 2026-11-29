@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1795899060,
- "generated_at_iso": "2026-11-28 20:51 UTC",
+ "generated_at": 1795912997,
+ "generated_at_iso": "2026-11-29 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,25 +248,24 @@
   }
  },
  "news": [
+  "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
+  "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
   "Nvidia's $950 billion comeback hides a 2028 retirement test",
   "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
   "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
   "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
   "4 ETFs I'm Holding for the Next 20 Years -- Even If the Market Crashes",
   "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
-  "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-  "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
-  "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
-  "Does Retailer Deals Change The Bull Case For Meta (META)?",
-  "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
-  "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+  "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
   "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
   "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
   "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?",
-  "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+  "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+  "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
   "Black Friday shoppers send retailers a troubling 82% warning",
   "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-  "Spelling Out Intrinsic Value Using the Alphabet",
+  "Gemini Neon Predicts XRP’s Price for the End of 2027",
+  "Costco's generous return policy has a major catch",
   "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
   "Coinbase Global (COIN) Is Scanning All Production Code With AI",
   "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
@@ -275,9 +274,10 @@
   "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
   "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
   "A New Catalyst for Coinbase?",
-  "Booking vs. Uber: Which Consumer Stock Is a Better Buy for 2027?",
-  "Got $1,400? This 17%-Yielding Dividend Stock Could Pay for Your Netflix Subscription.",
-  "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?"
+  "Chainlink launches 24/7 pricing feeds for tokenized assets",
+  "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
+  "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
+  "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long"
  ],
  "portfolio": {
   "cash": 852.37,
@@ -291,7 +291,7 @@
     "weight_pct": 15.1,
     "stop": 1063.00776,
     "tp": 1130.3968000000002,
-    "held_h": 78.0
+    "held_h": 81.9
    }
   ],
   "max_positions": 3,
