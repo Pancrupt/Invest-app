@@ -1,23 +1,25 @@
 {
- "ts": 1795956176,
+ "ts": 1795956276,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1795956176,
-     "equity": 998.6,
-     "bench_hold": 1002.5,
-     "basket_hold": 1019.55
+     "log": [
+      "купил BCH на $100"
+     ],
+     "ts": 1795956276,
+     "equity": 998.45,
+     "bench_hold": 1002.18,
+     "basket_hold": 1018.53
     },
     "rules": {
      "log": [],
-     "ts": 1795956176,
+     "ts": 1795956276,
      "equity": 982.28,
-     "bench_hold": 1002.5,
-     "basket_hold": 1019.55
+     "bench_hold": 1002.18,
+     "basket_hold": 1018.53
     }
    }
   },
@@ -26,15 +28,19 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1795956176,
+     "log": [
+      "рынок закрыт, заявка ИИ ждёт открытия"
+     ],
+     "ts": 1795956276,
      "equity": 1003.61,
      "bench_hold": 1012.17,
      "basket_hold": 1018.16
     },
     "rules": {
-     "log": [],
-     "ts": 1795956176,
+     "log": [
+      "TSLA: рынок закрыт"
+     ],
+     "ts": 1795956276,
      "equity": 1002.83,
      "bench_hold": 1012.17,
      "basket_hold": 1018.16
