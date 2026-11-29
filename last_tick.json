@@ -1,5 +1,5 @@
 {
- "ts": 1795985021,
+ "ts": 1795985116,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,19 @@
    "books": {
     "ai": {
      "log": [
-      "BCH: тейк-профит (+4.24%)"
+      "купил LTC на $100"
      ],
-     "ts": 1795985021,
-     "equity": 1002.83,
-     "bench_hold": 1025.93,
-     "basket_hold": 1039.41
+     "ts": 1795985116,
+     "equity": 1002.68,
+     "bench_hold": 1025.61,
+     "basket_hold": 1038.94
     },
     "rules": {
      "log": [],
-     "ts": 1795985021,
-     "equity": 982.63,
-     "bench_hold": 1025.93,
-     "basket_hold": 1039.41
+     "ts": 1795985116,
+     "equity": 982.51,
+     "bench_hold": 1025.61,
+     "basket_hold": 1038.94
     }
    }
   },
@@ -31,14 +31,14 @@
      "log": [
       "рынок закрыт, заявка ИИ ждёт открытия"
      ],
-     "ts": 1795985021,
+     "ts": 1795985116,
      "equity": 1003.38,
      "bench_hold": 1012.17,
      "basket_hold": 1018.16
     },
     "rules": {
      "log": [],
-     "ts": 1795985021,
+     "ts": 1795985116,
      "equity": 1002.83,
      "bench_hold": 1012.17,
      "basket_hold": 1018.16
