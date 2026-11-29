@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1795917461,
- "generated_at_iso": "2026-11-29 01:57 UTC",
+ "generated_at": 1795927416,
+ "generated_at_iso": "2026-11-29 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,24 +248,27 @@
   }
  },
  "news": [
+  "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+  "Bill Ackman's Microsoft sale hides a surprising $310 bet",
+  "Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once Told Employees ‘Amazon Will Go Bankrupt.’ Here’s What It Costs a 68-Year-Old With 1,000 Shares to Sell Half",
+  "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
   "Huge Market Rebound Shows Why It Pays to Stay Invested",
   "Nvidia faces a troubling new threat in four countries",
   "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
   "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
-  "Nvidia's $950 billion comeback hides a 2028 retirement test",
-  "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
-  "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
-  "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
+  "CoreWeave Stock Soared Over 20% When Jensen Huang Returned to Nvidia. Why Nvidia’s CEO Matters So Much for CRWV.",
+  "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
   "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
   "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
-  "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-  "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
+  "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
   "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
   "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
+  "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
   "Gemini Neon Predicts XRP’s Price for the End of 2027",
   "Costco's generous return policy has a major catch",
   "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
+  "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
   "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
   "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
   "Coinbase Global (COIN) Is Scanning All Production Code With AI",
@@ -273,11 +276,8 @@
   "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
   "Why Is Advanced Micro Devices (AMD) Powering A New U.S. AI Factory?",
   "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
-  "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
   "Chainlink launches 24/7 pricing feeds for tokenized assets",
-  "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
-  "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
-  "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long"
+  "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake"
  ],
  "portfolio": {
   "cash": 852.37,
@@ -291,7 +291,7 @@
     "weight_pct": 15.1,
     "stop": 1063.00776,
     "tp": 1130.3968000000002,
-    "held_h": 83.1
+    "held_h": 85.9
    }
   ],
   "max_positions": 3,
