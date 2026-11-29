@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1795979263,
- "generated_at_iso": "2026-11-29 19:07 UTC",
+ "generated_at": 1795985021,
+ "generated_at_iso": "2026-11-29 20:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.26,
    "vs_sma200h_pct": -2.71,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 6.51
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 1.1,
    "vs_sma200h_pct": -4.65,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 11.79
   },
   "AAPL": {
@@ -50,21 +50,21 @@
    "rsi14_1h": 46.8,
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": -0.7,
-   "vs_sma200h_pct": -5.23,
+   "vs_sma200h_pct": -5.22,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 13.22
   },
   "NVDA": {
-   "price": 149.600006,
+   "price": 149.610001,
    "ret_1h_pct": 0.17,
    "ret_24h_pct": -11.99,
    "ret_7d_pct": -29.31,
    "rsi14_1h": 43.3,
    "atr1h_pct": 2.61,
-   "vs_sma50h_pct": -0.46,
+   "vs_sma50h_pct": -0.45,
    "vs_sma200h_pct": -19.07,
-   "volume_24h_vs_avg": 1.23,
-   "pct_below_7d_high": 47.05
+   "volume_24h_vs_avg": 1.19,
+   "pct_below_7d_high": 47.04
   },
   "AMZN": {
    "price": 254.679993,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.33,
    "vs_sma50h_pct": -1.05,
    "vs_sma200h_pct": -7.36,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 18.77
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.7,
    "vs_sma50h_pct": 5.61,
    "vs_sma200h_pct": 4.18,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.65
   },
   "AMD": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
-  "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
-  "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
-  "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
-  "Big Short’s Steve Eisman Slams CoreWeave: “I Would Not Trust One Word This Management Says”",
-  "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
-  "Amazon has a SpaceX problem that just became much bigger",
-  "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
+  "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+  "What Jensen Huang's Return Means for Nvidia Investors",
+  "Nvidia Is Back Near $150. Here’s What $1,000 Could Be Worth in 5 Years, and the Price I’d Pay to Buy More.",
+  "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next",
+  "Billionaire Stephen Mandel’s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest",
+  "Apple, Microsoft, and Google share their best Cyber Monday deals",
+  "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
+  "EchoStar's Return on Capital Looks Incredible. Look Closer.",
+  "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
+  "Here's Where Most of Disney's 2026 Profit Growth Came From (Supporting a 33% Dividend Increase This Year)",
+  "SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
+  "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
+  "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
   "What a $500,000 Roth IRA Could Be Worth by the Time You Retire in 2035",
   "WhatsApp and Verizon team up to fix a costly travel headache",
-  "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
-  "Will Unity Software Be Acquired? If So, Is It a Buy?",
-  "Nebius Is Growing on “Zero Cost Customer Cash.” CoreWeave’s Bonds Yield Nearly 18%",
+  "Why Airbnb Has Been Such a Disappointment the Past 5 Years",
+  "Which strategies performed best and worst in Q3 2026?",
   "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
-  "Netflix Is Buying Back More Stock Than It Earns In Cash",
-  "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
-  "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027",
-  "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
   "One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money",
+  "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
+  "Netflix Is Buying Back More Stock Than It Earns In Cash",
+  "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
   "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
   "Netflix's Advertising Business Was Supposed to Be Its Next Growth Engine. What Went Wrong?",
   "Costco Stock Could Deliver Another Strong Year for Shareholders",
   "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
   "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
-  "California Waymos Drove Empty 47.9% of the Time in Q3. That’s Good News for Uber",
   "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
   "Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",
-  "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise",
-  "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
-  "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings"
+  "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise"
  ],
  "portfolio": {
   "cash": 1003.38,
