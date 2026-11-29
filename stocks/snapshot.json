@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1795956276,
- "generated_at_iso": "2026-11-29 12:44 UTC",
+ "generated_at": 1795970603,
+ "generated_at_iso": "2026-11-29 16:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.26,
    "vs_sma200h_pct": -2.71,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 6.51
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 1.1,
    "vs_sma200h_pct": -4.65,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 11.79
   },
   "AAPL": {
@@ -50,21 +50,21 @@
    "rsi14_1h": 46.8,
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": -0.7,
-   "vs_sma200h_pct": -5.23,
+   "vs_sma200h_pct": -5.22,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 13.22
   },
   "NVDA": {
-   "price": 149.600006,
+   "price": 149.610001,
    "ret_1h_pct": 0.17,
    "ret_24h_pct": -11.99,
    "ret_7d_pct": -29.31,
    "rsi14_1h": 43.3,
    "atr1h_pct": 2.61,
-   "vs_sma50h_pct": -0.46,
+   "vs_sma50h_pct": -0.45,
    "vs_sma200h_pct": -19.07,
-   "volume_24h_vs_avg": 1.23,
-   "pct_below_7d_high": 47.05
+   "volume_24h_vs_avg": 1.19,
+   "pct_below_7d_high": 47.04
   },
   "AMZN": {
    "price": 254.679993,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.33,
    "vs_sma50h_pct": -1.05,
    "vs_sma200h_pct": -7.36,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 18.77
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.7,
    "vs_sma50h_pct": 5.61,
    "vs_sma200h_pct": 4.18,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.65
   },
   "AMD": {
@@ -248,52 +248,41 @@
   }
  },
  "news": [
-  "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
-  "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
-  "Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat",
-  "‘You Can Tell They’re Lying If Their Mouth Is Moving’: Ramsey Tells Amazon Driver to Settle $24,000 in Debt for Pennies",
-  "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand",
-  "The Best 3 Dividend ETFs to Buy for Income in 2027",
-  "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
-  "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
-  "Bear Market Fears Are Back. Here's How I'm Preparing for the Next Downturn.",
-  "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
-  "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
-  "If I Were Building a Portfolio From Scratch With $10,000, I’d Anchor It With This Unassuming Value Stock",
-  "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
-  "Street Calls of the Week",
-  "Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right.",
-  "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
-  "OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle",
-  "“More Than Half” of Alphabet’s 2026 Profit Came From Markups. Anthropic’s Insider Unlock Is Alphabet’s Problem",
+  "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
+  "Meet the 2 Consumer Stocks I'd Keep Buying Even if the Nasdaq Fell Another 10%",
+  "Nebius Just Dropped 47% in a Month. Is It Time to Sell, or Load Up?",
+  "Not Alphabet. Not Meta. This Is the Magnificent Seven Stock I’d Buy Right Now.",
+  "The Phone Company That Started Building Cars",
+  "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
+  "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
+  "The tiny Silicon Valley start-up tearing the internet apart",
+  "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+  "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+  "How Altria's Big Potential Deal Could Work",
+  "Netflix's Advertising Business Was Supposed to Be Its Next Growth Engine. What Went Wrong?",
+  "What History Says Happens to Big IPOs in Their First Year -- and What It Means for Anthropic",
+  "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
+  "These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year",
+  "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now",
+  "She Thinks Her $700,000 Target-Date 2030 Fund Is Playing It Safe at 62 as AI Stocks Slide. About 59% Sits in Stocks, So a 20% Market Drop Would Cost Her About $82,500",
+  "Social Security's Trump Bump-Driven 2027 COLA Is Historically High, but It Comes With Unintended Consequences",
+  "Costco Stock Could Deliver Another Strong Year for Shareholders",
+  "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+  "California Waymos Drove Empty 47.9% of the Time in Q3. That’s Good News for Uber",
   "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
   "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
   "Prediction: This Will Be Eli Lilly’s Next Growth Area",
   "Cathie Wood, George Soros and Another Famous Investor Own Advanced Micro Devices. Here’s Who Sold Recently",
   "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
-  "Costco's generous return policy has a major catch",
-  "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
-  "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-  "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+  "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise",
   "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
-  "Chainlink launches 24/7 pricing feeds for tokenized assets",
-  "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake"
+  "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.",
+  "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds"
  ],
  "portfolio": {
-  "cash": 852.37,
-  "equity": 1003.61,
-  "positions": [
-   {
-    "symbol": "COST",
-    "entry": 1087.46346,
-    "now": 1097.55224609375,
-    "pnl_pct": 0.93,
-    "weight_pct": 15.1,
-    "stop": 1063.00776,
-    "tp": 1130.3968000000002,
-    "held_h": 93.9
-   }
-  ],
+  "cash": 1003.38,
+  "equity": 1003.38,
+  "positions": [],
   "max_positions": 3,
   "max_position_pct": 30.0
  },
@@ -330,6 +319,19 @@
    "pnl_pct": 2.3698120517511443,
    "reason": "вышел срок удержания",
    "held_h": 73.9
+  },
+  {
+   "ts": 1795970603,
+   "side": "sell",
+   "symbol": "COST",
+   "price": 1097.0034699707032,
+   "qty": 0.13779773345211985,
+   "usd": 151.16459175107352,
+   "fee": 0.15116459175107352,
+   "pnl": 1.0134271593224469,
+   "pnl_pct": 0.6756181062149645,
+   "reason": "вышел срок удержания",
+   "held_h": 97.9
   }
  ],
  "rules": {
