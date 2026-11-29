@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1795970686,
- "generated_at_iso": "2026-11-29 16:44 UTC",
+ "generated_at": 1795979263,
+ "generated_at_iso": "2026-11-29 19:07 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.26,
    "vs_sma200h_pct": -2.71,
-   "volume_24h_vs_avg": 1.26,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 6.51
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 1.1,
    "vs_sma200h_pct": -4.65,
-   "volume_24h_vs_avg": 1.07,
+   "volume_24h_vs_avg": 1.08,
    "pct_below_7d_high": 11.79
   },
   "AAPL": {
@@ -50,21 +50,21 @@
    "rsi14_1h": 46.8,
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": -0.7,
-   "vs_sma200h_pct": -5.22,
+   "vs_sma200h_pct": -5.23,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 13.22
   },
   "NVDA": {
-   "price": 149.610001,
+   "price": 149.600006,
    "ret_1h_pct": 0.17,
    "ret_24h_pct": -11.99,
    "ret_7d_pct": -29.31,
    "rsi14_1h": 43.3,
    "atr1h_pct": 2.61,
-   "vs_sma50h_pct": -0.45,
+   "vs_sma50h_pct": -0.46,
    "vs_sma200h_pct": -19.07,
-   "volume_24h_vs_avg": 1.19,
-   "pct_below_7d_high": 47.04
+   "volume_24h_vs_avg": 1.23,
+   "pct_below_7d_high": 47.05
   },
   "AMZN": {
    "price": 254.679993,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.33,
    "vs_sma50h_pct": -1.05,
    "vs_sma200h_pct": -7.36,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 18.77
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.7,
    "vs_sma50h_pct": 5.61,
    "vs_sma200h_pct": 4.18,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 1.04,
    "pct_below_7d_high": 3.65
   },
   "AMD": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
-  "Meet the 2 Consumer Stocks I'd Keep Buying Even if the Nasdaq Fell Another 10%",
-  "Nebius Just Dropped 47% in a Month. Is It Time to Sell, or Load Up?",
-  "Not Alphabet. Not Meta. This Is the Magnificent Seven Stock I’d Buy Right Now.",
-  "The Phone Company That Started Building Cars",
-  "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
-  "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
-  "The tiny Silicon Valley start-up tearing the internet apart",
-  "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-  "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
-  "How Altria's Big Potential Deal Could Work",
+  "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+  "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
+  "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+  "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
+  "Big Short’s Steve Eisman Slams CoreWeave: “I Would Not Trust One Word This Management Says”",
+  "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
+  "Amazon has a SpaceX problem that just became much bigger",
+  "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
+  "What a $500,000 Roth IRA Could Be Worth by the Time You Retire in 2035",
+  "WhatsApp and Verizon team up to fix a costly travel headache",
+  "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
+  "Will Unity Software Be Acquired? If So, Is It a Buy?",
+  "Nebius Is Growing on “Zero Cost Customer Cash.” CoreWeave’s Bonds Yield Nearly 18%",
+  "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+  "Netflix Is Buying Back More Stock Than It Earns In Cash",
+  "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
+  "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027",
+  "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
+  "One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money",
+  "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
   "Netflix's Advertising Business Was Supposed to Be Its Next Growth Engine. What Went Wrong?",
-  "What History Says Happens to Big IPOs in Their First Year -- and What It Means for Anthropic",
-  "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
-  "These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year",
-  "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now",
-  "She Thinks Her $700,000 Target-Date 2030 Fund Is Playing It Safe at 62 as AI Stocks Slide. About 59% Sits in Stocks, So a 20% Market Drop Would Cost Her About $82,500",
-  "Social Security's Trump Bump-Driven 2027 COLA Is Historically High, but It Comes With Unintended Consequences",
   "Costco Stock Could Deliver Another Strong Year for Shareholders",
+  "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
   "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
   "California Waymos Drove Empty 47.9% of the Time in Q3. That’s Good News for Uber",
-  "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
-  "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
-  "Prediction: This Will Be Eli Lilly’s Next Growth Area",
-  "Cathie Wood, George Soros and Another Famous Investor Own Advanced Micro Devices. Here’s Who Sold Recently",
-  "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+  "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
+  "Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",
   "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise",
-  "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
-  "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.",
-  "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds"
+  "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
+  "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings"
  ],
  "portfolio": {
   "cash": 1003.38,
