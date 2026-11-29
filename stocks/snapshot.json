@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1795947009,
- "generated_at_iso": "2026-11-29 10:10 UTC",
+ "generated_at": 1795956176,
+ "generated_at_iso": "2026-11-29 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.26,
    "vs_sma200h_pct": -2.71,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 6.51
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 1.1,
    "vs_sma200h_pct": -4.65,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 11.79
   },
   "AAPL": {
@@ -50,21 +50,21 @@
    "rsi14_1h": 46.8,
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": -0.7,
-   "vs_sma200h_pct": -5.23,
+   "vs_sma200h_pct": -5.22,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 13.22
   },
   "NVDA": {
-   "price": 149.600006,
+   "price": 149.610001,
    "ret_1h_pct": 0.17,
    "ret_24h_pct": -11.99,
    "ret_7d_pct": -29.31,
    "rsi14_1h": 43.3,
    "atr1h_pct": 2.61,
-   "vs_sma50h_pct": -0.46,
+   "vs_sma50h_pct": -0.45,
    "vs_sma200h_pct": -19.07,
-   "volume_24h_vs_avg": 1.23,
-   "pct_below_7d_high": 47.05
+   "volume_24h_vs_avg": 1.19,
+   "pct_below_7d_high": 47.04
   },
   "AMZN": {
    "price": 254.679993,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.33,
    "vs_sma50h_pct": -1.05,
    "vs_sma200h_pct": -7.36,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 18.77
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.7,
    "vs_sma50h_pct": 5.61,
    "vs_sma200h_pct": 4.18,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.65
   },
   "AMD": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "President Donald Trump Recently Proclaimed That \"Inflation Is Solved\" -- but Economists and Several Economic Data Points Strongly Disagree",
-  "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win.",
-  "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
-  "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
-  "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
+  "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
+  "Cathie Wood bought Nvidia at $227 and sold as it hit $125 — right before its best day since 2003. Avoid the same mistake",
+  "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
+  "Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat",
+  "‘You Can Tell They’re Lying If Their Mouth Is Moving’: Ramsey Tells Amazon Driver to Settle $24,000 in Debt for Pennies",
+  "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand",
+  "The Best 3 Dividend ETFs to Buy for Income in 2027",
+  "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
+  "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
+  "Bear Market Fears Are Back. Here's How I'm Preparing for the Next Downturn.",
+  "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
+  "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
+  "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
+  "If I Were Building a Portfolio From Scratch With $10,000, I’d Anchor It With This Unassuming Value Stock",
+  "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
+  "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
+  "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
+  "OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle",
+  "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
   "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
-  "Prediction: This Is What Nvidia Will Be Worth in 2030",
-  "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
-  "Nvidia’s Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns — ‘Incredible Volatility’",
-  "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
-  "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
-  "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
   "Prediction: This Will Be Eli Lilly’s Next Growth Area",
-  "Is Shopify Stock a Buy After Black Friday Online Sales Jumped 11%?",
-  "Could CRISPR Therapeutics Turn $10,000 Into $100,000?",
-  "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction.",
-  "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-  "Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price",
-  "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
-  "Magnite's 2027 Outlook: Connected TV Platform Solidifies Leadership in Streaming Ads",
+  "Cathie Wood, George Soros and Another Famous Investor Own Advanced Micro Devices. Here’s Who Sold Recently",
   "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
   "Costco's generous return policy has a major catch",
   "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
   "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
   "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-  "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
-  "Coinbase Global (COIN) Is Scanning All Production Code With AI",
-  "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
-  "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
-  "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake"
+  "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
+  "Chainlink launches 24/7 pricing feeds for tokenized assets",
+  "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake"
  ],
  "portfolio": {
   "cash": 852.37,
@@ -291,7 +291,7 @@
     "weight_pct": 15.1,
     "stop": 1063.00776,
     "tp": 1130.3968000000002,
-    "held_h": 91.3
+    "held_h": 93.9
    }
   ],
   "max_positions": 3,
