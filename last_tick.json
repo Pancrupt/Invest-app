@@ -1,5 +1,5 @@
 {
- "ts": 1796057091,
+ "ts": 1796071404,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796057091,
-     "equity": 999.03,
-     "bench_hold": 1000.39,
-     "basket_hold": 1025.52
+     "ts": 1796071404,
+     "equity": 999.36,
+     "bench_hold": 991.05,
+     "basket_hold": 1027.32
     },
     "rules": {
      "log": [],
-     "ts": 1796057091,
+     "ts": 1796071404,
      "equity": 973.9,
-     "bench_hold": 1000.39,
-     "basket_hold": 1025.52
+     "bench_hold": 991.05,
+     "basket_hold": 1027.32
     }
    }
   },
@@ -26,22 +26,18 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил V на $100"
-     ],
-     "ts": 1796057091,
-     "equity": 1002.69,
-     "bench_hold": 1015.24,
-     "basket_hold": 1020.85
+     "log": [],
+     "ts": 1796071404,
+     "equity": 1007.32,
+     "bench_hold": 1021.21,
+     "basket_hold": 1027.09
     },
     "rules": {
-     "log": [
-      "купил AAPL на $301"
-     ],
-     "ts": 1796057091,
-     "equity": 1002.38,
-     "bench_hold": 1015.24,
-     "basket_hold": 1020.85
+     "log": [],
+     "ts": 1796071404,
+     "equity": 1005.61,
+     "bench_hold": 1021.21,
+     "basket_hold": 1027.09
     }
    }
   }
