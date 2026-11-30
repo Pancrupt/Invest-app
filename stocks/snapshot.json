@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796028220,
- "generated_at_iso": "2026-11-30 08:43 UTC",
+ "generated_at": 1796028314,
+ "generated_at_iso": "2026-11-30 08:45 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.26,
    "vs_sma200h_pct": -2.71,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 6.51
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 1.1,
    "vs_sma200h_pct": -4.65,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 11.79
   },
   "AAPL": {
@@ -50,21 +50,21 @@
    "rsi14_1h": 46.8,
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": -0.7,
-   "vs_sma200h_pct": -5.23,
+   "vs_sma200h_pct": -5.22,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 13.22
   },
   "NVDA": {
-   "price": 149.600006,
+   "price": 149.610001,
    "ret_1h_pct": 0.17,
    "ret_24h_pct": -11.99,
    "ret_7d_pct": -29.31,
    "rsi14_1h": 43.3,
    "atr1h_pct": 2.61,
-   "vs_sma50h_pct": -0.46,
+   "vs_sma50h_pct": -0.45,
    "vs_sma200h_pct": -19.07,
-   "volume_24h_vs_avg": 1.23,
-   "pct_below_7d_high": 47.05
+   "volume_24h_vs_avg": 1.19,
+   "pct_below_7d_high": 47.04
   },
   "AMZN": {
    "price": 254.679993,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.33,
    "vs_sma50h_pct": -1.05,
    "vs_sma200h_pct": -7.36,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 18.77
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.7,
    "vs_sma50h_pct": 5.61,
    "vs_sma200h_pct": 4.18,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.65
   },
   "AMD": {
@@ -251,20 +251,20 @@
   "Asian markets extend gains as tech firms build on recovery",
   "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT.",
   "LocalStack Expands LocalStack for AWS Capabilities for Validating Agentic AI Applications Locally",
+  "Amazon Wants to Take on Nvidia’s AI Chip Empire with Trainium, But There’s One Big Problem: Developers Are Hooked on CUDA",
   "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX)",
   "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
   "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
   "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
   "Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration ‘Unlike Anything We’ve Seen Before’",
   "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
-  "Markets extend gains as technology firms build on recovery",
-  "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?",
-  "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
   "Should You Buy Anthropic Below Its IPO Price? Here’s What History Says.",
   "History Shows: The S&P 500 Could Earn 18% Annualized Returns In the Next 5 Years (Even After a Bear Market)",
   "Goldman Sachs’ $101 Target Says CoreWeave’s Selloff Went Too Far",
   "Constellation Is No Longer Just a Nuclear Stock. Here's Where It Gets Its Power From.",
   "3 US Chip Stocks Facing Export Controls Investors Should Watch",
+  "European shares extend rally to hit one-week highs ahead of key inflation data",
+  "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
   "‘Big Short’ Investor Steve Eisman Says Buying The S&P 500 May Put 60% Of Your Money On AI — Even The Banks Count",
   "Asian stocks caught between U.S. export controls and China localisation",
   "JPMorgan's Batra Sees AI Rally Extending Into 2027",
