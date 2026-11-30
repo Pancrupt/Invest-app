@@ -1,5 +1,5 @@
 {
- "ts": 1796038009,
+ "ts": 1796057003,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,39 +7,40 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796038009,
-     "equity": 1000.53,
-     "bench_hold": 1017.02,
-     "basket_hold": 1038.27
+     "ts": 1796057003,
+     "equity": 999.24,
+     "bench_hold": 1002.35,
+     "basket_hold": 1027.97
     },
     "rules": {
      "log": [],
-     "ts": 1796038009,
+     "ts": 1796057003,
      "equity": 973.9,
-     "bench_hold": 1017.02,
-     "basket_hold": 1038.27
+     "bench_hold": 1002.35,
+     "basket_hold": 1027.97
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
      "log": [
-      "рынок закрыт, заявка ИИ ждёт открытия"
+      "купил LLY на $151",
+      "купил COST на $100"
      ],
-     "ts": 1796038009,
-     "equity": 1003.38,
-     "bench_hold": 1012.17,
-     "basket_hold": 1018.16
+     "ts": 1796057003,
+     "equity": 1003.01,
+     "bench_hold": 1015.9,
+     "basket_hold": 1021.58
     },
     "rules": {
      "log": [],
-     "ts": 1796038009,
+     "ts": 1796057003,
      "equity": 1002.83,
-     "bench_hold": 1012.17,
-     "basket_hold": 1018.16
+     "bench_hold": 1015.9,
+     "basket_hold": 1021.58
     }
    }
   }
