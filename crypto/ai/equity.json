@@ -184,5 +184,11 @@
   "equity": 1000.39,
   "bench_hold": 1027.15,
   "basket_hold": 1038.85
+ },
+ {
+  "ts": 1796028220,
+  "equity": 999.98,
+  "bench_hold": 1014.0,
+  "basket_hold": 1033.92
  }
 ]
