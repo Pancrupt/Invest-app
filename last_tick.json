@@ -1,5 +1,5 @@
 {
- "ts": 1796071490,
+ "ts": 1796089653,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,37 +7,41 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796071490,
-     "equity": 999.52,
-     "bench_hold": 992.3,
-     "basket_hold": 1029.15
+     "ts": 1796089653,
+     "equity": 1001.01,
+     "bench_hold": 1011.74,
+     "basket_hold": 1049.3
     },
     "rules": {
-     "log": [],
-     "ts": 1796071490,
-     "equity": 973.9,
-     "bench_hold": 992.3,
-     "basket_hold": 1029.15
+     "log": [
+      "купил BCH на $292",
+      "купил DOGE на $292",
+      "купил ADA на $292"
+     ],
+     "ts": 1796089653,
+     "equity": 972.59,
+     "bench_hold": 1011.74,
+     "basket_hold": 1049.3
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796071490,
-     "equity": 1007.2,
-     "bench_hold": 1021.11,
-     "basket_hold": 1027.18
+     "ts": 1796089653,
+     "equity": 1004.62,
+     "bench_hold": 1018.65,
+     "basket_hold": 1023.64
     },
     "rules": {
      "log": [],
-     "ts": 1796071490,
-     "equity": 1005.67,
-     "bench_hold": 1021.11,
-     "basket_hold": 1027.18
+     "ts": 1796089653,
+     "equity": 1003.77,
+     "bench_hold": 1018.65,
+     "basket_hold": 1023.64
     }
    }
   }
