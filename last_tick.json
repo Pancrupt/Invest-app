@@ -1,47 +1,45 @@
 {
- "ts": 1796089653,
+ "ts": 1796143431,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1796089653,
-     "equity": 1001.01,
-     "bench_hold": 1011.74,
-     "basket_hold": 1049.3
+     "log": [
+      "BCH: вышел срок удержания (+2.83%)"
+     ],
+     "ts": 1796143431,
+     "equity": 1002.76,
+     "bench_hold": 1035.21,
+     "basket_hold": 1068.78
     },
     "rules": {
-     "log": [
-      "купил BCH на $292",
-      "купил DOGE на $292",
-      "купил ADA на $292"
-     ],
-     "ts": 1796089653,
-     "equity": 972.59,
-     "bench_hold": 1011.74,
-     "basket_hold": 1049.3
+     "log": [],
+     "ts": 1796143431,
+     "equity": 984.2,
+     "bench_hold": 1035.21,
+     "basket_hold": 1068.78
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796089653,
-     "equity": 1004.62,
-     "bench_hold": 1018.65,
-     "basket_hold": 1023.64
+     "ts": 1796143431,
+     "equity": 1004.71,
+     "bench_hold": 1025.96,
+     "basket_hold": 1041.22
     },
     "rules": {
      "log": [],
-     "ts": 1796089653,
-     "equity": 1003.77,
-     "bench_hold": 1018.65,
-     "basket_hold": 1023.64
+     "ts": 1796143431,
+     "equity": 1001.12,
+     "bench_hold": 1025.96,
+     "basket_hold": 1041.22
     }
    }
   }
