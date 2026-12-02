@@ -1,5 +1,5 @@
 {
- "ts": 1796215505,
+ "ts": 1796225677,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,37 +7,41 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796215505,
-     "equity": 999.57,
-     "bench_hold": 1022.21,
-     "basket_hold": 1055.14
+     "ts": 1796225677,
+     "equity": 997.64,
+     "bench_hold": 1012.95,
+     "basket_hold": 1045.09
     },
     "rules": {
-     "log": [],
-     "ts": 1796215505,
-     "equity": 976.34,
-     "bench_hold": 1022.21,
-     "basket_hold": 1055.14
+     "log": [
+      "закрыл ADA"
+     ],
+     "ts": 1796225677,
+     "equity": 968.07,
+     "bench_hold": 1012.95,
+     "basket_hold": 1045.09
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796215505,
-     "equity": 1001.6,
-     "bench_hold": 1027.17,
-     "basket_hold": 1042.08
+     "ts": 1796225677,
+     "equity": 1008.42,
+     "bench_hold": 1024.98,
+     "basket_hold": 1036.35
     },
     "rules": {
-     "log": [],
-     "ts": 1796215505,
-     "equity": 1001.38,
-     "bench_hold": 1027.17,
-     "basket_hold": 1042.08
+     "log": [
+      "купил LLY на $300"
+     ],
+     "ts": 1796225677,
+     "equity": 1000.52,
+     "bench_hold": 1024.98,
+     "basket_hold": 1036.35
     }
    }
   }
