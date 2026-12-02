@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796201087,
- "generated_at_iso": "2026-12-02 08:44 UTC",
+ "generated_at": 1796215430,
+ "generated_at_iso": "2026-12-02 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Does AWS Award Wins Change The Bull Case For TD SYNNEX Stock (SNX)?",
-  "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure",
-  "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-  "Nvidia to double Israeli workforce in run-up to 2030 ambition",
-  "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress?",
-  "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
-  "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
-  "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
-  "SEW.AI and NVIDIA Enter into Strategic Partnership to Accelerate Vertical Agentic AI for Energy, Water, and Billions of People",
-  "Fast, Free Wi-Fi Powered by Amazon Leo Is Taking Off on Allegiant Flights Beginning in 2028",
-  "Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
-  "It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Would Need.",
-  "Warren Buffett dies aged 96, leaving behind a towering legacy in global investing",
-  "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
-  "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
-  "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
-  "Tech firms extend rally but AI trade jolted by remarks on Huang",
-  "If I Could Tell Every Investor Preparing for Their First Recession 1 Thing, It's This",
-  "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
-  "Stock Market: Will S&P 500 Open Up or Down Today?",
-  "PSR tightens oversight of Mastercard and Visa’s UK card operations",
-  "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead",
-  "Palantir Technologies (PLTR) Signs First Multi Year AI Deal In Pharmaceutical Manufacturing",
-  "AMD Warns Memory Crunch Will Hit PC Sales In 2027 — Sees ‘Insatiable Demand’ For Computing Power",
-  "Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands",
-  "Uber (UBER) Starts Fully Driverless Robotaxi Testing In The Bay Area",
-  "Eli Lilly: 3 Key Takeaways for Long-Term Investors",
-  "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-  "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
-  "Anthropic Raised $91.6 Billion in Its IPO. Its Compute Bill Is Climbing"
+  "My first Tesla Cybercab ride was nearly flawless —even when an accident blocked the road",
+  "'I had a hard time believing what he was saying': Lawmakers are dissatisfied with Huang's testimony",
+  "Nvidia stock could rebound as Jensen survives congressional scrutiny, Lynx says",
+  "Infinity Makes NVIDIA Nemotron 3.5 Super VL up to 3.9X Faster on NVIDIA DGX Station for Windows",
+  "FusionLayer Launches AI-RAN and Enterprise Telecom Cloud Advisory Services",
+  "Tech stocks pare gains as US lawmakers grill Nvidia's Huang",
+  "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
+  "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+  "GOP Senator Says He’ll Vote to Subpoena Howard Lutnick Over Nvidia Chip Exports",
+  "I'd Put $5,000 Into Each of These 3 Dividend Stocks Before the Ball Drops on 2027",
+  "If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029",
+  "Broadcom Is Building OpenAI’s Secret Answer to Nvidia So I Can’t Stop Buying",
+  "Musk Says Joining Tesla and SpaceX Is “A Good Idea”—The Hidden Clue Is What Comes First",
+  "CoreWeave (CRWV) Powers Medical AI Platform For Lung And Heart Disease Research",
+  "Astera Labs Soars 18% in a Week. Is Amazon Selling Trainium to Outsiders Really That Good?",
+  "Zoom Just Declared Its First-Ever Dividend and Joins 3 Other Tech Dividend Newcomers",
+  "This Tech Company Is Quietly Growing Its AI Business. And No, It’s Not Alphabet or Amazon.",
+  "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
+  "The price of AI is starting to matter as much as what it can do",
+  "barq and Visa Expand Their Collaboration to Advance Digital Payments in Saudi Arabia",
+  "Broadcom Could Lift Its AI Revenue Guide to “$120 Billion,” Says Stephanie Link. Its Next Report Is the Test",
+  "JP Morgan stays 'overweight' on European banks but says investors must be selective",
+  "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
+  "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+  "AMD makes a major move in its battle with Nvidia",
+  "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
+  "Palantir Unveils Major £1.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England",
+  "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
+  "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
+  "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock"
  ],
  "portfolio": {
   "cash": 652.28,
@@ -291,7 +291,7 @@
     "weight_pct": 15.0,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 40.0
+    "held_h": 44.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 40.0
+    "held_h": 44.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 417.921,
     "tp": 443.508,
-    "held_h": 40.0
+    "held_h": 44.0
    }
   ],
   "max_positions": 3,
