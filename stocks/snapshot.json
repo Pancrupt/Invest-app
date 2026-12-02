@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796172298,
- "generated_at_iso": "2026-12-02 00:44 UTC",
+ "generated_at": 1796186603,
+ "generated_at_iso": "2026-12-02 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 2.52,
    "vs_sma200h_pct": -0.94,
-   "volume_24h_vs_avg": 1.1,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 4.95
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": 4.02,
    "vs_sma200h_pct": -1.04,
-   "volume_24h_vs_avg": 2.23,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 8.37
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": -0.04,
    "vs_sma200h_pct": 0.7,
-   "volume_24h_vs_avg": 1.14,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 2.74
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.58,
    "vs_sma50h_pct": 3.92,
    "vs_sma200h_pct": -13.01,
-   "volume_24h_vs_avg": 1.77,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 40.42
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": 6.56,
    "vs_sma200h_pct": 2.33,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 8.81
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 6.61,
    "vs_sma200h_pct": 3.79,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 0.71
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.3,
    "vs_sma50h_pct": 9.09,
    "vs_sma200h_pct": 9.68,
-   "volume_24h_vs_avg": 1.39,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 0.28
   },
   "AMD": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.59,
    "vs_sma50h_pct": 8.13,
    "vs_sma200h_pct": 3.88,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.75,
    "pct_below_7d_high": 8.18
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": 2.74,
    "vs_sma200h_pct": -1.91,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 10.6
   },
   "JPM": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 1.59,
    "vs_sma50h_pct": 10.54,
    "vs_sma200h_pct": 3.92,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 11.13
   },
   "COIN": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 1.05,
    "vs_sma50h_pct": 0.64,
    "vs_sma200h_pct": -2.26,
-   "volume_24h_vs_avg": 0.97,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 9.92
   },
   "ASML": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.24,
    "vs_sma50h_pct": 0.67,
    "vs_sma200h_pct": -9.67,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 26.84
   }
  },
  "news": [
-  "Microsoft CEO Satya Nadella honors Warren Buffett",
-  "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
-  "Amazon.com Launches Trainium3SR Chip Package, Unveils Ergo Open-Weight Model At re:Invent",
-  "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors",
-  "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
-  "What Does Cerebras Systems (CBRS) Partnership Mean For Its AI Infrastructure Push?",
-  "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
-  "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
-  "Soprano Expands Microsoft Entra MFA Support with Launch of Bring Your Own Telephony",
-  "The unfolding Jensen Huang scandal: a timeline",
-  "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-  "Warren Buffett, World’s Greatest Investor, Dies at Age 96",
-  "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-  "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
-  "Why MongoDB Stock Is Falling After Beating Expectations and Raising Guidance",
-  "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
-  "Warren Buffett Passes Just 74 Days After Stepping Down From Berkshire",
+  "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
+  "‘A Corporate Matter’: Marco Rubio Says He Had ‘Nothing to Do’ With Jensen Huang’s Return as Crypto Bettors Wager on Nvidia CEO’s Exit",
+  "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+  "Bank of America sends a strong signal to Nvidia stock investors",
+  "Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+  "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
+  "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+  "Nasdaq, S&P 500 Futures Slip After Strong December Start, Markets Watch Huang’s Congress Testimony: BRK.B, CRDO, NLST, BB Stocks In Focus",
+  "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
+  "Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent",
+  "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+  "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
+  "AI Stocks Correction Hits 37% as ‘Boring' Eurozone Banks Pull Ahead, Timmer Says",
+  "SharonAI (SHAZ) Just Went on a Monster Rally. Here’s What Happened",
+  "Cerebras Systems (CBRS) Stock Is Breaking Records. What’s Driving the Rally?",
+  "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
+  "Tech firms extend rally as AI trade picks up pace",
+  "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
   "Nvidia is playing nice with Washington: Microsoft shows the risk",
+  "AMD Warns Memory Crunch Will Hit PC Sales In 2027 — Sees ‘Insatiable Demand’ For Computing Power",
+  "Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands",
+  "Uber (UBER) Starts Fully Driverless Robotaxi Testing In The Bay Area",
+  "Eli Lilly: 3 Key Takeaways for Long-Term Investors",
+  "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
   "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
   "Anthropic Raised $91.6 Billion in Its IPO. Its Compute Bill Is Climbing",
   "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
   "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
-  "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
-  "5-star analyst sets Street-high Palantir stock target with catch",
-  "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
-  "What Core Scientific Holders Got Wrong Before The Slide",
-  "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
-  "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-  "AI Fraud Surge Altering The Investment Case For Visa (V)?",
-  "JPMorgan rolls out auto-vote plan to make it easier for small investors to back board"
+  "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
+  "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It"
  ],
  "portfolio": {
   "cash": 652.28,
@@ -291,7 +291,7 @@
     "weight_pct": 15.0,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 32.0
+    "held_h": 36.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 32.0
+    "held_h": 36.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 417.921,
     "tp": 443.508,
-    "held_h": 32.0
+    "held_h": 36.0
    }
   ],
   "max_positions": 3,
