@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796186603,
- "generated_at_iso": "2026-12-02 04:43 UTC",
+ "generated_at": 1796186679,
+ "generated_at_iso": "2026-12-02 04:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,7 +11,7 @@
    "ret_1h_pct": -0.01,
    "ret_24h_pct": 5.62,
    "ret_7d_pct": -3.92,
-   "rsi14_1h": 81.3,
+   "rsi14_1h": 81.2,
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 2.52,
    "vs_sma200h_pct": -0.94,
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": 4.02,
    "vs_sma200h_pct": -1.04,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 8.37
   },
   "AAPL": {
@@ -44,7 +44,7 @@
   },
   "MSFT": {
    "price": 475.459991,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": -0.03,
    "ret_24h_pct": -1.09,
    "ret_7d_pct": -10.41,
    "rsi14_1h": 15.5,
@@ -60,10 +60,10 @@
    "ret_24h_pct": 10.25,
    "ret_7d_pct": -27.98,
    "rsi14_1h": 77.9,
-   "atr1h_pct": 1.58,
+   "atr1h_pct": 1.59,
    "vs_sma50h_pct": 3.92,
    "vs_sma200h_pct": -13.01,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 40.42
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": 6.56,
    "vs_sma200h_pct": 2.33,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 8.81
   },
   "META": {
@@ -259,7 +259,6 @@
   "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
   "Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent",
   "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
-  "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
   "AI Stocks Correction Hits 37% as ‘Boring' Eurozone Banks Pull Ahead, Timmer Says",
   "SharonAI (SHAZ) Just Went on a Monster Rally. Here’s What Happened",
   "Cerebras Systems (CBRS) Stock Is Breaking Records. What’s Driving the Rally?",
@@ -277,7 +276,8 @@
   "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
   "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
   "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
-  "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It"
+  "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
+  "5-star analyst sets Street-high Palantir stock target with catch"
  ],
  "portfolio": {
   "cash": 652.28,
