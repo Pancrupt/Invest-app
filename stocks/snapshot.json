@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796215430,
- "generated_at_iso": "2026-12-02 12:43 UTC",
+ "generated_at": 1796215505,
+ "generated_at_iso": "2026-12-02 12:45 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,7 +11,7 @@
    "ret_1h_pct": -0.01,
    "ret_24h_pct": 5.62,
    "ret_7d_pct": -3.92,
-   "rsi14_1h": 81.2,
+   "rsi14_1h": 81.3,
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 2.52,
    "vs_sma200h_pct": -0.94,
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": 4.02,
    "vs_sma200h_pct": -1.04,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 8.37
   },
   "AAPL": {
@@ -44,7 +44,7 @@
   },
   "MSFT": {
    "price": 475.459991,
-   "ret_1h_pct": -0.03,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": -1.09,
    "ret_7d_pct": -10.41,
    "rsi14_1h": 15.5,
@@ -60,10 +60,10 @@
    "ret_24h_pct": 10.25,
    "ret_7d_pct": -27.98,
    "rsi14_1h": 77.9,
-   "atr1h_pct": 1.59,
+   "atr1h_pct": 1.58,
    "vs_sma50h_pct": 3.92,
    "vs_sma200h_pct": -13.01,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 40.42
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.12,
    "vs_sma50h_pct": 6.56,
    "vs_sma200h_pct": 2.33,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 8.81
   },
   "META": {
@@ -263,6 +263,7 @@
   "Musk Says Joining Tesla and SpaceX Is “A Good Idea”—The Hidden Clue Is What Comes First",
   "CoreWeave (CRWV) Powers Medical AI Platform For Lung And Heart Disease Research",
   "Astera Labs Soars 18% in a Week. Is Amazon Selling Trainium to Outsiders Really That Good?",
+  "ServiceNow expands AWS partnership for AI agent governance",
   "Zoom Just Declared Its First-Ever Dividend and Joins 3 Other Tech Dividend Newcomers",
   "This Tech Company Is Quietly Growing Its AI Business. And No, It’s Not Alphabet or Amazon.",
   "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
@@ -276,8 +277,7 @@
   "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
   "Palantir Unveils Major £1.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England",
   "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
-  "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
-  "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock"
+  "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One."
  ],
  "portfolio": {
   "cash": 652.28,
