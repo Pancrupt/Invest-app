@@ -1,23 +1,25 @@
 {
- "ts": 1796200999,
+ "ts": 1796201087,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1796200999,
-     "equity": 1002.11,
-     "bench_hold": 1025.89,
-     "basket_hold": 1057.67
+     "log": [
+      "купил AAVE на $100"
+     ],
+     "ts": 1796201087,
+     "equity": 1001.96,
+     "bench_hold": 1025.62,
+     "basket_hold": 1057.5
     },
     "rules": {
      "log": [],
-     "ts": 1796200999,
-     "equity": 982.28,
-     "bench_hold": 1025.89,
-     "basket_hold": 1057.67
+     "ts": 1796201087,
+     "equity": 982.22,
+     "bench_hold": 1025.62,
+     "basket_hold": 1057.5
     }
    }
   },
@@ -27,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796200999,
+     "ts": 1796201087,
      "equity": 1001.6,
      "bench_hold": 1027.17,
      "basket_hold": 1042.08
     },
     "rules": {
      "log": [],
-     "ts": 1796200999,
+     "ts": 1796201087,
      "equity": 1001.38,
      "bench_hold": 1027.17,
      "basket_hold": 1042.08

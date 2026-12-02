@@ -1,34 +1,34 @@
 {
  "market": "crypto",
  "title": "Крипта",
- "generated_at": 1796200999,
- "generated_at_iso": "2026-12-02 08:43 UTC",
+ "generated_at": 1796201087,
+ "generated_at_iso": "2026-12-02 08:44 UTC",
  "session_open": true,
  "benchmark": "BTC",
  "features": {
   "BTC": {
-   "price": 60161.81,
-   "ret_1h_pct": 0.08,
-   "ret_24h_pct": -1.1,
-   "ret_7d_pct": 1.38,
-   "rsi14_1h": 38.9,
+   "price": 60146.16,
+   "ret_1h_pct": 0.05,
+   "ret_24h_pct": -1.13,
+   "ret_7d_pct": 1.35,
+   "rsi14_1h": 38.5,
    "atr1h_pct": 0.8,
-   "vs_sma50h_pct": 0.46,
-   "vs_sma200h_pct": 0.4,
+   "vs_sma50h_pct": 0.44,
+   "vs_sma200h_pct": 0.38,
    "volume_24h_vs_avg": 1.01,
-   "pct_below_7d_high": 3.26
+   "pct_below_7d_high": 3.29
   },
   "ETH": {
-   "price": 1684.03,
+   "price": 1683.88,
    "ret_1h_pct": 0.52,
-   "ret_24h_pct": -1.0,
+   "ret_24h_pct": -1.01,
    "ret_7d_pct": 2.0,
-   "rsi14_1h": 46.9,
+   "rsi14_1h": 46.7,
    "atr1h_pct": 0.91,
-   "vs_sma50h_pct": 0.78,
-   "vs_sma200h_pct": 0.7,
+   "vs_sma50h_pct": 0.77,
+   "vs_sma200h_pct": 0.69,
    "volume_24h_vs_avg": 0.88,
-   "pct_below_7d_high": 4.1
+   "pct_below_7d_high": 4.11
   },
   "SOL": {
    "price": 72.99,
@@ -43,28 +43,28 @@
    "pct_below_7d_high": 1.62
   },
   "XRP": {
-   "price": 0.9488,
-   "ret_1h_pct": 0.37,
-   "ret_24h_pct": -0.44,
-   "ret_7d_pct": 2.97,
-   "rsi14_1h": 39.9,
+   "price": 0.9489,
+   "ret_1h_pct": 0.38,
+   "ret_24h_pct": -0.43,
+   "ret_7d_pct": 2.98,
+   "rsi14_1h": 40.1,
    "atr1h_pct": 0.78,
-   "vs_sma50h_pct": 0.41,
-   "vs_sma200h_pct": 0.85,
+   "vs_sma50h_pct": 0.42,
+   "vs_sma200h_pct": 0.86,
    "volume_24h_vs_avg": 0.8,
-   "pct_below_7d_high": 3.92
+   "pct_below_7d_high": 3.91
   },
   "ADA": {
-   "price": 0.14945,
-   "ret_1h_pct": 0.61,
-   "ret_24h_pct": -0.47,
-   "ret_7d_pct": 4.62,
-   "rsi14_1h": 39.6,
+   "price": 0.14942,
+   "ret_1h_pct": 0.59,
+   "ret_24h_pct": -0.49,
+   "ret_7d_pct": 4.6,
+   "rsi14_1h": 39.3,
    "atr1h_pct": 0.99,
-   "vs_sma50h_pct": 1.18,
-   "vs_sma200h_pct": 1.99,
+   "vs_sma50h_pct": 1.16,
+   "vs_sma200h_pct": 1.97,
    "volume_24h_vs_avg": 0.87,
-   "pct_below_7d_high": 2.83
+   "pct_below_7d_high": 2.85
   },
   "DOGE": {
    "price": 0.05966,
@@ -79,28 +79,28 @@
    "pct_below_7d_high": 1.84
   },
   "AVAX": {
-   "price": 6.514,
-   "ret_1h_pct": 0.66,
-   "ret_24h_pct": -1.57,
-   "ret_7d_pct": 0.32,
-   "rsi14_1h": 37.2,
+   "price": 6.511,
+   "ret_1h_pct": 0.62,
+   "ret_24h_pct": -1.62,
+   "ret_7d_pct": 0.28,
+   "rsi14_1h": 36.6,
    "atr1h_pct": 0.87,
-   "vs_sma50h_pct": -0.02,
-   "vs_sma200h_pct": -0.5,
+   "vs_sma50h_pct": -0.07,
+   "vs_sma200h_pct": -0.54,
    "volume_24h_vs_avg": 0.75,
-   "pct_below_7d_high": 4.62
+   "pct_below_7d_high": 4.67
   },
   "LINK": {
-   "price": 8.976,
-   "ret_1h_pct": 0.58,
-   "ret_24h_pct": -3.9,
-   "ret_7d_pct": 2.63,
-   "rsi14_1h": 36.3,
+   "price": 8.971,
+   "ret_1h_pct": 0.53,
+   "ret_24h_pct": -3.95,
+   "ret_7d_pct": 2.57,
+   "rsi14_1h": 35.7,
    "atr1h_pct": 0.93,
-   "vs_sma50h_pct": -1.46,
-   "vs_sma200h_pct": -1.55,
+   "vs_sma50h_pct": -1.52,
+   "vs_sma200h_pct": -1.6,
    "volume_24h_vs_avg": 1.14,
-   "pct_below_7d_high": 8.16
+   "pct_below_7d_high": 8.22
   },
   "DOT": {
    "price": 0.6686,
@@ -115,16 +115,16 @@
    "pct_below_7d_high": 3.74
   },
   "LTC": {
-   "price": 42.693,
-   "ret_1h_pct": 0.52,
-   "ret_24h_pct": -1.79,
-   "ret_7d_pct": 4.86,
-   "rsi14_1h": 37.4,
+   "price": 42.672,
+   "ret_1h_pct": 0.47,
+   "ret_24h_pct": -1.84,
+   "ret_7d_pct": 4.81,
+   "rsi14_1h": 36.9,
    "atr1h_pct": 0.91,
-   "vs_sma50h_pct": -1.33,
-   "vs_sma200h_pct": -0.81,
+   "vs_sma50h_pct": -1.38,
+   "vs_sma200h_pct": -0.86,
    "volume_24h_vs_avg": 0.94,
-   "pct_below_7d_high": 7.05
+   "pct_below_7d_high": 7.11
   },
   "BCH": {
    "price": 214.84,
@@ -151,28 +151,28 @@
    "pct_below_7d_high": 3.26
   },
   "ATOM": {
-   "price": 1.1907,
-   "ret_1h_pct": -0.1,
-   "ret_24h_pct": 0.36,
+   "price": 1.1906,
+   "ret_1h_pct": -0.11,
+   "ret_24h_pct": 0.35,
    "ret_7d_pct": -5.81,
    "rsi14_1h": 40.1,
    "atr1h_pct": 0.94,
-   "vs_sma50h_pct": 0.4,
-   "vs_sma200h_pct": -1.51,
+   "vs_sma50h_pct": 0.39,
+   "vs_sma200h_pct": -1.52,
    "volume_24h_vs_avg": 0.6,
-   "pct_below_7d_high": 6.96
+   "pct_below_7d_high": 6.97
   },
   "NEAR": {
-   "price": 3.1117,
-   "ret_1h_pct": -0.03,
-   "ret_24h_pct": -3.99,
-   "ret_7d_pct": 8.35,
+   "price": 3.1105,
+   "ret_1h_pct": -0.07,
+   "ret_24h_pct": -4.03,
+   "ret_7d_pct": 8.3,
    "rsi14_1h": 22.1,
-   "atr1h_pct": 1.63,
-   "vs_sma50h_pct": -0.63,
-   "vs_sma200h_pct": 3.23,
+   "atr1h_pct": 1.64,
+   "vs_sma50h_pct": -0.67,
+   "vs_sma200h_pct": 3.19,
    "volume_24h_vs_avg": 1.19,
-   "pct_below_7d_high": 7.86
+   "pct_below_7d_high": 7.91
   },
   "AAVE": {
    "price": 97.59,
@@ -220,8 +220,8 @@
   "Warren Buffett, billionaire investor and Berkshire icon, dies at 96"
  ],
  "portfolio": {
-  "cash": 752.43,
-  "equity": 1002.11,
+  "cash": 652.22,
+  "equity": 1001.96,
   "positions": [
    {
     "symbol": "BCH",
@@ -242,25 +242,22 @@
     "stop": 70.54124999999999,
     "tp": 75.60574999999999,
     "held_h": 8.0
+   },
+   {
+    "symbol": "AAVE",
+    "entry": 97.638795,
+    "now": 97.59,
+    "pnl_pct": -0.05,
+    "weight_pct": 10.0,
+    "stop": 94.85748,
+    "tp": 103.05504,
+    "held_h": 0.0
    }
   ],
   "max_positions": 3,
   "max_position_pct": 30.0
  },
  "recent_trades": [
-  {
-   "ts": 1795812222,
-   "side": "sell",
-   "symbol": "LTC",
-   "price": 43.403812237500006,
-   "qty": 2.2500261285688046,
-   "usd": 97.65971161386945,
-   "fee": 0.09765971161386945,
-   "pnl": -2.802333180022842,
-   "pnl_pct": -2.7921589692653406,
-   "reason": "стоп-лосс",
-   "held_h": 16.0
-  },
   {
    "ts": 1795812222,
    "side": "sell",
@@ -362,6 +359,16 @@
    "usd": 99.92087894713478,
    "fee": 0.09992087894713478,
    "reason": "+7,1% за 7 дней и +5% за сутки, выше SMA50h (+2,3%) и SMA200h (+3,6%), в 0,5% от недельного максимума, RSI 55,6 без перегрева. Стоп ≈2,6 ATR, цель/стоп 1,8, малый размер из-за оттока из ETF и корреляции с BCH."
+  },
+  {
+   "ts": 1796201087,
+   "side": "buy",
+   "symbol": "AAVE",
+   "price": 97.638795,
+   "qty": 1.02532057942443,
+   "usd": 100.21127714084398,
+   "fee": 0.10021127714084398,
+   "reason": "Относительная сила: +0,78% за 24 ч и +5,45% за 7 дней при BTC −1,1%; выше SMA50h (+1,95%) и SMA200h (+3,5%), 1,6% ниже недельного максимума, RSI 43. Стоп ≈2,6 ATR, цель 2:1, малый размер из-за слабого фона."
   }
  ],
  "rules": {
