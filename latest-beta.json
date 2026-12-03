@@ -1,7 +1,7 @@
 {
- "version": "2026-12-03",
+ "version": "2026-12-03b",
  "channel": "beta",
- "notes": "Przyciski «🤒 Nie mogę przyjść» i «Szukaj zastępstwa» nie działają już na zmiany, które minęły (wcześniej stary przycisk pozwalał 03.12 zgłosić nieobecność na 02.12 i wysłać «Pilnie potrzebna osoba» na wczoraj). Stare prośby o zastępstwo na minione zmiany same się zamykają. Zawiera dni oddania krwi z 2026-11-27c i wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261203.zip",
- "sha256": "0998d5897191728d5d661799a500aee0050f858c0c35c795bd63b092b98f198b"
+ "notes": "Nowe komendy dla kierownika: /tunel — gdy «Grafik» pokazuje pusty ekran, uruchamia od nowa jego połączenie; /restart — ponowne uruchomienie całego bota (dane zostają). Bot sam ponawia połączenie co 3 minuty, jeśli po ponownym uruchomieniu się nie podniosło. Zawiera poprawkę «Nie mogę przyjść» z 2026-12-03 i wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261203b.zip",
+ "sha256": "d3ccd40bea294e988d76c38fba94be44420f9c55be1b870173dea83bdcbdbb55"
 }
