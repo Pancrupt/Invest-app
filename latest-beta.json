@@ -1,7 +1,7 @@
 {
- "version": "2026-11-27",
+ "version": "2026-12-03",
  "channel": "beta",
- "notes": "Zmiany do sprawdzenia:\n#1 Lepsze automatyczne układanie grafiku: po zwykłym układaniu bot przestawia zmiany (zamiany między osobami, przeniesienia, R1↔R2), żeby najpierw nie było braków na zmianach, potem godziny były jak najbliżej etatu, a czwarta osoba na zmianie stała tylko tam, gdzie inaczej nie da się zebrać godzin.\nZawiera wersję 2026-11-26d i zmiany testowe z 2026-11-19h.",
- "zip": "beta-2026-11-27.zip",
- "sha256": "2d946a30fbd2380c1fdb32ba72b35c177b87b06bb4e744cd9978e081171d4b85"
+ "notes": "Przyciski «🤒 Nie mogę przyjść» i «Szukaj zastępstwa» nie działają już na zmiany, które minęły (wcześniej stary przycisk pozwalał 03.12 zgłosić nieobecność na 02.12 i wysłać «Pilnie potrzebna osoba» na wczoraj). Stare prośby o zastępstwo na minione zmiany same się zamykają. Zawiera dni oddania krwi z 2026-11-27c i wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261203.zip",
+ "sha256": "0998d5897191728d5d661799a500aee0050f858c0c35c795bd63b092b98f198b"
 }
