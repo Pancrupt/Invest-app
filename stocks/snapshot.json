@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796287509,
- "generated_at_iso": "2026-12-03 08:45 UTC",
+ "generated_at": 1796301835,
+ "generated_at_iso": "2026-12-03 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": 2.74,
    "vs_sma200h_pct": -1.29,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 8.98
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -0.25,
    "vs_sma200h_pct": 0.56,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 2.82
   },
   "MSFT": {
@@ -60,10 +60,10 @@
    "ret_24h_pct": 1.98,
    "ret_7d_pct": -30.1,
    "rsi14_1h": 30.3,
-   "atr1h_pct": 1.42,
+   "atr1h_pct": 1.43,
    "vs_sma50h_pct": -0.28,
    "vs_sma200h_pct": -14.61,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 43.57
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.03,
    "vs_sma50h_pct": 2.8,
    "vs_sma200h_pct": -0.01,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.78,
    "pct_below_7d_high": 11.85
   },
   "META": {
@@ -128,12 +128,12 @@
   },
   "AVGO": {
    "price": 340.359985,
-   "ret_1h_pct": 0.11,
+   "ret_1h_pct": 0.02,
    "ret_24h_pct": 9.32,
    "ret_7d_pct": -2.49,
-   "rsi14_1h": 57.7,
-   "atr1h_pct": 1.33,
-   "vs_sma50h_pct": 7.05,
+   "rsi14_1h": 57.9,
+   "atr1h_pct": 1.32,
+   "vs_sma50h_pct": 7.04,
    "vs_sma200h_pct": 3.38,
    "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 8.66
@@ -152,7 +152,7 @@
   },
   "JPM": {
    "price": 325.100006,
-   "ret_1h_pct": -0.01,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 0.41,
    "ret_7d_pct": -4.11,
    "rsi14_1h": 54.1,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-  "Top Nvidia lawyer ‘absolutely contradicted’ Huang on China claims",
-  "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-  "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-  "Jensen Huang, Nvidia General Counsel Testimonies Show ‘Alarming Cluelessness’ Over China Threats’; Cathie Wood Trims NVDA Stake",
-  "Amazon.com Unveils AI Migration Tools, Partner Training at AWS Keynote",
-  "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
-  "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-  "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
-  "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-  "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
-  "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
-  "Micron Stock Gained More Than 20% in 3 Trading Days. History Says What Usually Comes Next.",
-  "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
-  "European shares pause after five-day streak on tech fatigue",
-  "Beyond Nvidia: Where the AI Boom Goes Next",
-  "Stock Market: Will S&P 500 Open Up or Down Today?",
-  "State Street's Paglia: AI Trade Alive and Well",
-  "Emergent and Google Bring AI-Run Ad Campaigns to the Businesses Built on Emergent",
-  "Jensen Huang returns to offense ahead of his Senate testimony",
-  "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
-  "Trump Says Legislation to Bring Back Film Production Is “Moving Along Quickly.” Netflix Just Bought an LA Lot",
-  "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?",
-  "Is ASML Holding (NasdaqGS:ASML) Getting Too Rich On Cash Flow?",
-  "Broadcom (AVGO) Stock Gets Fair Value Trim As AI Optimism Meets Valuation Caution",
-  "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
-  "Atlassian, Skydance, and Coinbase Each Fell About 20% In November. Only 1 Is a Stock I'd Buy For 2027.",
-  "JEPI and JEPQ Pay December’s First Distribution on Dec. 3. Here’s What $100,000 Collects From Each, and Why a Payout Landing in January Can Still Count on Your 2026 Taxes",
-  "Super Micro Computer (SMCI) On AI Server Ramp Up Has Investors Asking If It Is Undervalued",
-  "American Express Stock Closed at $10.26 in March 2009. $10,000 Invested Then Is Worth About $313,000."
+  "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+  "Why Jeff Bezos gave his AI away for free",
+  "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
+  "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+  "Update: Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
+  "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029",
+  "No Comeback? 15% Nvidia Broke This $1 Million Plan",
+  "Why Is NVIDIA Stock Sliding Today?",
+  "Analysts Warn Nvidia Stock Could Swing Wildly During Jensen Huang's Congressional Hearing",
+  "Chip, Chip, Hooray: 3 Reasons to Buy AMD in December",
+  "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
+  "Why Is Quantinuum Stock Surging Today?",
+  "Will Buffett's $157 Billion Gift Weigh On Berkshire Stock?",
+  "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
+  "CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains",
+  "Trump’s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
+  "What's The Biggest Threat To Alphabet Stock?",
+  "Take the cash or expand? How Five Iron's founders made the call",
+  "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
+  "AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potential",
+  "J.P. Morgan cuts Schindler view as valuation prices in defensive growth",
+  "Own Broadcom? What A Repeat Of June Would Cost",
+  "Why Is Coinbase Stock Tumbling Today?",
+  "Podcast: What’s next for the obesity sector in 2027?",
+  "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+  "Should Nvidia Owners Worry About Broadcom's Report?",
+  "Opinion: “75%” of Broadcom’s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That’s a Huge, Concentrated Risk Tied to Anthropic",
+  "HSBC India launches Apple Pay for credit card customers",
+  "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+  "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays"
  ],
  "portfolio": {
   "cash": 652.28,
@@ -291,7 +291,7 @@
     "weight_pct": 15.2,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 64.0
+    "held_h": 68.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 64.0
+    "held_h": 68.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 417.921,
     "tp": 443.508,
-    "held_h": 64.0
+    "held_h": 68.0
    }
   ],
   "max_positions": 3,
