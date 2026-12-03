@@ -1,5 +1,5 @@
 {
- "ts": 1796301913,
+ "ts": 1796320834,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,37 +7,45 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796301913,
+     "ts": 1796320834,
      "equity": 991.93,
-     "bench_hold": 877.48,
-     "basket_hold": 955.16
+     "bench_hold": 899.02,
+     "basket_hold": 998.19
     },
     "rules": {
-     "log": [],
-     "ts": 1796301913,
-     "equity": 938.77,
-     "bench_hold": 877.48,
-     "basket_hold": 955.16
+     "log": [
+      "купил NEAR на $282"
+     ],
+     "ts": 1796320834,
+     "equity": 938.35,
+     "bench_hold": 899.02,
+     "basket_hold": 998.19
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1796301913,
-     "equity": 1008.39,
-     "bench_hold": 1026.91,
-     "basket_hold": 1039.54
+     "log": [
+      "V: вышел срок удержания (+0.28%)"
+     ],
+     "ts": 1796320834,
+     "equity": 1004.75,
+     "bench_hold": 1028.15,
+     "basket_hold": 1035.3
     },
     "rules": {
-     "log": [],
-     "ts": 1796301913,
-     "equity": 999.05,
-     "bench_hold": 1026.91,
-     "basket_hold": 1039.54
+     "log": [
+      "AAPL: стоп-лосс (-2.39%)",
+      "LLY: стоп-лосс (-2.46%)",
+      "купил TSLA на $296"
+     ],
+     "ts": 1796320834,
+     "equity": 987.79,
+     "bench_hold": 1028.15,
+     "basket_hold": 1035.3
     }
    }
   }
