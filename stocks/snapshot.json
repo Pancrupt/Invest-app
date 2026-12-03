@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796258616,
- "generated_at_iso": "2026-12-03 00:43 UTC",
+ "generated_at": 1796272991,
+ "generated_at_iso": "2026-12-03 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.36,
    "vs_sma50h_pct": 1.92,
    "vs_sma200h_pct": -0.82,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 4.98
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": 2.74,
    "vs_sma200h_pct": -1.29,
-   "volume_24h_vs_avg": 1.85,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 8.98
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -0.25,
    "vs_sma200h_pct": 0.56,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 2.82
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": -2.14,
    "vs_sma200h_pct": -7.53,
-   "volume_24h_vs_avg": 1.11,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 17.34
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.43,
    "vs_sma50h_pct": -0.28,
    "vs_sma200h_pct": -14.61,
-   "volume_24h_vs_avg": 1.3,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 43.57
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.93,
    "vs_sma50h_pct": 3.09,
    "vs_sma200h_pct": 2.17,
-   "volume_24h_vs_avg": 1.58,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 4.89
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.03,
    "vs_sma50h_pct": 2.8,
    "vs_sma200h_pct": -0.01,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 0.78,
    "pct_below_7d_high": 11.85
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.99,
    "vs_sma50h_pct": 4.89,
    "vs_sma200h_pct": 3.85,
-   "volume_24h_vs_avg": 0.78,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 1.46
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.03,
    "vs_sma50h_pct": 6.82,
    "vs_sma200h_pct": 9.34,
-   "volume_24h_vs_avg": 1.29,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 0.77
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.71,
    "vs_sma50h_pct": 5.66,
    "vs_sma200h_pct": -6.9,
-   "volume_24h_vs_avg": 0.62,
+   "volume_24h_vs_avg": 0.54,
    "pct_below_7d_high": 29.77
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.32,
    "vs_sma50h_pct": 7.04,
    "vs_sma200h_pct": 3.38,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 8.66
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 0.92,
    "vs_sma200h_pct": -2.93,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 12.11
   },
   "JPM": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.52,
    "vs_sma50h_pct": 1.43,
    "vs_sma200h_pct": -2.43,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 10.67
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.47,
    "vs_sma50h_pct": 2.57,
    "vs_sma200h_pct": 3.47,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 2.1
   },
   "COST": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.5,
    "vs_sma50h_pct": 0.07,
    "vs_sma200h_pct": 2.68,
-   "volume_24h_vs_avg": 0.92,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 3.06
   },
   "LLY": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.82,
    "vs_sma50h_pct": 1.31,
    "vs_sma200h_pct": 1.98,
-   "volume_24h_vs_avg": 1.01,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 4.59
   },
   "PLTR": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
+  "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
   "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-  "Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
-  "RBC Feels Good About AI Outlook, Lascelles Says",
-  "TEAMSTERS TO PROTEST AMAZON IN CHICAGO",
-  "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
-  "Suze Orman cut her Nvidia stake, and her reason is unsettling",
-  "China’s tech giants look to ditch Nvidia chips in wake of US restrictions: report",
-  "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
-  "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
-  "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip?",
-  "Alphabet Stock (GOOGL) Looks Attractive Heading into 2027",
-  "George Kamel to a 70-Year-Old Who Wants Out: “Time in the Market Beats Timing the Market”",
-  "5 Best Battery Stocks to Buy According to Billionaires",
-  "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
-  "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
-  "Healthcare Shines, Helping Dow Notch a 7-Day Gain",
-  "WESCAN GOLDFIELDS ANNOUNCES EXTENSION OF SENERGY MARKETING AGREEMENT AND ENGAGEMENT OF INVESTING NEWS NETWORK",
+  "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+  "Tesla (TSLA) Faces Chip Venture Delays As Fremont Racism Case Adds Fresh Risk",
+  "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+  "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
+  "Automakers are axing these popular cars and SUVs for 2027",
+  "Asian tech firms lead markets higher as traders brush off Wall St swoon",
+  "Elon Musk makes staggering prediction AI investors should hear",
+  "Nvidia Lawyer Says Suspected Spy Alice Huang Asked Jensen Huang for Job During Trump’s China Visit — ‘I Find That Incredible,’ Says Lawmaker",
+  "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
+  "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
+  "Amazon Owns 11% of Rivian (RIVN). Is It the Riskiest Bet in Bezos’ Portfolio?",
+  "Why Investors Punished Asana Stock Today",
+  "Snowflake Stock Surges on Soaring Sales",
+  "What Snowflake (SNOW) Said on Its Q3 Earnings Call",
+  "​​SNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal — What’s The Nebius Connection?",
+  "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
+  "Review & Preview: An Old-School Win",
+  "Google gives American parents 3 new ways to manage screen time",
   "Jensen Huang returns to offense ahead of his Senate testimony",
+  "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?",
+  "Is ASML Holding (NasdaqGS:ASML) Getting Too Rich On Cash Flow?",
   "Broadcom (AVGO) Stock Gets Fair Value Trim As AI Optimism Meets Valuation Caution",
   "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
   "Atlassian, Skydance, and Coinbase Each Fell About 20% In November. Only 1 Is a Stock I'd Buy For 2027.",
   "JEPI and JEPQ Pay December’s First Distribution on Dec. 3. Here’s What $100,000 Collects From Each, and Why a Payout Landing in January Can Still Count on Your 2026 Taxes",
   "Super Micro Computer (SMCI) On AI Server Ramp Up Has Investors Asking If It Is Undervalued",
   "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
-  "Costco Wholesale Corporation Reports November Sales Results",
-  "Costco Is Sending Shareholders $13.3 Billion on December 4, Using 62% of Its Cash Pile for a $30 Check. Here Is What 100 to 500 Shares Earn.",
-  "Uber's Blowout Quarter Could Be Great News for Archer Aviation. Here's Why.",
-  "Circle, Coinbase stocks in focus as Fed flags possible rule delay",
-  "American Express Stock Closed at $10.26 in March 2009. $10,000 Invested Then Is Worth About $313,000."
+  "Costco Wholesale Corporation Reports November Sales Results"
  ],
  "portfolio": {
   "cash": 652.28,
@@ -291,7 +291,7 @@
     "weight_pct": 15.2,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 56.0
+    "held_h": 60.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 56.0
+    "held_h": 60.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 417.921,
     "tp": 443.508,
-    "held_h": 56.0
+    "held_h": 60.0
    }
   ],
   "max_positions": 3,
