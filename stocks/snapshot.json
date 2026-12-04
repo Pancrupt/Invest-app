@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796345084,
- "generated_at_iso": "2026-12-04 00:44 UTC",
+ "generated_at": 1796359376,
+ "generated_at_iso": "2026-12-04 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.34,
    "vs_sma50h_pct": 1.42,
    "vs_sma200h_pct": -0.66,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 4.93
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": 2.83,
    "vs_sma200h_pct": -0.25,
-   "volume_24h_vs_avg": 1.87,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 6.44
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -1.37,
    "vs_sma200h_pct": -0.61,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.03
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": -3.31,
    "vs_sma200h_pct": -9.0,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 19.7
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.59,
    "vs_sma50h_pct": -0.97,
    "vs_sma200h_pct": -14.19,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 41.95
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": 2.1,
    "vs_sma200h_pct": 0.42,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 4.55
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.97,
    "vs_sma50h_pct": 0.77,
    "vs_sma200h_pct": 0.95,
-   "volume_24h_vs_avg": 0.85,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.5
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 0.91,
    "vs_sma50h_pct": 4.85,
    "vs_sma200h_pct": 8.91,
-   "volume_24h_vs_avg": 1.69,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 1.35
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.76,
    "vs_sma50h_pct": 11.54,
    "vs_sma200h_pct": -0.11,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 21.12
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.24,
    "vs_sma50h_pct": 6.59,
    "vs_sma200h_pct": 4.3,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.62,
    "pct_below_7d_high": 7.48
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.82,
    "vs_sma50h_pct": -0.14,
    "vs_sma200h_pct": -3.18,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 12.9
   },
   "JPM": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": 1.2,
    "vs_sma200h_pct": 2.67,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 2.76
   },
   "COST": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": 0.53,
    "vs_sma200h_pct": 2.85,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 2.59
   },
   "LLY": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": -0.34,
    "vs_sma200h_pct": 0.36,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 6.06
   },
   "PLTR": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 1.22,
    "vs_sma50h_pct": 5.57,
    "vs_sma200h_pct": 5.28,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.16
   },
   "COIN": {
@@ -219,7 +219,7 @@
    "atr1h_pct": 2.6,
    "vs_sma50h_pct": -6.99,
    "vs_sma200h_pct": -24.21,
-   "volume_24h_vs_avg": 1.61,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 65.43
   },
   "UBER": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.94,
    "vs_sma50h_pct": -0.39,
    "vs_sma200h_pct": -2.91,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 10.96
   },
   "ASML": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
-  "Tesla leaves shareholders in the dark on potential SpaceX merger",
-  "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-  "No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It Out Of Jams, Says Elon Musk",
-  "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
-  "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
-  "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
-  "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-  "Meta Announces Quarterly Cash Dividend",
-  "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
-  "NVIDIA’s Jensen Huang crisis may trigger a boardroom shake-up",
-  "Nvidia or Bitcoin: Which Recent Laggard Will Have the Better 2027?",
-  "Twitch names former Google exec, Discord Chair Gilltett as CEO",
-  "Argan Q3 Earnings Call Highlights",
-  "SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends",
-  "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
-  "Credo Technology Is Down 40% in a Year as Revenue Doubles. Time to Buy?",
-  "Google-recognized token rallies amid crypto's quantum crash",
-  "Waymo Reportedly Eyes $140B Valuation In Employee Tender Talks Amid Rising Competition, Regulatory Scrutiny",
+  "SpaceX is at the center of Wall Street's wildest deal talk",
+  "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
+  "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+  "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
+  "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+  "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
+  "Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage",
+  "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+  "Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’",
+  "Most Asian stocks build on gains, bitcoin extends losses after rout",
+  "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell",
+  "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+  "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
+  "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
+  "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+  "China’s MiniMax surges after release of new M4 AI model",
+  "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+  "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
+  "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
   "Coinbase Declares ‘Code Red’: What Does It Mean for Markets?",
   "Netflix Is a Once-in-a-Decade Opportunity at This Price",
+  "As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%",
   "Coinbase, Blockchain lend Trump Media $450M to help firm repay nearly $900M in debt",
-  "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
-  "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-  "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
-  "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
-  "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-  "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
   "Prediction: Novo Stock Will Be Worth This Much by 2030",
-  "Crypto billionaires reveal their quantum playbook"
+  "Crypto billionaires reveal their quantum playbook",
+  "Nvidia admits its chips reach China: What that costs shareholders",
+  "Morgan Stanley Sees Robinhood Buying Opportunity in Crypto Selloff",
+  "Will AI and Quantum Break Bitcoin in 2027? What Experts are Saying",
+  "Bitcoin Just Hit a 2-Year Low. Warren Buffett Warned Investors About Bitcoin for Years. Here's the Smartest Move Now",
+  "Terry Smith Is Fleeing Big Tech—and Betting on These 5 Stocks"
  ],
  "portfolio": {
   "cash": 752.84,
@@ -291,7 +291,7 @@
     "weight_pct": 15.1,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 80.0
+    "held_h": 84.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.1,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 80.0
+    "held_h": 84.0
    }
   ],
   "max_positions": 3,
