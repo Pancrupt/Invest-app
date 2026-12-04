@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796376947,
- "generated_at_iso": "2026-12-04 09:35 UTC",
+ "generated_at": 1796388187,
+ "generated_at_iso": "2026-12-04 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.34,
    "vs_sma50h_pct": 1.42,
    "vs_sma200h_pct": -0.66,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 4.93
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": 2.83,
    "vs_sma200h_pct": -0.25,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 6.44
   },
   "AAPL": {
@@ -39,12 +39,12 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -1.37,
    "vs_sma200h_pct": -0.61,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.03
   },
   "MSFT": {
    "price": 467.109985,
-   "ret_1h_pct": -0.01,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -4.12,
    "ret_7d_pct": -11.53,
    "rsi14_1h": 40.8,
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.59,
    "vs_sma50h_pct": -0.97,
    "vs_sma200h_pct": -14.19,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 41.95
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": 2.1,
    "vs_sma200h_pct": 0.42,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 4.55
   },
   "META": {
@@ -188,10 +188,10 @@
   },
   "LLY": {
    "price": 1390.949951,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": 0.02,
    "ret_24h_pct": -0.43,
    "ret_7d_pct": 1.93,
-   "rsi14_1h": 26.7,
+   "rsi14_1h": 26.8,
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": -0.34,
    "vs_sma200h_pct": 0.36,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-  "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
-  "Is Nvidia Still a Millionaire-Maker Stock?",
-  "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-  "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-  "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-  "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-  "Zelestra secures $754m financing for three Texas solar projects",
+  "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+  "3 Ridiculously Cheap Dividend Stocks to Buy With $1,000 in December",
+  "What a Threatened DOJ Probe of Jensen Huang Could Mean for Nvidia Stock",
+  "What Jensen Huang's Dismal D.C. Performance Means For Nvidia",
+  "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+  "Senators Grill Jensen Huang on How Nvidia’s Singapore Sales Hit $23 Billion",
+  "Meta Wants AI Beyond Your Phone. Smart Glasses May Be Just the Beginning",
+  "Democrats Take the Gavel in January With Apple and Meta in Sight—The Hidden Trap Retail Bulls Are Ignoring",
+  "3 money managers told Bloomberg where they'd put $10K — and none picked the biggest AI stocks",
+  "Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On",
+  "Amazon Stocks Slide 2.03% While AWS Promises 10x Compute From Trainium 4",
+  "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
+  "SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting",
+  "3 ETFs That Hold Tesla In Very Different Ways",
+  "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment",
   "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
-  "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
-  "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
-  "XRP Lending Was Days From Launch. What Happens to the Token Now?",
-  "The Pentagon Is Pouring Money Into Drones: Here’s Which Stock Wins the Defense Dollars.",
-  "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-  "2 Beaten-Down Dividend Stocks to Buy and Hold Forever",
-  "Schwab's Dividend ETF Is Up About 30% in 2026. History Says What Followed Its Other Best Years.",
-  "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
-  "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-  "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
-  "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
-  "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
-  "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
-  "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-  "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
-  "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
-  "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
-  "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
-  "Cathie Wood Just Bought $13 Million of Circle Internet Across 2 ARK Funds",
-  "Hims & Hers Sinks 33% Since Its Profit Outlook Cut: “Intentionally Pacing Marketing Spend”",
-  "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?"
+  "OpenAI Reverses Its Cursor Cutoff After a New Deal With SpaceX. That’s Good News for Grok Build",
+  "Should You Buy Micron Stock Before Dec. 17?",
+  "Morgan Stanley upgrades Ford, Visteon and Rivian in 2027 auto outlook",
+  "What Has CoreWeave Stock's Fall Really Changed?",
+  "Bernstein Sees Palantir as “a Potential $100B+ ARR Decision-Making Platform.” Here’s What It Takes",
+  "Costco’s Secret Growth Engine Could Make Investors a Lot of Money",
+  "Bank of America Names Eli Lilly, ASML and Shell Among the World's Most Important Stocks",
+  "Trump Says the $1.5 Trillion Military Request “Cannot Be Cut!” That’s Great News for Palantir",
+  "Coinbase Stocks Fall 9.98% as Bitcoin Drops to a Two-Year Low",
+  "California’s Kalshi Suit Is Bad News for Coinbase. Here’s the Number That Matters",
+  "Cathie Wood buys $36.7 million worth of crypto dip",
+  "Can You Justify Buying Palantir Stock Today?",
+  "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+  "Can Netflix Stock Bounce Here As Growth Slows?"
  ],
  "portfolio": {
   "cash": 752.84,
@@ -291,7 +291,7 @@
     "weight_pct": 15.1,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 88.9
+    "held_h": 92.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.1,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 88.9
+    "held_h": 92.0
    }
   ],
   "max_positions": 3,
