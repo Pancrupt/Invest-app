@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796388187,
- "generated_at_iso": "2026-12-04 12:43 UTC",
+ "generated_at": 1796388280,
+ "generated_at_iso": "2026-12-04 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -261,8 +261,7 @@
   "Amazon Stocks Slide 2.03% While AWS Promises 10x Compute From Trainium 4",
   "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
   "SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting",
-  "3 ETFs That Hold Tesla In Very Different Ways",
-  "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment",
+  "Prediction: This High-Yield Stock Will Pay Investors More Dividends in 2027 Than Ever Before",
   "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
   "OpenAI Reverses Its Cursor Cutoff After a New Deal With SpaceX. That’s Good News for Grok Build",
   "Should You Buy Micron Stock Before Dec. 17?",
@@ -277,7 +276,8 @@
   "Cathie Wood buys $36.7 million worth of crypto dip",
   "Can You Justify Buying Palantir Stock Today?",
   "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
-  "Can Netflix Stock Bounce Here As Growth Slows?"
+  "Can Netflix Stock Bounce Here As Growth Slows?",
+  "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?"
  ],
  "portfolio": {
   "cash": 752.84,
