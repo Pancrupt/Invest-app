@@ -1,5 +1,5 @@
 {
- "ts": 1796320834,
+ "ts": 1796344987,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,45 +7,41 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796320834,
+     "ts": 1796344987,
      "equity": 991.93,
-     "bench_hold": 899.02,
-     "basket_hold": 998.19
+     "bench_hold": 901.08,
+     "basket_hold": 1011.48
     },
     "rules": {
-     "log": [
-      "купил NEAR на $282"
-     ],
-     "ts": 1796320834,
-     "equity": 938.35,
-     "bench_hold": 899.02,
-     "basket_hold": 998.19
+     "log": [],
+     "ts": 1796344987,
+     "equity": 946.99,
+     "bench_hold": 901.08,
+     "basket_hold": 1011.48
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
      "log": [
-      "V: вышел срок удержания (+0.28%)"
+      "рынок закрыт, заявка ИИ ждёт открытия"
      ],
-     "ts": 1796320834,
-     "equity": 1004.75,
-     "bench_hold": 1028.15,
-     "basket_hold": 1035.3
+     "ts": 1796344987,
+     "equity": 1005.59,
+     "bench_hold": 1027.35,
+     "basket_hold": 1034.23
     },
     "rules": {
      "log": [
-      "AAPL: стоп-лосс (-2.39%)",
-      "LLY: стоп-лосс (-2.46%)",
-      "купил TSLA на $296"
+      "COST: рынок закрыт"
      ],
-     "ts": 1796320834,
-     "equity": 987.79,
-     "bench_hold": 1028.15,
-     "basket_hold": 1035.3
+     "ts": 1796344987,
+     "equity": 985.85,
+     "bench_hold": 1027.35,
+     "basket_hold": 1034.23
     }
    }
   }
