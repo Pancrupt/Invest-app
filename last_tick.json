@@ -1,5 +1,5 @@
 {
- "ts": 1796402584,
+ "ts": 1796402653,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796402584,
+     "ts": 1796402653,
      "equity": 991.93,
-     "bench_hold": 861.79,
-     "basket_hold": 951.38
+     "bench_hold": 862.22,
+     "basket_hold": 953.28
     },
     "rules": {
-     "log": [
-      "закрыл NEAR"
-     ],
-     "ts": 1796402584,
+     "log": [],
+     "ts": 1796402653,
      "equity": 921.35,
-     "bench_hold": 861.79,
-     "basket_hold": 951.38
+     "bench_hold": 862.22,
+     "basket_hold": 953.28
     }
    }
   },
@@ -29,22 +27,20 @@
    "books": {
     "ai": {
      "log": [
-      "купил V на $101"
+      "LLY: вышел срок удержания (+3.07%)",
+      "COST: вышел срок удержания (+2.35%)"
      ],
-     "ts": 1796402584,
-     "equity": 1010.92,
-     "bench_hold": 1016.28,
-     "basket_hold": 1013.3
+     "ts": 1796402653,
+     "equity": 1010.46,
+     "bench_hold": 1015.89,
+     "basket_hold": 1012.85
     },
     "rules": {
-     "log": [
-      "TSLA: стоп-лосс (-2.64%)",
-      "купил LLY на $294"
-     ],
-     "ts": 1796402584,
-     "equity": 979.96,
-     "bench_hold": 1016.28,
-     "basket_hold": 1013.3
+     "log": [],
+     "ts": 1796402653,
+     "equity": 980.0,
+     "bench_hold": 1015.89,
+     "basket_hold": 1012.85
     }
    }
   }
