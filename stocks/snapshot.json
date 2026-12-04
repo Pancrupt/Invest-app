@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796373844,
- "generated_at_iso": "2026-12-04 08:44 UTC",
+ "generated_at": 1796376947,
+ "generated_at_iso": "2026-12-04 09:35 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -249,35 +249,35 @@
  },
  "news": [
   "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+  "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+  "Is Nvidia Still a Millionaire-Maker Stock?",
+  "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+  "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
   "Asian tech sinks as ChatGPT report sparks fresh AI panic",
   "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
   "Zelestra secures $754m financing for three Texas solar projects",
-  "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
-  "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
-  "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
-  "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-  "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
-  "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+  "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+  "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+  "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
   "XRP Lending Was Days From Launch. What Happens to the Token Now?",
   "The Pentagon Is Pouring Money Into Drones: Here’s Which Stock Wins the Defense Dollars.",
-  "Anthropic Just Got More Good News. Is the AI Stock a Buy?",
-  "Bristol Myers' Next Blood Thinner Could Challenge Eliquis. Should You Buy the Stock Before Its 2027 Results?",
-  "Bytes Technology Group (LSE:BYIT) Stock Looks Discounted Despite Its 24% One Year Run",
+  "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
+  "2 Beaten-Down Dividend Stocks to Buy and Hold Forever",
+  "Schwab's Dividend ETF Is Up About 30% in 2026. History Says What Followed Its Other Best Years.",
+  "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
   "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-  "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
-  "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+  "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
   "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
   "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
   "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+  "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
   "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
   "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
   "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
   "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
-  "Coinbase Declares ‘Code Red’: What Does It Mean for Markets?",
-  "Netflix Is a Once-in-a-Decade Opportunity at This Price",
+  "Cathie Wood Just Bought $13 Million of Circle Internet Across 2 ARK Funds",
   "Hims & Hers Sinks 33% Since Its Profit Outlook Cut: “Intentionally Pacing Marketing Spend”",
-  "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
-  "Prediction: Novo Stock Will Be Worth This Much by 2030"
+  "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?"
  ],
  "portfolio": {
   "cash": 752.84,
@@ -291,7 +291,7 @@
     "weight_pct": 15.1,
     "stop": 1339.6961000000001,
     "tp": 1463.9978,
-    "held_h": 88.0
+    "held_h": 88.9
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.1,
     "stop": 1054.915875,
     "tp": 1136.06325,
-    "held_h": 88.0
+    "held_h": 88.9
    }
   ],
   "max_positions": 3,
