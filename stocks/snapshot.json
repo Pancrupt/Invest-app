@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796431434,
- "generated_at_iso": "2026-12-05 00:43 UTC",
+ "generated_at": 1796434907,
+ "generated_at_iso": "2026-12-05 01:41 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -249,26 +249,27 @@
  },
  "news": [
   "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
-  "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+  "Nvidia delays quarterly report over Huang’s affair",
+  "Why Amazon fits this portfolio manager's defensive strategy",
+  "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+  "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+  "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
   "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
   "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
   "The FDA Is About to Rule on Psilocybin Therapy — Here’s What Investors Need to Know",
+  "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
   "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.",
-  "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen.",
-  "Elon Musk’s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
-  "Trump tells Congress to go easy on Jensen Huang after blistering testimony: 'I personally don’t want to lose Babe Ruth'",
-  "Jensen Huang and Good Governance",
-  "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-  "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
+  "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+  "Review & Preview: Endless Volatility",
   "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-  "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+  "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
+  "Is a Japan-Style Downturn Possible in the U.S.?",
   "Taking a Tech Giant’s Buyout at 58, He Plans to Wait Until 70 for His Biggest Social Security Check. His Wife, 4 Years Older, Can’t Collect Her Spousal Check Until He Files: The Wait Costs Her $151,200",
   "Is IonQ the Best Quantum Computing Stock to Hold for 10 Years?",
   "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search",
-  "Standard Chartered revises Bitcoin price targets on AI threats",
-  "Buying SPY At Once Won 38 Of 47 Dips",
-  "Only 1 of These 2 eVTOL Stocks Is Likely to Set Investors Up for Life. Here's My Pick.",
+  "Google reveals major deadline amid quantum risks",
   "OpenAI's miss exposes the AI trade's concentration problem",
+  "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
   "Morgan Stanley sends sharp warning on Circle, Coinbase",
   "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
   "No, Netflix Is Not a Value Stock: Its “P/E of 18” Includes the $2.8 Billion Break-Up Fee",
@@ -276,8 +277,7 @@
   "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
   "ASML (ASML) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
   "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
-  "Eli Lilly (LLY) Could Be 6% Below Fair Value On New Cancer Data",
-  "AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit"
+  "Eli Lilly (LLY) Could Be 6% Below Fair Value On New Cancer Data"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 8.0
+    "held_h": 9.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 4.0
+    "held_h": 5.0
    }
   ],
   "max_positions": 3,
