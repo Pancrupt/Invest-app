@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796460259,
- "generated_at_iso": "2026-12-05 08:44 UTC",
+ "generated_at": 1796466592,
+ "generated_at_iso": "2026-12-05 10:29 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.74,
+   "vs_sma200h_pct": -3.73,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,6 +248,11 @@
   }
  },
  "news": [
+  "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
+  "Is Nvidia Stock a Buy Below $140?",
+  "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
+  "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of",
+  "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
   "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
   "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
   "3 Australian Undervalued Tech Stocks For December 2026",
@@ -257,27 +262,22 @@
   "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
   "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
   "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-  "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
-  "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
-  "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
-  "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-  "CoreWeave borrows like a blue chip as its bonds trade like junk",
   "Lucid’s Gross Margin Improved. But Here’s What That Number Didn’t Tell You.",
+  "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt",
   "Trade Desk (TTD), Why Is Fresh Attention Building Around It?",
+  "Arm Is the Real Loser in OpenAI’s Revenue Stall. SoftBank Has Pledged 72% of Arm",
   "OpenAI's miss exposes the AI trade's concentration problem",
+  "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens",
   "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
   "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+  "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
   "Costco's holiday momentum just left analysts impressed",
   "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
   "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
   "Morgan Stanley sends sharp warning on Circle, Coinbase",
   "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-  "No, Netflix Is Not a Value Stock: Its “P/E of 18” Includes the $2.8 Billion Break-Up Fee",
-  "Netflix (NFLX) Suffers a Larger Drop Than the General Market: Key Insights",
-  "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
-  "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-  "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
-  "Review & Preview: Endless Volatility"
+  "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
+  "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 16.0
+    "held_h": 17.8
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 12.0
+    "held_h": 13.8
    }
   ],
   "max_positions": 3,
