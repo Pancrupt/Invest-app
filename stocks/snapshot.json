@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796434907,
- "generated_at_iso": "2026-12-05 01:41 UTC",
+ "generated_at": 1796445775,
+ "generated_at_iso": "2026-12-05 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.38,
    "vs_sma50h_pct": -0.26,
    "vs_sma200h_pct": -1.99,
-   "volume_24h_vs_avg": 1.14,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 6.53
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 2.26,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 1.03,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.85,
    "vs_sma50h_pct": -5.53,
    "vs_sma200h_pct": -11.88,
-   "volume_24h_vs_avg": 1.35,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 24.26
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 2.42,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.92,
    "vs_sma50h_pct": -0.25,
    "vs_sma200h_pct": -1.09,
-   "volume_24h_vs_avg": 1.1,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 8.17
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 1.31,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.01,
    "vs_sma50h_pct": 0.47,
    "vs_sma200h_pct": 4.98,
-   "volume_24h_vs_avg": 1.32,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.83
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 2.07,
    "vs_sma50h_pct": 2.03,
    "vs_sma200h_pct": -7.63,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.61,
    "pct_below_7d_high": 31.67
   },
   "AVGO": {
@@ -134,8 +134,8 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.74,
-   "volume_24h_vs_avg": 0.94,
+   "vs_sma200h_pct": -3.73,
+   "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.92,
    "vs_sma50h_pct": -3.11,
    "vs_sma200h_pct": -5.69,
-   "volume_24h_vs_avg": 1.03,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 16.4
   },
   "JPM": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": -1.08,
    "vs_sma200h_pct": -4.32,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.8,
    "pct_below_7d_high": 13.2
   },
   "V": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.58,
    "vs_sma50h_pct": 1.24,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.85,
    "pct_below_7d_high": 1.69
   },
   "LLY": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 1.13,
    "vs_sma50h_pct": 1.84,
    "vs_sma200h_pct": 3.43,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 5.41
   },
   "COIN": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.98,
    "vs_sma50h_pct": -1.6,
    "vs_sma200h_pct": -3.95,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 12.3
   },
   "ASML": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": 0.07,
    "vs_sma200h_pct": -8.52,
-   "volume_24h_vs_avg": 1.01,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 20.97
   }
  },
  "news": [
-  "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+  "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
+  "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+  "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+  "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+  "CoreWeave borrows like a blue chip as its bonds trade like junk",
+  "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
+  "The $25,000 Social Security Income Limit That Could Cost You",
   "Nvidia delays quarterly report over Huang’s affair",
+  "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+  "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony",
   "Why Amazon fits this portfolio manager's defensive strategy",
-  "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
-  "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
-  "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
-  "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
-  "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
-  "The FDA Is About to Rule on Psilocybin Therapy — Here’s What Investors Need to Know",
-  "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
-  "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.",
   "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
-  "Review & Preview: Endless Volatility",
-  "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+  "Cerebras Systems (CBRS) Just Fell 18%. Is Confidence Cracking?",
   "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
   "Is a Japan-Style Downturn Possible in the U.S.?",
-  "Taking a Tech Giant’s Buyout at 58, He Plans to Wait Until 70 for His Biggest Social Security Check. His Wife, 4 Years Older, Can’t Collect Her Spousal Check Until He Files: The Wait Costs Her $151,200",
-  "Is IonQ the Best Quantum Computing Stock to Hold for 10 Years?",
-  "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search",
-  "Google reveals major deadline amid quantum risks",
   "OpenAI's miss exposes the AI trade's concentration problem",
+  "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+  "Costco's holiday momentum just left analysts impressed",
   "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
+  "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
   "Morgan Stanley sends sharp warning on Circle, Coinbase",
   "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
   "No, Netflix Is Not a Value Stock: Its “P/E of 18” Includes the $2.8 Billion Break-Up Fee",
   "Netflix (NFLX) Suffers a Larger Drop Than the General Market: Key Insights",
   "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
   "ASML (ASML) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-  "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
-  "Eli Lilly (LLY) Could Be 6% Below Fair Value On New Cancer Data"
+  "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
+  "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
+  "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 9.0
+    "held_h": 12.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 5.0
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,
