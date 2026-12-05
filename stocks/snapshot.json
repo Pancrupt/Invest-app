@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796466592,
- "generated_at_iso": "2026-12-05 10:29 UTC",
+ "generated_at": 1796474587,
+ "generated_at_iso": "2026-12-05 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.73,
+   "vs_sma200h_pct": -3.74,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+  "Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs “Should No Longer Be Relied Upon”",
+  "Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?",
+  "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+  "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
+  "SCHD vs. VOO: Which One Holds Up Better When the Market Drops?",
+  "Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years",
+  "Suze Orman declared she wasn’t selling her Nvidia stake — until Jensen Huang returned. Still, she’s keeping most of it",
+  "Dutch Bros' Loyalty Program Now Drives 74% of Visits",
+  "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
+  "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026",
   "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
-  "Is Nvidia Stock a Buy Below $140?",
-  "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
-  "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of",
-  "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
-  "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
-  "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
-  "3 Australian Undervalued Tech Stocks For December 2026",
-  "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
-  "Jensen Huang Says He Communicates With Trump, Howard Lutnick As His Two Primary White House Contacts",
-  "Elon Musk agrees Bitcoin can recover from crash",
-  "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-  "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
-  "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-  "Lucid’s Gross Margin Improved. But Here’s What That Number Didn’t Tell You.",
-  "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt",
-  "Trade Desk (TTD), Why Is Fresh Attention Building Around It?",
-  "Arm Is the Real Loser in OpenAI’s Revenue Stall. SoftBank Has Pledged 72% of Arm",
-  "OpenAI's miss exposes the AI trade's concentration problem",
+  "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
+  "Clarivate Stock Gets An AI Platform Boost With IPOne Partnerships",
+  "Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024",
+  "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here’s What That Means for Alphabet",
+  "3 Great Canadian Lithium Stocks To Own In December 2026",
+  "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
+  "Want $500 a Month in Dividend Income? Here's How to Do It With 3 Fidelity ETFs",
+  "Lawrence Solomon: Israel rewrites economics with both guns and butter",
+  "Could Coinbase Really Climb %71? Goldman Sachs Just Cut Its Target for the Third Time Since October",
   "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens",
+  "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
   "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
   "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
   "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
   "Costco's holiday momentum just left analysts impressed",
   "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
-  "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-  "Morgan Stanley sends sharp warning on Circle, Coinbase",
-  "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-  "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
-  "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets"
+  "Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035",
+  "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 17.8
+    "held_h": 20.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 13.8
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
