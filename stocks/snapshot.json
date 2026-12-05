@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796445847,
- "generated_at_iso": "2026-12-05 04:44 UTC",
+ "generated_at": 1796460183,
+ "generated_at_iso": "2026-12-05 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.73,
+   "vs_sma200h_pct": -3.74,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,23 +248,24 @@
   }
  },
  "news": [
+  "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+  "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
+  "3 Australian Undervalued Tech Stocks For December 2026",
+  "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
+  "Jensen Huang Says He Communicates With Trump, Howard Lutnick As His Two Primary White House Contacts",
+  "Elon Musk agrees Bitcoin can recover from crash",
+  "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
+  "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
+  "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
   "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
   "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
   "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
   "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
   "CoreWeave borrows like a blue chip as its bonds trade like junk",
-  "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-  "The $25,000 Social Security Income Limit That Could Cost You",
-  "Nvidia delays quarterly report over Huang’s affair",
-  "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-  "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-  "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony",
-  "Why Amazon fits this portfolio manager's defensive strategy",
-  "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
-  "Cerebras Systems (CBRS) Just Fell 18%. Is Confidence Cracking?",
-  "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
-  "Is a Japan-Style Downturn Possible in the U.S.?",
+  "Lucid’s Gross Margin Improved. But Here’s What That Number Didn’t Tell You.",
+  "Trade Desk (TTD), Why Is Fresh Attention Building Around It?",
   "OpenAI's miss exposes the AI trade's concentration problem",
+  "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
   "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
   "Costco's holiday momentum just left analysts impressed",
   "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
@@ -273,11 +274,10 @@
   "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
   "No, Netflix Is Not a Value Stock: Its “P/E of 18” Includes the $2.8 Billion Break-Up Fee",
   "Netflix (NFLX) Suffers a Larger Drop Than the General Market: Key Insights",
-  "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
-  "ASML (ASML) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
   "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
   "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-  "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor"
+  "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
+  "Review & Preview: Endless Volatility"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 12.0
+    "held_h": 16.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 8.0
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
