@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796532249,
- "generated_at_iso": "2026-12-06 04:44 UTC",
+ "generated_at": 1796546575,
+ "generated_at_iso": "2026-12-06 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,11 @@
   }
  },
  "news": [
+  "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
+  "Trump’s crackdown on Chinese AI puts $300m Nscale funding deal at risk",
+  "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
+  "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
+  "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
   "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
   "Elon Musk has Tesla and SpaceX investors facing a big decision",
   "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
@@ -256,19 +261,15 @@
   "Apple, Google and Microsoft issue a rare warning on encryption",
   "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
   "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
-  "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
-  "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
-  "Musk Is “99% Confident” FSD Will Work Everywhere on Earth. China Just Gave Only a Partial Nod",
   "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
   "Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?",
   "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
-  "Here's What Would Get Me off the Sidelines on Palantir Stock",
   "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
   "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
   "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
   "3 Businesses That Get Better as They Get Bigger. I’d Hold Them for a Decade.",
-  "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
   "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
+  "Here's What Would Get Me off the Sidelines on Palantir Stock",
   "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
   "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
   "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
@@ -276,8 +277,7 @@
   "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
   "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
   "Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus",
-  "Netflix appears to have a movie night problem as YouTube surges",
-  "Jobs report shakes up 2027 Fed rate bets"
+  "Netflix appears to have a movie night problem as YouTube surges"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 36.0
+    "held_h": 40.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 32.0
+    "held_h": 36.0
    }
   ],
   "max_positions": 3,
