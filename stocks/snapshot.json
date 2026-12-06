@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796551980,
- "generated_at_iso": "2026-12-06 10:13 UTC",
+ "generated_at": 1796560983,
+ "generated_at_iso": "2026-12-06 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,27 +248,28 @@
   }
  },
  "news": [
-  "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
-  "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-  "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
-  "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
-  "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
-  "Trump’s crackdown on Chinese AI puts $300m Nscale funding deal at risk",
-  "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
-  "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
-  "SpaceX Is Leasing $51.3 Billion of Nvidia GPUs at 8.28%. Here’s the Rent It Has to Earn",
-  "Musk Says EU-Wide and China FSD Approval Could Come “This Month.” That’s a New Front Against BYD",
-  "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
-  "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
-  "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
-  "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-  "Why Anthropic Is a Must-Own Stock",
-  "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
-  "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
-  "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
-  "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-  "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+  "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+  "Dow Jones Futures Loom; Nvidia Accounting, 23-Hour Stock Market Trading In Focus",
+  "Business People: C.H. Robinson taps former Tesla exec to lead HR",
+  "I’m 45 and tired of the volatility of the stock market. Can’t I just park my cash in high-yield savings until I retire?",
+  "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks",
+  "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027.",
+  "4 AI Stocks I'd Be Buying Headed Into 2027",
+  "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing.",
+  "All It Takes Is $5,000 Invested in Each of These 3 Dividend Stocks to Generate $725 in Passive Income in 2027",
+  "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape",
+  "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies",
+  "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+  "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
+  "Don’t Ignore These 2 Numbers if You Own CrowdStrike Stock",
+  "Should You Avoid Nike's Stock, Even Down 80% From Its Peak?",
+  "Northrop Grumman's New Space Rocket Still Not Ready for Primetime -- So It's Asking SpaceX for Help",
+  "How Much Do Costco Memberships Really Contribute to Profit?",
+  "Democrats Just Swept Congress — Here's What It Means for Marijuana Stocks in 2027",
+  "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
+  "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
   "1 Reason to Buy Visa Stock as Holiday Shopping Hits a Record",
+  "Eli Lilly Is Up 40% in a Year. Guggenheim Still Sees Room to Run to $1,553",
   "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
   "Here's What Would Get Me off the Sidelines on Palantir Stock",
   "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
@@ -276,8 +277,7 @@
   "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
   "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
   "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
-  "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-  "Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus"
+  "This International ETF Has Been Around Since 2007, and It Has Beaten EFA Over 10 Years"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 41.5
+    "held_h": 44.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 37.5
+    "held_h": 40.0
    }
   ],
   "max_positions": 3,
