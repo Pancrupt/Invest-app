@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796517853,
- "generated_at_iso": "2026-12-06 00:44 UTC",
+ "generated_at": 1796520978,
+ "generated_at_iso": "2026-12-06 01:36 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,24 +248,25 @@
   }
  },
  "news": [
+  "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
+  "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+  "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+  "Musk Is “99% Confident” FSD Will Work Everywhere on Earth. China Just Gave Only a Partial Nod",
+  "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
+  "Musk Says “Demand Exceeds Production Right Now” at Tesla. Europe’s November Numbers Back Him",
   "Prediction: The AI Trade Will Do This by the End of 2027",
   "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
   "Tesla's European Comeback Is in Full Swing, but There's a Catch",
   "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-  "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
   "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
   "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
   "Mark Zuckerberg, Meta give Wall Street something to consider",
   "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-  "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
-  "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
-  "Maybe We'd Like to See These Guys Broken Up': Elizabeth Warren Takes Aim at Nvidia",
-  "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
-  "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
-  "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
-  "Nvidia faces major governance and financial transparency risk",
+  "Here's What Would Get Me off the Sidelines on Palantir Stock",
+  "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
   "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
   "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+  "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
   "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
   "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
   "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
@@ -276,7 +277,6 @@
   "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
   "Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to Prove the Cash Keeps Coming",
   "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
-  "Netflix Stock’s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip?",
   "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?"
  ],
  "portfolio": {
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 32.0
+    "held_h": 32.9
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 28.0
+    "held_h": 28.9
    }
   ],
   "max_positions": 3,
