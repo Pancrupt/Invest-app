@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796584220,
- "generated_at_iso": "2026-12-06 19:10 UTC",
+ "generated_at": 1796589788,
+ "generated_at_iso": "2026-12-06 20:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,25 +248,25 @@
   }
  },
  "news": [
-  "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
+  "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
   "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-  "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
-  "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
-  "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
-  "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027?",
-  "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
-  "When Stocks Fell Nearly 20% in 2022, JEPI’s Monthly Check Rose More Than 50%. XYLD’s and LQD’s Rose Less",
-  "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
-  "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
+  "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
+  "No Customer Is as Demanding as Elon': Michael Dell on Building Musk's AI Supercomputer in 122 Days",
+  "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
+  "The Stock Market Is Doing Something for Only the 8th Time in 76 Years, and History Says It's Clear What Comes Next for Stocks",
+  "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+  "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
+  "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+  "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation”",
+  "2 Healthcare Stocks That Keep Raising Guidance — and Why Many Investors Keep Ignoring Them",
+  "Why EVs Became So Popular (Again)",
+  "1 Reason Quantum Computing Inc. (QUBT) Could Be the Best Quantum Computing Stock to Buy Before 2027",
   "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
   "2 Top Cloud Stocks to Buy for 2027 and Beyond",
   "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.",
-  "Haleon And 2 British AI Healthcare Stocks To Watch",
-  "Is Corning (GLW) Reasonably Priced After A 310% Run?",
-  "Annaly Capital Now Yields 16.9%, but Its 10-Year Annualized Return Is Just 4.2%",
-  "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
-  "What SpaceX’s Plans to Rent AI Computing Capacity Means for Anthropic",
-  "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy and Hold for 10 Years.",
+  "She’ll Move Her $40,000 Emergency Fund Into Stocks Because Her LTC Policy Has Her Covered. The First 90 Days Will Cost Her $27,000 in Shares",
+  "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
+  "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
   "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
   "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
   "Visa (V): A Payments Compounder Adapting to Stablecoins",
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 50.5
+    "held_h": 52.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 46.4
+    "held_h": 48.0
    }
   ],
   "max_positions": 3,
