@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796575455,
- "generated_at_iso": "2026-12-06 16:44 UTC",
+ "generated_at": 1796584220,
+ "generated_at_iso": "2026-12-06 19:10 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock",
+  "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
   "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-  "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
-  "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick",
-  "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
-  "Goldman Sachs sends a strong signal to Nvidia stock investors",
-  "Nvidia's Q-10 Report Is Late. Here's What You Need to Know.",
-  "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
-  "Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch",
-  "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
-  "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-  "3 Popular AI Stocks to Sell Before They Fall Up to 94% in 2027, According to Wall Street",
-  "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
-  "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial",
-  "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-  "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That’s a Warning for Tesla",
-  "Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite",
-  "Jim Cramer singles out one stock from Buffett's investing empire",
-  "Bloomberg’s Mark Gurman Says Apple Is a Year Behind on AI Agents",
+  "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
+  "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+  "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
+  "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027?",
+  "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+  "When Stocks Fell Nearly 20% in 2022, JEPI’s Monthly Check Rose More Than 50%. XYLD’s and LQD’s Rose Less",
+  "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
+  "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
+  "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
+  "2 Top Cloud Stocks to Buy for 2027 and Beyond",
+  "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.",
+  "Haleon And 2 British AI Healthcare Stocks To Watch",
+  "Is Corning (GLW) Reasonably Priced After A 310% Run?",
+  "Annaly Capital Now Yields 16.9%, but Its 10-Year Annualized Return Is Just 4.2%",
+  "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
+  "What SpaceX’s Plans to Rent AI Computing Capacity Means for Anthropic",
+  "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy and Hold for 10 Years.",
+  "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
   "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
   "Visa (V): A Payments Compounder Adapting to Stablecoins",
   "The Best 3 Healthcare Stocks to Buy for 2027",
   "Netflix Is Down 36% This Year and Looks Cheap. Is a $2.8 Billion One-Time Fee Hiding the Real Picture?",
   "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
+  "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
   "Mark Cuban Admits “I Was Wrong” on Crypto. That’s a Problem for Coinbase’s Growth Beyond Trading",
+  "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That’s a Warning for Tesla",
   "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
-  "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
-  "How Much Do Costco Memberships Really Contribute to Profit?",
-  "1 Reason to Buy Visa Stock as Holiday Shopping Hits a Record",
-  "Eli Lilly Is Up 40% in a Year. Guggenheim Still Sees Room to Run to $1,553"
+  "Fed Decision, Crypto Panic and Other Key Things to Watch this Week"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 48.0
+    "held_h": 50.5
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 44.0
+    "held_h": 46.4
    }
   ],
   "max_positions": 3,
