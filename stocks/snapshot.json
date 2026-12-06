@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796520978,
- "generated_at_iso": "2026-12-06 01:36 UTC",
+ "generated_at": 1796532179,
+ "generated_at_iso": "2026-12-06 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.73,
+   "vs_sma200h_pct": -3.74,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
   "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+  "Elon Musk has Tesla and SpaceX investors facing a big decision",
+  "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+  "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+  "Bank of America delivers a clear 2027 message on Amazon stock",
+  "Apple, Google and Microsoft issue a rare warning on encryption",
+  "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+  "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+  "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
   "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
   "Musk Is “99% Confident” FSD Will Work Everywhere on Earth. China Just Gave Only a Partial Nod",
-  "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
-  "Musk Says “Demand Exceeds Production Right Now” at Tesla. Europe’s November Numbers Back Him",
-  "Prediction: The AI Trade Will Do This by the End of 2027",
-  "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
-  "Tesla's European Comeback Is in Full Swing, but There's a Catch",
-  "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-  "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
-  "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
-  "Mark Zuckerberg, Meta give Wall Street something to consider",
-  "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
+  "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+  "Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?",
+  "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
   "Here's What Would Get Me off the Sidelines on Palantir Stock",
-  "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
-  "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
-  "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+  "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
+  "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+  "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
+  "3 Businesses That Get Better as They Get Bigger. I’d Hold Them for a Decade.",
   "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+  "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
+  "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+  "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
   "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
   "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
   "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
   "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
   "Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus",
   "Netflix appears to have a movie night problem as YouTube surges",
-  "Jobs report shakes up 2027 Fed rate bets",
-  "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
-  "Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to Prove the Cash Keeps Coming",
-  "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
-  "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?"
+  "Jobs report shakes up 2027 Fed rate bets"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 32.9
+    "held_h": 36.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 28.9
+    "held_h": 32.0
    }
   ],
   "max_positions": 3,
