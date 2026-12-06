@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796546651,
- "generated_at_iso": "2026-12-06 08:44 UTC",
+ "generated_at": 1796551980,
+ "generated_at_iso": "2026-12-06 10:13 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.74,
+   "vs_sma200h_pct": -3.73,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,26 +248,27 @@
   }
  },
  "news": [
+  "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
+  "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+  "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+  "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
   "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
   "Trump’s crackdown on Chinese AI puts $300m Nscale funding deal at risk",
   "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
+  "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
+  "SpaceX Is Leasing $51.3 Billion of Nvidia GPUs at 8.28%. Here’s the Rent It Has to Earn",
+  "Musk Says EU-Wide and China FSD Approval Could Come “This Month.” That’s a New Front Against BYD",
+  "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
   "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
   "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
   "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-  "Elon Musk has Tesla and SpaceX investors facing a big decision",
-  "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
-  "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
-  "Bank of America delivers a clear 2027 message on Amazon stock",
-  "Apple, Google and Microsoft issue a rare warning on encryption",
-  "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+  "Why Anthropic Is a Must-Own Stock",
   "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
+  "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
   "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
-  "Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?",
-  "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
   "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
   "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
-  "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
-  "3 Businesses That Get Better as They Get Bigger. I’d Hold Them for a Decade.",
+  "1 Reason to Buy Visa Stock as Holiday Shopping Hits a Record",
   "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
   "Here's What Would Get Me off the Sidelines on Palantir Stock",
   "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
@@ -276,8 +277,7 @@
   "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
   "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
   "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-  "Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus",
-  "Netflix appears to have a movie night problem as YouTube surges"
+  "Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 40.0
+    "held_h": 41.5
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 36.0
+    "held_h": 37.5
    }
   ],
   "max_positions": 3,
