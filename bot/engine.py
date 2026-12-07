@@ -19,6 +19,7 @@ from portfolio import MAX_POSITION_PCT, MAX_POSITIONS, STATE_ROOT, Book, load_js
 
 STRATEGIES = ("ai", "rules")
 ORDER_TTL_H = {"crypto": 6, "stocks": 30}  # заявка ИИ протухает, если её не успели исполнить
+MIN_REWARD_RISK = 4.0  # цель/стоп не хуже 1 к 4: покупку с меньшим соотношением движок отклоняет
 LIMITS = {"size_pct": (1, MAX_POSITION_PCT), "stop_pct": (1.5, 15), "take_profit_pct": (1.5, 60), "max_hold_h": (4, 336)}
 
 
@@ -50,7 +51,10 @@ def validate_orders(doc, universe):
                     break
                 n[k] = clamp(a[k], lo, hi)
             else:
-                acts.append(n)
+                if n["take_profit_pct"] < MIN_REWARD_RISK * n["stop_pct"] - 1e-9:
+                    errs.append(f"actions[{i}] {s}: цель {n['take_profit_pct']}% меньше {MIN_REWARD_RISK:g}× стопа {n['stop_pct']}%")
+                else:
+                    acts.append(n)
             continue
         acts.append(n)
     return errs, acts
