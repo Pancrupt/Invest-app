@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796632980,
- "generated_at_iso": "2026-12-07 08:43 UTC",
+ "generated_at": 1796633067,
+ "generated_at_iso": "2026-12-07 08:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.73,
+   "vs_sma200h_pct": -3.74,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -252,6 +252,7 @@
   "Tech Turmoil to Roll Into This Week: Market Analysis",
   "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
   "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+  "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
   "Zacks Industry Outlook Highlights Dell and Apple",
   "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing",
   "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
@@ -266,10 +267,8 @@
   "AI chip pullback risks: the stocks most exposed to further downside",
   "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
   "Stock Market: Will S&P 500 Open Up or Down Today?",
-  "Microsoft Just Had Its Worst Week Since 2020. A 68-Year-Old’s 2,200 Shares Fell Below $1 Million on Friday, and the Last Four Falls This Deep All Got Worse Before They Ended",
   "Musk Says the World Makes “Around 20 Gigawatts of AI Chips” a Year. He Wants 50 Times That",
   "Broadcom And 2 More Top Value Stocks To Watch",
-  "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
   "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
   "What Costco Wholesale Doubters Missed",
   "Investors hope Broadcom earnings can right markets",
@@ -277,7 +276,8 @@
   "JPMorgan backs five European business services stocks for 2027",
   "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
   "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
-  "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October"
+  "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+  "Commvault Systems and eToro have been highlighted as Zacks Bull and Bear of the Day"
  ],
  "portfolio": {
   "cash": 808.5,
