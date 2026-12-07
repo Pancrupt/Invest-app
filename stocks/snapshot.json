@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796604270,
- "generated_at_iso": "2026-12-07 00:44 UTC",
+ "generated_at": 1796608197,
+ "generated_at_iso": "2026-12-07 01:49 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.74,
+   "vs_sma200h_pct": -3.73,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Dow Jones Futures Waver With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+  "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+  "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
   "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+  "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
   "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
   "Microsoft And 2 Top Undervalued Stocks To Watch",
   "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
   "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
   "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
   "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
-  "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
+  "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
   "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
   "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
   "Goldman Warns of “Not Enough Data Center Shells” by 2028. Micron Has 75% of 2027 Sold",
   "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
   "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
-  "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
-  "Washington Just Approved 1 Million AI Data Centers in Space. Elon Musk's Head Start Could Be Worth Billions.",
+  "They Move $800,000 Into a Medicaid Trust at the Market’s October Peak. Stocks Fall 11.6%, but if He Needs a Nursing Home Within Five Years, Medicaid’s Penalty Runs on the Full $800,000",
+  "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+  "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
   "With Warren Buffett Gone, Berkshire Braces for Activists Who Could Target Its $357 Billion Cash Pile",
-  "These 2 Stocks Dropped in 2026. Here’s Why They Could Bounce Back Next Year",
   "Broadcom's $115B AI promise faces its biggest test yet",
-  "What Is Alphabet (GOOGL) Turning Google Search Into By 2027?",
   "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
   "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story.",
   "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation”",
+  "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
   "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
   "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
   "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
-  "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
-  "Visa (V): A Payments Compounder Adapting to Stablecoins",
-  "The Best 3 Healthcare Stocks to Buy for 2027",
-  "Netflix Is Down 36% This Year and Looks Cheap. Is a $2.8 Billion One-Time Fee Hiding the Real Picture?"
+  "ArcelorMittal (ENXTAM:MT) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
+  "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 56.0
+    "held_h": 57.1
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 52.0
+    "held_h": 53.1
    }
   ],
   "max_positions": 3,
