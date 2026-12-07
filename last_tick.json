@@ -1,5 +1,5 @@
 {
- "ts": 1796647486,
+ "ts": 1796661789,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,39 +7,43 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796647486,
+     "ts": 1796661789,
      "equity": 991.93,
-     "bench_hold": 800.16,
-     "basket_hold": 890.39
+     "bench_hold": 808.56,
+     "basket_hold": 886.72
     },
     "rules": {
      "log": [],
-     "ts": 1796647486,
+     "ts": 1796661789,
      "equity": 921.35,
-     "bench_hold": 800.16,
-     "basket_hold": 890.39
+     "bench_hold": 808.56,
+     "basket_hold": 886.72
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
      "log": [
-      "рынок закрыт, заявка ИИ ждёт открытия"
+      "V: вышел срок удержания (+0.36%)",
+      "купил LLY на $101"
      ],
-     "ts": 1796647486,
-     "equity": 1010.08,
-     "bench_hold": 1011.93,
-     "basket_hold": 1006.51
+     "ts": 1796661789,
+     "equity": 1010.71,
+     "bench_hold": 1001.17,
+     "basket_hold": 998.67
     },
     "rules": {
-     "log": [],
-     "ts": 1796647486,
-     "equity": 979.24,
-     "bench_hold": 1011.93,
-     "basket_hold": 1006.51
+     "log": [
+      "LLY: вышел срок удержания (-0.91%)",
+      "купил META на $293"
+     ],
+     "ts": 1796661789,
+     "equity": 977.29,
+     "bench_hold": 1001.17,
+     "basket_hold": 998.67
     }
    }
   }
