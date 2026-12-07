@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796642417,
- "generated_at_iso": "2026-12-07 11:20 UTC",
+ "generated_at": 1796647393,
+ "generated_at_iso": "2026-12-07 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -0.11,
    "vs_sma200h_pct": -2.61,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.19
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 4.33
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.91,
    "vs_sma50h_pct": -6.86,
    "vs_sma200h_pct": -19.68,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 51.27
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -0.35,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 6.86
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.06,
    "vs_sma50h_pct": -0.29,
    "vs_sma200h_pct": 0.73,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 4.8
   },
   "TSLA": {
@@ -134,7 +134,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 1.55,
    "vs_sma50h_pct": -2.0,
-   "vs_sma200h_pct": -3.73,
+   "vs_sma200h_pct": -3.74,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 16.6
   },
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Why John Morgan spends $700M a year on advertising his law firm",
-  "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
-  "Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
-  "Wall Street’s 2027 Stock Market Forecasts Are In. Here’s Why I’m Ignoring Them.",
-  "SMART GLASSES AND SPATIAL AI TAKE OVER BRUSSELS AS UNITEDXR EUROPE OPENS",
-  "Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted.",
-  "Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents?",
-  "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus",
-  "Update: US Department of State Reportedly Concerned Over UK Government Proposal to Extend BBC Licensing Fee to Streaming Platforms",
-  "Somber AI Mood Clouds Asian Stock Markets",
-  "Stock Market Investors Get Bad News As President Trump's Economy Hits a $2 Trillion Milestone",
-  "‘Senior Management Failed to Set an Appropriate Tone at the Top’: Jensen Huang’s Nvidia Just Sent Shareholders a Warning in Its Own Words. What It Means for a 62-Year-Old With $580,000 in the Stock Before Wednesday’s Deadline",
-  "Five Things Moving Markets: Nvidia Financial Disclosures, Fed Rate Decision and AI Security Concerns: Dow Jones, S&P, Nasdaq, Wall Street Futures",
-  "‘Huge red flag.’ Trump’s unprecedented push for state ownership could soon include Nvidia",
-  "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
-  "LGES battery production hit by cyberattack",
-  "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory",
-  "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
-  "This Week In Electric Vehicles - Low Speed Mobility Surge Drives Global Market Expansion",
-  "Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good News for Alphabet’s Margins",
-  "Jamie Dimon Says It’s Like “Buying A Fire Extinguisher From The Arsonists” As AI Could Force Banks Into a $25 Billion Encryption Rush",
-  "J.P. Morgan turns cautious on Renk as battlefield technology shifts; stock down 5%",
-  "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
-  "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
-  "British rival to Palantir backed by Schroders in $30m funding deal",
-  "Broadcom And 2 More Top Value Stocks To Watch",
-  "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
-  "The Zacks Analyst Blog Highlights Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood",
-  "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
-  "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD"
+  "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
+  "Musk’s plans for SpaceX and Tesla mega-merger collapse",
+  "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation",
+  "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix",
+  "Tesla and SpaceX Won't Merge After All. The Former is Plummeting, the Latter is Surging.",
+  "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
+  "Tesla and SpaceX call off merger talks after failing to agree to terms",
+  "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?",
+  "Nvidia faces fresh uncertainty as Justice Department expands scrutiny",
+  "Canarys Automations Ltd (NSE:CANARYS) (Q2 2027) Earnings Call Highlights: AI-Driven Margin ...",
+  "Vertiv Holdings Fell 18% This Month: It Still Has Doubling Potential Followiing Re-Ratings According to This Wall Street Pro",
+  "Broadcom Stock At $317 Before Its Wednesday Report",
+  "6 Of 8 Fed-Hike Dips Ended Higher. Buy Now?",
+  "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
+  "4 High-Yield Dividend Stocks That Are Perfect Picks for 2027",
+  "Should You Forget Joby Aviation and Archer Aviation and Buy Beta Technologies Instead?",
+  "Why private equity may be eyeing law firms like Morgan & Morgan",
+  "LLY Stock Gets A Wall Street Boost: Why William Blair Sees More Room For Eli Lilly In Obesity And Alzheimer’s",
+  "Rent Cooled To 2.8%. So Why A Fed Hike?",
+  "Can Uber Stock Hit $97?",
+  "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
+  "Eli Lilly Is “Worth 7 Novo Nordisks.” Can the FDA’s Nod for Novo’s Higher-Dose Ozempic Pill Close the Gap?",
+  "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
+  "Opinion: 16x Earnings Would Put Broadcom Stock Back at $482. Its 5-Year Average Is 24x",
+  "Can You Wait Years For Coinbase Stock To Recover?",
+  "AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline",
+  "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+  "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+  "Binance Puts $10 Million Into Post-Quantum Grants After OKX’s Call for an Industry Fund",
+  "BlossomHill Therapeutics Announces Senior Leadership Changes"
  ],
  "portfolio": {
   "cash": 808.5,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 425.19132,
     "tp": 442.907625,
-    "held_h": 66.6
+    "held_h": 68.0
    },
    {
     "symbol": "COST",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 62.6
+    "held_h": 64.0
    }
   ],
   "max_positions": 3,
