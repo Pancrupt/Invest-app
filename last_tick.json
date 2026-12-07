@@ -1,5 +1,5 @@
 {
- "ts": 1796661875,
+ "ts": 1796676178,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796661875,
+     "ts": 1796676178,
      "equity": 991.93,
-     "bench_hold": 809.93,
-     "basket_hold": 887.54
+     "bench_hold": 813.82,
+     "basket_hold": 891.99
     },
     "rules": {
      "log": [],
-     "ts": 1796661875,
+     "ts": 1796676178,
      "equity": 921.35,
-     "bench_hold": 809.93,
-     "basket_hold": 887.54
+     "bench_hold": 813.82,
+     "basket_hold": 891.99
     }
    }
   },
@@ -26,20 +26,18 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил META на $81"
-     ],
-     "ts": 1796661875,
-     "equity": 1010.62,
-     "bench_hold": 1001.6,
-     "basket_hold": 999.28
+     "log": [],
+     "ts": 1796676178,
+     "equity": 1010.13,
+     "bench_hold": 1001.75,
+     "basket_hold": 1000.37
     },
     "rules": {
      "log": [],
-     "ts": 1796661875,
-     "equity": 978.03,
-     "bench_hold": 1001.6,
-     "basket_hold": 999.28
+     "ts": 1796676178,
+     "equity": 977.67,
+     "bench_hold": 1001.75,
+     "basket_hold": 1000.37
     }
    }
   }
