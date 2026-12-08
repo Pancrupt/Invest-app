@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796694519,
- "generated_at_iso": "2026-12-08 01:48 UTC",
+ "generated_at": 1796704981,
+ "generated_at_iso": "2026-12-08 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.41,
    "vs_sma50h_pct": -1.38,
    "vs_sma200h_pct": -2.72,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 7.56
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.69,
    "vs_sma50h_pct": -2.01,
    "vs_sma200h_pct": -3.78,
-   "volume_24h_vs_avg": 2.25,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 8.89
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.6,
    "vs_sma50h_pct": -0.31,
    "vs_sma200h_pct": 0.1,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 3.25
   },
   "MSFT": {
@@ -51,19 +51,19 @@
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -2.79,
    "vs_sma200h_pct": -9.73,
-   "volume_24h_vs_avg": 1.32,
+   "volume_24h_vs_avg": 0.85,
    "pct_below_7d_high": 21.93
   },
   "NVDA": {
    "price": 130.869995,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -14.54,
    "ret_7d_pct": -35.98,
    "rsi14_1h": 28.6,
    "atr1h_pct": 2.17,
    "vs_sma50h_pct": -10.56,
    "vs_sma200h_pct": -22.91,
-   "volume_24h_vs_avg": 2.44,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 59.81
   },
   "AMZN": {
@@ -71,23 +71,23 @@
    "ret_1h_pct": -0.02,
    "ret_24h_pct": -2.26,
    "ret_7d_pct": 2.61,
-   "rsi14_1h": 57.9,
+   "rsi14_1h": 58.0,
    "atr1h_pct": 0.85,
    "vs_sma50h_pct": -0.48,
    "vs_sma200h_pct": -0.88,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 7.85
   },
   "GOOGL": {
    "price": 287.75,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": -0.01,
    "ret_24h_pct": -1.53,
    "ret_7d_pct": 1.76,
    "rsi14_1h": 53.7,
    "atr1h_pct": 0.77,
    "vs_sma50h_pct": -0.33,
    "vs_sma200h_pct": -0.14,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 5.98
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.17,
    "vs_sma50h_pct": 2.18,
    "vs_sma200h_pct": 4.63,
-   "volume_24h_vs_avg": 1.16,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 1.31
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.65,
    "vs_sma50h_pct": -9.51,
    "vs_sma200h_pct": -5.6,
-   "volume_24h_vs_avg": 3.19,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 16.94
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 2.26,
    "vs_sma50h_pct": -3.93,
    "vs_sma200h_pct": -11.53,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 38.56
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": -4.79,
    "vs_sma200h_pct": -5.61,
-   "volume_24h_vs_avg": 0.79,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 19.21
   },
   "NFLX": {
@@ -146,7 +146,7 @@
    "rsi14_1h": 45.0,
    "atr1h_pct": 0.97,
    "vs_sma50h_pct": -1.6,
-   "vs_sma200h_pct": -3.83,
+   "vs_sma200h_pct": -3.82,
    "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 14.43
   },
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.58,
    "vs_sma50h_pct": -2.03,
    "vs_sma200h_pct": -5.04,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 14.3
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": 0.78,
    "vs_sma200h_pct": 2.96,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 2.0
   },
   "COST": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": 0.35,
    "vs_sma200h_pct": 2.31,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 2.46
   },
   "LLY": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": 1.71,
    "vs_sma200h_pct": 2.31,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.27
   },
   "PLTR": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.99,
    "vs_sma50h_pct": -2.42,
    "vs_sma200h_pct": -4.88,
-   "volume_24h_vs_avg": 1.17,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 13.53
   },
   "ASML": {
@@ -241,7 +241,7 @@
    "ret_7d_pct": -13.29,
    "rsi14_1h": 53.7,
    "atr1h_pct": 1.14,
-   "vs_sma50h_pct": 0.45,
+   "vs_sma50h_pct": 0.44,
    "vs_sma200h_pct": -7.21,
    "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 18.15
@@ -249,35 +249,35 @@
  },
  "news": [
   "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-  "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
-  "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
-  "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
-  "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-  "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell?",
-  "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun — and Nvidia Is the 'First AI Major to Fall'",
-  "Nvidia Asked General Counsel If He Would Quit If Huang Was Reinstated",
-  "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-  "Audio Inspection Launch Could Sharpen The Case For Zscaler (ZS) Stock",
-  "Amazon favored to build UK’s biggest data center in Teesside- ITV",
-  "Elon Musk sends strong signal to Tesla and SpaceX stock investors",
-  "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
-  "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-  "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-  "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-  "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
-  "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+  "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+  "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+  "Tesla (TSLA) Shares Just Hit a Speed Bump. Here’s What Went Wrong",
+  "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
+  "Nvidia Lawyer Saw ‘No Red Flags’ On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+  "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+  "Why NVIDIA Fell Even As Profit Rose",
+  "‘I Think Jensen Needs to Resign,’ Suze Orman Says, and She Just Bet Her Nvidia Shares Are Worth More Than the CEO Running the Company. Here’s What Selling Would Cost a 68-Year-Old With $250,000 in the Stock",
+  "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+  "Why one Nvidia bull keeps less tech than the S&P 500",
+  "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+  "Asian stocks mostly rise after two-day drop but AI worries linger",
+  "Here's Why Tesla Stock Crashed Today",
+  "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+  "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+  "Micron's big run hits a surprising speed bump",
+  "Where Will SpaceX and Anthropic Stock Trade in 2027? Here's What 5 Blockbuster IPOs Can Tell Us.",
+  "Asia stocks mixed as AI jitters persist; investors await RBA decision",
+  "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+  "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+  "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
+  "Harbour BioMed Appoints Dr. Philip Just Larsen as Scientific Advisor for Obesity and Metabolic Diseases",
+  "Lights Out, Spending's Up - Late-Night Visitor Spending at Grand Prix Week Nearly Doubled[1]: Visa",
   "Mounjaro tops India drug sales as market grows 10.5%",
   "Netflix CEO Reaffirms TV-First Strategy Even As It Prepares For Narnia, Charlie Vs. The Chocolate Factory Theatrical Releases",
   "Memory Prices Could Fall in 2028, but These Two Chip Equipment Stocks Could Keep Growing",
   "Eli Lilly’s CEO says it can roll out a new obesity drug every year for 4-5 years — and an experimental one beat Zepbound",
   "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
-  "Money expert warns Costco shoppers about a big-ticket purchase",
-  "Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX)",
-  "Eli Lilly Unveils $30 Billion Buyback as New Obesity Drug Outshines Tirzepatide",
-  "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-  "Why GE Vernova Stock Got Mashed on Monday",
-  "Publicly listed company trims Bitcoin exposure to repay Coinbase",
-  "Are There Already Too Many Blockchains? Crypto's Infrastructure Dilemma"
+  "Money expert warns Costco shoppers about a big-ticket purchase"
  ],
  "portfolio": {
   "cash": 728.03,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 77.1
+    "held_h": 80.0
    },
    {
     "symbol": "LLY",
@@ -301,7 +301,7 @@
     "weight_pct": 10.1,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 9.1
+    "held_h": 12.0
    },
    {
     "symbol": "META",
@@ -311,7 +311,7 @@
     "weight_pct": 8.0,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 9.1
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
