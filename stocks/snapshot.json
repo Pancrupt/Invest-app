@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796719469,
- "generated_at_iso": "2026-12-08 08:44 UTC",
+ "generated_at": 1796733774,
+ "generated_at_iso": "2026-12-08 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "The Best 3 Subscription Stocks to Buy and Hold Through 2030",
-  "Stocks mostly rise after two-day drop but AI worries linger",
-  "Taiwan weighs tighter export controls on advanced chips",
-  "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
-  "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
-  "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
-  "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
-  "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
-  "Where Will Nvidia Stock Be in 5 Years?",
-  "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
-  "Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027.",
-  "Reflexivity Raises $52 Million Series C Led by LSEG",
-  "Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check",
-  "Infleqtion (INFQ) Lands £14 Million UK Deal To Build A 1,000 Qubit Quantum Computer",
-  "RayNeo Completes Series C Funding, Surpasses One Million Smart Glasses Shipped Worldwide",
-  "CelcomDigi brings AWS Quick to its 20 million customers, with applications for both consumers and businesses",
-  "Stock Market: Will S&P 500 Open Up or Down Today?",
-  "RBI urges safeguards as AI reshapes financial services",
-  "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
-  "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing",
-  "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
-  "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-  "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-  "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
-  "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
-  "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
-  "Harbour BioMed Appoints Dr. Philip Just Larsen as Scientific Advisor for Obesity and Metabolic Diseases",
-  "Lights Out, Spending's Up - Late-Night Visitor Spending at Grand Prix Week Nearly Doubled[1]: Visa",
-  "Mounjaro tops India drug sales as market grows 10.5%",
-  "Netflix CEO Reaffirms TV-First Strategy Even As It Prepares For Narnia, Charlie Vs. The Chocolate Factory Theatrical Releases"
+  "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
+  "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+  "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks",
+  "Amazon trials collaborative delivery robots in Austin, US",
+  "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
+  "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+  "Apple's Foldable iPhone Could Help Lift Market Penetration In 2027, Says TrendForce",
+  "Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe",
+  "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
+  "Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall",
+  "Tesla To $140? A Typical Sell-Off Stops Near $300",
+  "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+  "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+  "Nvidia, AMD, Bloom, SpaceX, GameStop, and More Stocks That Explain Today’s Market",
+  "The S&P 500's Returns Are on Track to Be Lower for a 3rd Consecutive Year. Will That Pattern Continue in 2027?",
+  "Oracle Sinks 14% in a Week to a 52-Week Low as OpenAI’s Revenue Reportedly Stalls. Is the Selling Overdone?",
+  "3 Funds With Semiconductor Exposure After China Approves US Gallium Shipment",
+  "Corilus puts dialog agents on the front line of primary care with PolyAI",
+  "Wednesday’s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here’s Why",
+  "Coinbase Plummeted 55% in 2026: 180% Gains Await Those Who Buy Today According to One Pro Analyst",
+  "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
+  "Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the Cycle",
+  "Lilly's New Drug Beat Zepbound. Buy The Stock Now?",
+  "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+  "Jamie Dimon Compares AI Labs’ Cyber Defense to a “Fire Extinguisher From the Arsonists.” JPMorgan Faces the Bill",
+  "Has Buying Uber Stock's Dips Paid Off?",
+  "Stock Split Watch: Will Eli Lilly, Trading at More Than $1,400, Make the Move in 2027?",
+  "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
+  "Netflix CEO Has a Bullish Message for Stock Investors",
+  "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan"
  ],
  "portfolio": {
   "cash": 728.03,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 1082.851,
     "tp": 1143.6232499999999,
-    "held_h": 84.0
+    "held_h": 88.0
    },
    {
     "symbol": "LLY",
@@ -301,7 +301,7 @@
     "weight_pct": 10.1,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 16.0
+    "held_h": 20.0
    },
    {
     "symbol": "META",
@@ -311,7 +311,7 @@
     "weight_pct": 8.0,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 16.0
+    "held_h": 20.0
    }
   ],
   "max_positions": 3,
