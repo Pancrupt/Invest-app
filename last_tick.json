@@ -1,5 +1,5 @@
 {
- "ts": 1796776980,
+ "ts": 1796777069,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796776980,
+     "ts": 1796777069,
      "equity": 991.93,
-     "bench_hold": 810.24,
-     "basket_hold": 891.87
+     "bench_hold": 809.78,
+     "basket_hold": 891.03
     },
     "rules": {
      "log": [],
-     "ts": 1796776980,
+     "ts": 1796777069,
      "equity": 921.35,
-     "bench_hold": 810.24,
-     "basket_hold": 891.87
+     "bench_hold": 809.78,
+     "basket_hold": 891.03
     }
    }
   },
@@ -27,14 +27,16 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1796776980,
+     "ts": 1796777069,
      "equity": 1009.5,
      "bench_hold": 1006.76,
      "basket_hold": 1004.25
     },
     "rules": {
-     "log": [],
-     "ts": 1796776980,
+     "log": [
+      "AAPL: рынок закрыт"
+     ],
+     "ts": 1796777069,
      "equity": 980.95,
      "bench_hold": 1006.76,
      "basket_hold": 1004.25
