@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796814064,
- "generated_at_iso": "2026-12-09 11:01 UTC",
+ "generated_at": 1796820178,
+ "generated_at_iso": "2026-12-09 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -13,9 +13,9 @@
    "ret_7d_pct": -4.1,
    "rsi14_1h": 51.8,
    "atr1h_pct": 0.41,
-   "vs_sma50h_pct": -0.97,
+   "vs_sma50h_pct": -0.98,
    "vs_sma200h_pct": -2.07,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 7.08
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": -1.34,
    "vs_sma200h_pct": -2.58,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 7.96
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": 1.15,
    "vs_sma200h_pct": 1.35,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 1.91
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.98,
    "vs_sma50h_pct": -9.66,
    "vs_sma200h_pct": -22.1,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 59.76
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -2.03,
    "vs_sma200h_pct": -0.81,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 7.18
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.17,
    "vs_sma50h_pct": 2.77,
    "vs_sma200h_pct": 5.99,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 1.04,
    "pct_below_7d_high": 1.31
   },
   "TSLA": {
@@ -236,7 +236,7 @@
   },
   "ASML": {
    "price": 1329.569946,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": 0.03,
    "ret_24h_pct": -2.18,
    "ret_7d_pct": -14.54,
    "rsi14_1h": 49.6,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most",
-  "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-  "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
-  "Nvidia Outlook Damps Asian Stock Markets",
-  "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
-  "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
-  "Gold vs Silver: What's the Better Buy for 2027?",
-  "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-  "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
-  "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
-  "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
-  "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions’ but Here’s Why the Stock Will Still Double",
-  "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
-  "This Stock Market Is a Muddle. How to Profit Anyway.",
-  "Top VC: You Can Be Right About AI “and Still Pay the Wrong Price.” Oracle Holders Know It",
-  "Franklin's Johnson Says CEOs Must Follow HR Policies",
-  "Gaming Headset Guide (2026): Woot!'s Selection Reviewed for Compatibility and Features by Consumer365",
-  "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
-  "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.",
-  "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-  "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
-  "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
-  "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
-  "Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes",
-  "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
-  "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-  "Zacks Industry Outlook Highlights Netflix, Fox, Sirius and Gray Media",
-  "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
-  "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
-  "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners."
+  "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+  "Will the AI Bubble Burst in 2027? Prediction Markets Say the Odds Are Higher Than You Probably Think.",
+  "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+  "Apple opens first European developer centre in Berlin",
+  "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
+  "How Much Upside Is Left In Apple Stock Now?",
+  "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+  "The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
+  "Congress Could Ban Trump From Buying Stocks This Week",
+  "Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — and he gave a date",
+  "Railtown AI Announces the Agent Continuity Kit(TM) to Enable Cross-Device and Distributed AI Agent Execution Across Apple's Ecosystem",
+  "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
+  "One Sold-Out Quantum Breakthrough Could Propel IonQ Toward $70 Next Year",
+  "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
+  "The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks",
+  "Synopsys Shed 10% in 2026: 50%+ Gains Lie Ahead According to This Analyst",
+  "Bill Gates Warned in 2015 the World Wasn’t Ready for a Pandemic. Now He Says He’d Be ‘Stunned’ If Any Week Passes Without a Significant Cyber Event",
+  "Sell SpaceX Stock, Says Analyst, as Shares are Headed to $100",
+  "AI found one answer to eight of math's hardest problems",
+  "New setback for Google as Belgium data centre permit rejected",
+  "JPMorgan lists best European building materials stocks for 2027",
+  "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
+  "What's Going To Happen With Palantir Stock Soon?",
+  "Market Chatter: ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
+  "Is Lilly Stock Paying You Enough For The Swings?",
+  "Can Uber's Cash Lift Its Stock 50%?",
+  "Own Astera Labs? Broadcom's Results May Move Your Shares",
+  "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today’s Market",
+  "Arete Downgrades Uber, Lyft To ‘Sell,’ Warns Of Autonomous Vehicle Disruption —What Investors Need To Know",
+  "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?"
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 42.3
+    "held_h": 44.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 42.3
+    "held_h": 44.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 14.3
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
