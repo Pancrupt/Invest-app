@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796805865,
- "generated_at_iso": "2026-12-09 08:44 UTC",
+ "generated_at": 1796814064,
+ "generated_at_iso": "2026-12-09 11:01 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -13,9 +13,9 @@
    "ret_7d_pct": -4.1,
    "rsi14_1h": 51.8,
    "atr1h_pct": 0.41,
-   "vs_sma50h_pct": -0.98,
+   "vs_sma50h_pct": -0.97,
    "vs_sma200h_pct": -2.07,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.08
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": -1.34,
    "vs_sma200h_pct": -2.58,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 7.96
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": 1.15,
    "vs_sma200h_pct": 1.35,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 1.91
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.98,
    "vs_sma50h_pct": -9.66,
    "vs_sma200h_pct": -22.1,
-   "volume_24h_vs_avg": 0.79,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 59.76
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -2.03,
    "vs_sma200h_pct": -0.81,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 7.18
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.17,
    "vs_sma50h_pct": 2.77,
    "vs_sma200h_pct": 5.99,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 1.31
   },
   "TSLA": {
@@ -236,7 +236,7 @@
   },
   "ASML": {
    "price": 1329.569946,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -2.18,
    "ret_7d_pct": -14.54,
    "rsi14_1h": 49.6,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
-  "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next",
-  "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
-  "Assofranchising with Audiencerate and Prezzo.it to Implement AI Data Software for Franchise Networks",
-  "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
-  "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
-  "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
-  "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
-  "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
-  "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
-  "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
-  "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-  "Stock Market: Will S&P 500 Open Up or Down Today?",
-  "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
-  "European shares tread water ahead of Fed dot-plot and ECB’s comments",
-  "Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You.",
-  "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation. SpaceX Is Worth About $1.8 Trillion",
-  "Neo4j Showcases AI Momentum",
-  "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
-  "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
+  "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most",
+  "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+  "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
+  "Nvidia Outlook Damps Asian Stock Markets",
+  "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
+  "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
+  "Gold vs Silver: What's the Better Buy for 2027?",
+  "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
+  "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+  "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
+  "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
+  "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions’ but Here’s Why the Stock Will Still Double",
+  "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+  "This Stock Market Is a Muddle. How to Profit Anyway.",
+  "Top VC: You Can Be Right About AI “and Still Pay the Wrong Price.” Oracle Holders Know It",
+  "Franklin's Johnson Says CEOs Must Follow HR Policies",
+  "Gaming Headset Guide (2026): Woot!'s Selection Reviewed for Compatibility and Features by Consumer365",
+  "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
+  "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.",
+  "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+  "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
+  "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+  "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
   "Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes",
   "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
+  "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
   "Zacks Industry Outlook Highlights Netflix, Fox, Sirius and Gray Media",
   "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
-  "Netflix brings something new to the Las Vegas Strip",
-  "Ulta bets big on $700 billion trend with help from Costco favorite",
-  "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
   "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
-  "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
-  "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'"
+  "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners."
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 40.0
+    "held_h": 42.3
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 40.0
+    "held_h": 42.3
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 12.0
+    "held_h": 14.3
    }
   ],
   "max_positions": 3,
