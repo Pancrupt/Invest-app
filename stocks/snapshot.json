@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796791460,
- "generated_at_iso": "2026-12-09 04:44 UTC",
+ "generated_at": 1796805778,
+ "generated_at_iso": "2026-12-09 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
-  "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-  "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-  "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
-  "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
-  "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
-  "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-  "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
-  "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-  "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
-  "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
-  "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
-  "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
-  "Top 3 AI Stocks With Revenue Growth Up To 21%",
-  "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
-  "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
-  "Why Usana Health Services Stock Zoomed Almost 14% Higher Today",
-  "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
-  "Trump's Consumer Watchdog Has Imposed Just $1 in Penalties, House Democrats Say. What Has It Cost Americans?",
-  "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+  "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
+  "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next",
+  "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
+  "Assofranchising with Audiencerate and Prezzo.it to Implement AI Data Software for Franchise Networks",
+  "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
+  "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+  "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
+  "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
+  "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
+  "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+  "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
+  "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+  "Stock Market: Will S&P 500 Open Up or Down Today?",
+  "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
+  "Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You.",
+  "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation. SpaceX Is Worth About $1.8 Trillion",
+  "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
+  "Neo4j Showcases AI Momentum",
+  "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+  "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
+  "Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes",
+  "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
+  "Zacks Industry Outlook Highlights Netflix, Fox, Sirius and Gray Media",
+  "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
   "Netflix brings something new to the Las Vegas Strip",
   "Ulta bets big on $700 billion trend with help from Costco favorite",
   "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
-  "46% Upside for Applied Materials? New Street Thinks So, and Here’s How",
-  "JPMorganChase Declares Common Stock Dividend",
-  "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?",
-  "Coinbase is ‘racing’ to harden systems against cyber attacks, CFO says",
-  "Eli Lilly's 77-pound breakthrough raises big question",
-  "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-  "ASML Layoffs Alert: How to Play ASML Stock as the Company Cuts Fewer Jobs Than Initially Planned"
+  "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
+  "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+  "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'"
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 36.0
+    "held_h": 40.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 36.0
+    "held_h": 40.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 8.0
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
