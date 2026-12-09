@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796774409,
- "generated_at_iso": "2026-12-09 00:00 UTC",
+ "generated_at": 1796776980,
+ "generated_at_iso": "2026-12-09 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,25 +248,25 @@
   }
  },
  "news": [
-  "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
   "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+  "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
+  "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+  "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+  "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+  "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+  "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+  "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
   "1 Metric That Makes Nvidia a Screaming Buy for 2027",
   "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+  "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
   "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
-  "Tesla’s China Business Was “at the Epicenter” of the SpaceX Deal’s Collapse, per William Blair. Gary Black Disagrees",
-  "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-  "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'",
-  "Cracks Emerge in Memory Supercycle After Threats to AI Demand",
-  "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
-  "Deutsche Bank says AWS is reasserting its AI edge",
+  "Rivian's Biggest Software Customer Is Coming Back for More",
+  "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
   "Why Super Micro Computer Stock Slumped Today",
   "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
   "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-  "Ford Has Terrible Quality Problems",
-  "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
-  "Lululemon Is Hurting in the U.S., and Management Says the Holidays Look Even Worse",
-  "Why Anthropic Stock Could Hit Some Trouble Above $120",
-  "Anthropic Limits Claude's Ability to Crack Cryptography",
+  "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+  "Gold Gets a Second Look Amid Crypto Jitters",
   "Ulta bets big on $700 billion trend with help from Costco favorite",
   "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
   "46% Upside for Applied Materials? New Street Thinks So, and Here’s How",
@@ -277,7 +277,7 @@
   "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
   "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players",
   "Sector Update: Healthcare Stocks Lower Late Afternoon",
-  "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays"
+  "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'"
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 31.3
+    "held_h": 32.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 31.3
+    "held_h": 32.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 3.3
+    "held_h": 4.0
    }
   ],
   "max_positions": 3,
