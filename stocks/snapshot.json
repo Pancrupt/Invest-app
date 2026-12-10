@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796892269,
- "generated_at_iso": "2026-12-10 08:44 UTC",
+ "generated_at": 1796906576,
+ "generated_at_iso": "2026-12-10 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.48,
    "vs_sma50h_pct": -0.72,
    "vs_sma200h_pct": -1.79,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 6.06
   },
   "QQQ": {
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 132.820007,
-   "ret_1h_pct": -0.05,
+   "ret_1h_pct": -0.11,
    "ret_24h_pct": -4.5,
    "ret_7d_pct": -34.8,
-   "rsi14_1h": 55.0,
+   "rsi14_1h": 54.9,
    "atr1h_pct": 1.85,
    "vs_sma50h_pct": -5.91,
    "vs_sma200h_pct": -18.89,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 53.52
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": -2.23,
    "vs_sma200h_pct": -1.06,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 7.94
   },
   "META": {
@@ -99,12 +99,12 @@
    "atr1h_pct": 1.21,
    "vs_sma50h_pct": 0.95,
    "vs_sma200h_pct": 4.28,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 0.92,
    "pct_below_7d_high": 2.78
   },
   "TSLA": {
    "price": 349.019989,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": -15.2,
    "ret_7d_pct": -10.61,
    "rsi14_1h": 33.7,
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.38,
    "vs_sma50h_pct": -2.5,
    "vs_sma200h_pct": -3.04,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 16.89
   },
   "NFLX": {
@@ -176,7 +176,7 @@
   },
   "COST": {
    "price": 1081.25,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.0,
    "ret_24h_pct": -1.89,
    "ret_7d_pct": 2.73,
    "rsi14_1h": 33.0,
@@ -200,10 +200,10 @@
   },
   "PLTR": {
    "price": 188.410004,
-   "ret_1h_pct": -0.04,
+   "ret_1h_pct": -0.03,
    "ret_24h_pct": 4.91,
    "ret_7d_pct": 10.03,
-   "rsi14_1h": 72.4,
+   "rsi14_1h": 72.5,
    "atr1h_pct": 1.38,
    "vs_sma50h_pct": 3.56,
    "vs_sma200h_pct": 10.49,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
-  "Asian stocks lifted by Fed rate optimism after latest hike",
-  "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
-  "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
-  "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
-  "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
-  "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
-  "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
-  "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
-  "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
-  "3 Cash Flow Stocks With Up To 48% Discount To Fair Value",
-  "Mortgage Turk Outlines Non-Agency and Alternative Documentation Mortgage Programs for Self-Employed Borrowers, Investors, and International Buyers",
-  "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
-  "Vaisala welcomes Johannes Rastas as Chief Technology Officer",
-  "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-  "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
-  "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
-  "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-  "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…'",
-  "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
-  "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
-  "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?",
-  "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-  "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-  "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
-  "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-  "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-  "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says “It Does Everything”",
-  "Netflix CEO sees massive opportunity for growth, profits",
-  "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention"
+  "Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.",
+  "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
+  "Nvidia sticks with its numbers, for now",
+  "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+  "I Analyzed the Top Holdings for 16 of Wall Street's Savviest Billionaire Money Managers -- These 2 AI Stocks Appear Most Often",
+  "DeepSeek Reportedly Targets $250B Valuation For Shanghai IPO — Nearly Triple Its October Valuation",
+  "Unifor takes legal action to block Amazon policy change that silences workers",
+  "INVENTIS Appoints Former Tesla Korea Sales Executive as Co-CEO, Expands into AI-Powered Automotive Commerce Across North America",
+  "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+  "Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating",
+  "Retail investors have a lot of AI exposure",
+  "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
+  "As AI Reshapes Cryptographic Risk, EigenQ Highlights a Practical Path to Quantum Readiness Through TD SYNNEX",
+  "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+  "Jim Cramer’s AI & Biotech Playbook: 5 Stocks He’s Backing for the Next Wave (2027)",
+  "Own Adobe? The Bar After Its Report Is Low",
+  "A non-biologist's AI found 235,000 new species of bacteria",
+  "What Sent Fervo Energy Stock Lower?",
+  "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
+  "Celestica Cratered 47% in 6 Months: This Major Bank Predicts 125% Gains at Today’s Entry Point",
+  "FDA cracks down on telehealth companies selling compounded weight loss drugs",
+  "Where Could AMD Stock Be A Year From Now?",
+  "Moderna to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "Citi just promoted this chip stock to top compute pick in 2027",
+  "Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models",
+  "Should One Number Scare You About Uber Stock?",
+  "A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12",
+  "JPMorgan Sees $45B Precision Oncology Opportunity For NeoGenomics – Says Market Is ‘Underappreciating’ This Growth Factor",
+  "Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline",
+  "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market"
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 64.0
+    "held_h": 68.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 64.0
+    "held_h": 68.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 36.0
+    "held_h": 40.0
    }
   ],
   "max_positions": 3,
