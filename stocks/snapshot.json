@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796906576,
- "generated_at_iso": "2026-12-10 12:42 UTC",
+ "generated_at": 1796906651,
+ "generated_at_iso": "2026-12-10 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.48,
    "vs_sma50h_pct": -0.72,
    "vs_sma200h_pct": -1.79,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 6.06
   },
   "QQQ": {
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 132.820007,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.05,
    "ret_24h_pct": -4.5,
    "ret_7d_pct": -34.8,
-   "rsi14_1h": 54.9,
+   "rsi14_1h": 55.0,
    "atr1h_pct": 1.85,
    "vs_sma50h_pct": -5.91,
    "vs_sma200h_pct": -18.89,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 53.52
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": -2.23,
    "vs_sma200h_pct": -1.06,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 7.94
   },
   "META": {
@@ -99,12 +99,12 @@
    "atr1h_pct": 1.21,
    "vs_sma50h_pct": 0.95,
    "vs_sma200h_pct": 4.28,
-   "volume_24h_vs_avg": 0.92,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 2.78
   },
   "TSLA": {
    "price": 349.019989,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -15.2,
    "ret_7d_pct": -10.61,
    "rsi14_1h": 33.7,
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.38,
    "vs_sma50h_pct": -2.5,
    "vs_sma200h_pct": -3.04,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 16.89
   },
   "NFLX": {
@@ -176,7 +176,7 @@
   },
   "COST": {
    "price": 1081.25,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": -1.89,
    "ret_7d_pct": 2.73,
    "rsi14_1h": 33.0,
@@ -200,10 +200,10 @@
   },
   "PLTR": {
    "price": 188.410004,
-   "ret_1h_pct": -0.03,
+   "ret_1h_pct": -0.04,
    "ret_24h_pct": 4.91,
    "ret_7d_pct": 10.03,
-   "rsi14_1h": 72.5,
+   "rsi14_1h": 72.4,
    "atr1h_pct": 1.38,
    "vs_sma50h_pct": 3.56,
    "vs_sma200h_pct": 10.49,
@@ -249,13 +249,13 @@
  },
  "news": [
   "Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.",
+  "Nvidia CEO Jensen Huang’s Salary Is Now $1 a Year While Interim CEO Got $20M for 11 Days",
   "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
   "Nvidia sticks with its numbers, for now",
   "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
   "I Analyzed the Top Holdings for 16 of Wall Street's Savviest Billionaire Money Managers -- These 2 AI Stocks Appear Most Often",
   "DeepSeek Reportedly Targets $250B Valuation For Shanghai IPO — Nearly Triple Its October Valuation",
   "Unifor takes legal action to block Amazon policy change that silences workers",
-  "INVENTIS Appoints Former Tesla Korea Sales Executive as Co-CEO, Expands into AI-Powered Automotive Commerce Across North America",
   "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
   "Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating",
   "Retail investors have a lot of AI exposure",
