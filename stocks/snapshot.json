@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796877845,
- "generated_at_iso": "2026-12-10 04:44 UTC",
+ "generated_at": 1796892187,
+ "generated_at_iso": "2026-12-10 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
-  "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
-  "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
-  "Why Modexus Stock Soared Today",
-  "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-  "Nscale funding squeeze halts work on giant US data center",
-  "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027",
-  "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-  "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
+  "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
   "Asian stocks lifted by Fed rate optimism after latest hike",
-  "Amazon's latest grocery move puts Walmart and Costco on notice",
-  "Asian stocks climb and US futures fall after the Fed hikes rates",
-  "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
-  "Tech giant that warned about your passwords now sells the fix",
-  "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
-  "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+  "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
+  "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
+  "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
+  "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+  "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
+  "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+  "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
+  "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
+  "3 Cash Flow Stocks With Up To 48% Discount To Fair Value",
+  "Mortgage Turk Outlines Non-Agency and Alternative Documentation Mortgage Programs for Self-Employed Borrowers, Investors, and International Buyers",
+  "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+  "Vaisala welcomes Johannes Rastas as Chief Technology Officer",
+  "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+  "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+  "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+  "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+  "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…'",
+  "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
+  "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
+  "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?",
+  "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+  "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+  "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+  "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
   "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
   "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says “It Does Everything”",
   "Netflix CEO sees massive opportunity for growth, profits",
-  "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
-  "Costco (COST) Stock Sees Modest Fair Value Lift After Strong Q3 Sales Update",
-  "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-  "Broadcom Q4 Earnings Call Highlights",
-  "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
-  "‘Another Debunked Nvidia Hoax’: Uber Co-Founder Travis Kalanick Pushes Back on Mellanox China Deal Claims, Says US Chip Export Controls Came in 2022",
-  "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031",
-  "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
-  "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
-  "Rivian (RIVN) Unveils Driverless Rideshare Vehicle And New In Car AI Features",
-  "Rivian Automotive Plans Driverless Uber Launch in 2028, Hands-Free Rollout Next Week"
+  "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention"
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 60.0
+    "held_h": 64.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 60.0
+    "held_h": 64.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 32.0
+    "held_h": 36.0
    }
   ],
   "max_positions": 3,
