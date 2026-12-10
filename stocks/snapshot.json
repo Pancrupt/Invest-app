@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796863468,
- "generated_at_iso": "2026-12-10 00:44 UTC",
+ "generated_at": 1796865912,
+ "generated_at_iso": "2026-12-10 01:25 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.48,
    "vs_sma50h_pct": -0.72,
    "vs_sma200h_pct": -1.79,
-   "volume_24h_vs_avg": 0.76,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 6.06
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": -0.58,
    "vs_sma200h_pct": -1.62,
-   "volume_24h_vs_avg": 1.82,
+   "volume_24h_vs_avg": 1.78,
    "pct_below_7d_high": 6.41
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": 0.81,
    "vs_sma200h_pct": 0.79,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 1.14,
    "pct_below_7d_high": 2.43
   },
   "MSFT": {
@@ -51,19 +51,19 @@
    "atr1h_pct": 0.99,
    "vs_sma50h_pct": -1.45,
    "vs_sma200h_pct": -9.05,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 1.24,
    "pct_below_7d_high": 22.11
   },
   "NVDA": {
    "price": 132.820007,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.05,
    "ret_24h_pct": -4.5,
    "ret_7d_pct": -34.8,
-   "rsi14_1h": 54.9,
+   "rsi14_1h": 55.0,
    "atr1h_pct": 1.85,
    "vs_sma50h_pct": -5.91,
    "vs_sma200h_pct": -18.89,
-   "volume_24h_vs_avg": 1.35,
+   "volume_24h_vs_avg": 1.64,
    "pct_below_7d_high": 53.52
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": -0.1,
    "vs_sma200h_pct": -0.14,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 6.9
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": -2.23,
    "vs_sma200h_pct": -1.06,
-   "volume_24h_vs_avg": 1.28,
+   "volume_24h_vs_avg": 1.11,
    "pct_below_7d_high": 7.94
   },
   "META": {
@@ -99,19 +99,19 @@
    "atr1h_pct": 1.21,
    "vs_sma50h_pct": 0.95,
    "vs_sma200h_pct": 4.28,
-   "volume_24h_vs_avg": 0.97,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 2.78
   },
   "TSLA": {
    "price": 349.019989,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -15.2,
    "ret_7d_pct": -10.61,
    "rsi14_1h": 33.7,
    "atr1h_pct": 1.82,
    "vs_sma50h_pct": -11.43,
    "vs_sma200h_pct": -9.71,
-   "volume_24h_vs_avg": 2.29,
+   "volume_24h_vs_avg": 1.71,
    "pct_below_7d_high": 23.34
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.88,
    "vs_sma50h_pct": -2.18,
    "vs_sma200h_pct": -7.79,
-   "volume_24h_vs_avg": 0.57,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 35.66
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.38,
    "vs_sma50h_pct": -2.5,
    "vs_sma200h_pct": -3.04,
-   "volume_24h_vs_avg": 0.79,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 16.89
   },
   "NFLX": {
@@ -171,12 +171,12 @@
    "atr1h_pct": 0.47,
    "vs_sma50h_pct": 1.57,
    "vs_sma200h_pct": 3.8,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 0.57
   },
   "COST": {
    "price": 1081.25,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": -1.89,
    "ret_7d_pct": 2.73,
    "rsi14_1h": 33.0,
@@ -195,19 +195,19 @@
    "atr1h_pct": 0.73,
    "vs_sma50h_pct": -0.33,
    "vs_sma200h_pct": 0.18,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 4.8
   },
   "PLTR": {
    "price": 188.410004,
-   "ret_1h_pct": -0.03,
+   "ret_1h_pct": -0.04,
    "ret_24h_pct": 4.91,
    "ret_7d_pct": 10.03,
-   "rsi14_1h": 72.5,
+   "rsi14_1h": 72.4,
    "atr1h_pct": 1.38,
    "vs_sma50h_pct": 3.56,
    "vs_sma200h_pct": 10.49,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 0.5
   },
   "COIN": {
@@ -219,7 +219,7 @@
    "atr1h_pct": 2.26,
    "vs_sma50h_pct": 5.43,
    "vs_sma200h_pct": -10.36,
-   "volume_24h_vs_avg": 1.28,
+   "volume_24h_vs_avg": 1.6,
    "pct_below_7d_high": 42.28
   },
   "UBER": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.1,
    "vs_sma50h_pct": -1.35,
    "vs_sma200h_pct": -7.39,
-   "volume_24h_vs_avg": 0.92,
+   "volume_24h_vs_avg": 1.05,
    "pct_below_7d_high": 19.42
   }
  },
  "news": [
-  "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
+  "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+  "Is Amazon Stock a Buy After AWS re:Invent?",
+  "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
   "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+  "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
+  "Nvidia just issued a slew of new warnings about problems with its business",
+  "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
+  "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
   "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
   "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
   "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
-  "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
-  "Nvidia Still Needs to Solve 4 Legal Issues",
-  "Nvidia cuts Jensen Huang’s pay to $1 in wake of ‘spy’ sex scandal",
-  "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started",
-  "Meet My Top 5 AI Stocks for 2027",
+  "SpaceX Is Buying Gas Turbines, Building Its Own Pipeline, and Ordering 4.3 Gigawatts of Fuel Cells. Is SpaceX Becoming a Power Company?",
+  "1 Reason Cloudflare Stock Could Outperform in 2027",
   "Is Dell Technologies (DELL) Becoming A Bigger Force In AI Infrastructure?",
-  "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
   "Trackbill Turns WhatsApp Into a Finance Manager for One-Person Companies and Users (OPCs)",
-  "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
-  "Why Bitcoin Is Gaining Again",
+  "Broadcom Q4 Earnings Call Highlights",
   "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
   "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031",
   "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
   "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
   "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
+  "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
   "How Investors Are Reacting To Lyft (LYFT) Analyst Downgrades Over AV Risk",
   "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
   "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
   "Broadcom Scores Big on Both AI Chips and Software",
-  "Top Research Reports for ASML, AbbVie & Tencent",
-  "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
+  "Meet My Top 5 AI Stocks for 2027",
   "Texas firm loses $1 million to a typo",
   "Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guidance Cut, and ...",
-  "UPDATED: UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPACITY",
-  "UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPICITY"
+  "UPDATED: UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPACITY"
  ],
  "portfolio": {
   "cash": 725.76,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 1383.369,
     "tp": 1475.5936,
-    "held_h": 56.0
+    "held_h": 56.7
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 634.4964,
     "tp": 686.826,
-    "held_h": 56.0
+    "held_h": 56.7
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 28.0
+    "held_h": 28.7
    }
   ],
   "max_positions": 3,
