@@ -1,6 +1,6 @@
 {
- "version": "2026-12-11b",
- "notes": "Poprawka: aplikacja «Grafik» znowu ładuje się poprawnie (w 2026-12-11 u pracowników pokazywała pusty widok z przyciskami kierownika). Zawiera zasadę «najwyżej 5 dni pracy z rzędu» w grafiku dla kadr i wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261211b.zip",
- "sha256": "595c16685a8b752f26a383a39537bc64db4fa6839776727d2143b2283d3e18d8"
+ "version": "2026-12-11c",
+ "notes": "Pracownik może wysłać prośbę o dodatkową zmianę mimo ostrzeżenia z Kodeksu pracy (np. mniej niż 11 h odpoczynku): widzi ostrzeżenie, potwierdza, a kierownik dostaje prośbę z tym ostrzeżeniem i decyduje. Zawiera wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261211c.zip",
+ "sha256": "0e36b7c954d70e850a1f50f0b59ca79305203d3ef76b8f7cb4b2223e3521b37e"
 }
