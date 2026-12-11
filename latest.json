@@ -1,6 +1,6 @@
 {
- "version": "2026-12-11c",
- "notes": "Pracownik może wysłać prośbę o dodatkową zmianę mimo ostrzeżenia z Kodeksu pracy (np. mniej niż 11 h odpoczynku): widzi ostrzeżenie, potwierdza, a kierownik dostaje prośbę z tym ostrzeżeniem i decyduje. Zawiera wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261211c.zip",
- "sha256": "0e36b7c954d70e850a1f50f0b59ca79305203d3ef76b8f7cb4b2223e3521b37e"
+ "version": "2026-12-11d",
+ "notes": "W karcie pracownika można wybrać formę umowy: umowa o pracę (domyślnie) albo umowa zlecenie. Przy umowie zlecenie bot nie stosuje przepisów Kodeksu pracy (11 h, 35 h, niedziele, 5 dni z rzędu) w grafiku dla kadr, zastępstwach i prośbach o dodatkowe zmiany. Zawiera wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261211d.zip",
+ "sha256": "0354527214650ab488317526ed68abe12fce3db848b108e8548cbad198460d9d"
 }
