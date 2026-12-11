@@ -1,7 +1,7 @@
 {
- "version": "2026-12-11",
+ "version": "2026-12-11b",
  "channel": "beta",
- "notes": "Grafik dla kadr: najwyżej 5 dni pracy z rzędu, potem dzień wolny (Kodeks pracy, z uwzględnieniem końca poprzedniego miesiąca). Bot przestrzega tego przy układaniu grafiku dla kadr, nie pozwala ręcznie wstawić 6. dnia z rzędu i pokazuje takie miejsca w «Naruszenia przepisów»; karta zastępstwa też o tym ostrzega. Zawiera wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261211.zip",
- "sha256": "aecc3592596e0c41c003d1b5367a1bfb1518eada498ae9bef53f5b5a9672ac3f"
+ "notes": "Poprawka: aplikacja «Grafik» znowu ładuje się poprawnie (w 2026-12-11 u pracowników pokazywała pusty widok z przyciskami kierownika). Zawiera zasadę «najwyżej 5 dni pracy z rzędu» w grafiku dla kadr i wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261211b.zip",
+ "sha256": "595c16685a8b752f26a383a39537bc64db4fa6839776727d2143b2283d3e18d8"
 }
