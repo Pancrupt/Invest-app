@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796964253,
- "generated_at_iso": "2026-12-11 04:44 UTC",
+ "generated_at": 1796977583,
+ "generated_at_iso": "2026-12-11 08:26 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": -1.97,
    "vs_sma200h_pct": -2.25,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 5.68
   },
   "MSFT": {
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 125.57,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.11,
    "ret_24h_pct": -2.85,
    "ret_7d_pct": -31.24,
    "rsi14_1h": 31.3,
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": -8.19,
    "vs_sma200h_pct": -21.87,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.62,
    "pct_below_7d_high": 55.21
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.85,
    "vs_sma50h_pct": -4.63,
    "vs_sma200h_pct": -4.62,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 12.13
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.16,
    "vs_sma50h_pct": 0.66,
    "vs_sma200h_pct": 3.85,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.92,
    "pct_below_7d_high": 3.71
   },
   "TSLA": {
@@ -128,14 +128,14 @@
   },
   "AVGO": {
    "price": 322.660004,
-   "ret_1h_pct": 0.13,
+   "ret_1h_pct": 0.14,
    "ret_24h_pct": 4.32,
    "ret_7d_pct": 8.91,
    "rsi14_1h": 60.7,
    "atr1h_pct": 1.61,
    "vs_sma50h_pct": 0.1,
    "vs_sma200h_pct": -0.95,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 14.62
   },
   "NFLX": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
-  "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
-  "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
-  "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
-  "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-  "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
-  "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
-  "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
   "Tech leads fresh rout across Asian markets as AI fears grow",
-  "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
-  "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
-  "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
-  "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
-  "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
+  "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+  "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
+  "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
+  "Your ETF Is Shutting Down -- What Happens to Your Shares and Your Money?",
+  "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+  "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+  "Nvidia shares test post-Huang departure lows as AI fears mount",
+  "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
+  "Could Planet Labs PBC (PL) Change Its Edge In Satellite Imaging With New AI?",
+  "Lockheed Martin Wins New $4 Billion F-35 Contract Modification",
+  "Is Micron Stock a Buy After Its 11% Jump?",
+  "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
   "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
-  "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
-  "Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
-  "Asia stocks tumble as AI funding fears hammer chipmakers",
-  "5 Biggest Companies in the World by Market Cap Heading into 2027",
-  "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
+  "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+  "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
+  "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+  "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
+  "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+  "'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban",
+  "Palantir Technologies (PLTR) Unveils Sovereign AI Tools At AIPCon 12",
+  "Costco (COST) Q1 2027 Earnings Call Transcript",
   "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
+  "Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks",
   "Costco Says Its $30 Special Dividend to Workers’ 401(k)s Cut Its Taxes by $153 Million. A 61-Year-Old With 220 Costco Shares in Her 401(k) Got $6,600",
+  "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
   "COST Stock Edges Up Overnight: Costco Plans To Use $305M Q1 Tariff Refund To Lower Prices",
   "Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference",
   "Eli Lilly (LLY) Captivating Investor Interest With Interesting Prospects for the Coming Year",
-  "Coinbase (COIN) Stock Sees Modest Fair Value Cut As Analysts Trim Growth Views",
-  "Coinbase (COIN) Already Runs a 24-Hour Market. What Does It Tell Us?",
-  "What Costco Wholesale (COST) Said on Its Q1 Earnings Call",
-  "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry",
-  "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation"
+  "Coinbase (COIN) Stock Sees Modest Fair Value Cut As Analysts Trim Growth Views"
  ],
  "portfolio": {
   "cash": 803.9,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 56.0
+    "held_h": 59.7
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 8.0
+    "held_h": 11.7
    }
   ],
   "max_positions": 3,
