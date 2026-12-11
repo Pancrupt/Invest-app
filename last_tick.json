@@ -1,45 +1,47 @@
 {
- "ts": 1796935448,
+ "ts": 1796949784,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1796935448,
-     "equity": 989.63,
-     "bench_hold": 807.86,
-     "basket_hold": 886.01
+     "log": [
+      "AAVE: стоп-лосс (-4.29%)"
+     ],
+     "ts": 1796949784,
+     "equity": 987.67,
+     "bench_hold": 803.19,
+     "basket_hold": 875.73
     },
     "rules": {
-     "log": [],
-     "ts": 1796935448,
-     "equity": 920.16,
-     "bench_hold": 807.86,
-     "basket_hold": 886.01
+     "log": [
+      "закрыл AAVE"
+     ],
+     "ts": 1796949784,
+     "equity": 912.91,
+     "bench_hold": 803.19,
+     "basket_hold": 875.73
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил AVGO на $100"
-     ],
-     "ts": 1796935448,
-     "equity": 1003.29,
-     "bench_hold": 980.86,
-     "basket_hold": 981.74
+     "log": [],
+     "ts": 1796949784,
+     "equity": 1001.98,
+     "bench_hold": 977.76,
+     "basket_hold": 978.67
     },
     "rules": {
      "log": [],
-     "ts": 1796935448,
-     "equity": 975.74,
-     "bench_hold": 980.86,
-     "basket_hold": 981.74
+     "ts": 1796949784,
+     "equity": 971.64,
+     "bench_hold": 977.76,
+     "basket_hold": 978.67
     }
    }
   }
