@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796949872,
- "generated_at_iso": "2026-12-11 00:44 UTC",
+ "generated_at": 1796964166,
+ "generated_at_iso": "2026-12-11 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -3.01,
    "vs_sma200h_pct": -4.38,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 8.46
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.77,
    "vs_sma50h_pct": -3.11,
    "vs_sma200h_pct": -4.4,
-   "volume_24h_vs_avg": 2.76,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 9.95
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": -1.97,
    "vs_sma200h_pct": -2.25,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.8,
    "pct_below_7d_high": 5.68
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 1.04,
    "vs_sma50h_pct": -4.03,
    "vs_sma200h_pct": -11.79,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 24.16
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": -8.19,
    "vs_sma200h_pct": -21.87,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 55.21
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.85,
    "vs_sma50h_pct": -2.62,
    "vs_sma200h_pct": -3.18,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 10.17
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.85,
    "vs_sma50h_pct": -4.63,
    "vs_sma200h_pct": -4.62,
-   "volume_24h_vs_avg": 1.23,
+   "volume_24h_vs_avg": 0.8,
    "pct_below_7d_high": 12.13
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.34,
    "vs_sma50h_pct": -9.35,
    "vs_sma200h_pct": -9.56,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.15,
    "pct_below_7d_high": 23.75
   },
   "AMD": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.46,
    "vs_sma50h_pct": -2.2,
    "vs_sma200h_pct": -1.38,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 5.38
   },
   "LLY": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -2.77,
    "vs_sma200h_pct": -2.49,
-   "volume_24h_vs_avg": 1.01,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 7.68
   },
   "PLTR": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 1.03,
    "vs_sma50h_pct": -4.56,
    "vs_sma200h_pct": -9.23,
-   "volume_24h_vs_avg": 1.52,
+   "volume_24h_vs_avg": 1.3,
    "pct_below_7d_high": 17.69
   },
   "ASML": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.17,
    "vs_sma50h_pct": -5.37,
    "vs_sma200h_pct": -10.89,
-   "volume_24h_vs_avg": 1.22,
+   "volume_24h_vs_avg": 1.0,
    "pct_below_7d_high": 25.38
   }
  },
  "news": [
-  "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
-  "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
-  "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
-  "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
-  "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’",
-  "Can Elon Musk Still Earn His $1 Trillion Tesla Payday? Here's What Prediction Markets Say",
-  "Nvidia Lost $1 Trillion Without Jensen Huang. Dave Ramsey Says Having No Succession Plan Is 'Doing Damage'",
-  "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
-  "Rivian's $50 monthly bet sends a strong message to Tesla",
-  "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
-  "2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI",
-  "Tesla Stock Extends Losing Streak, Despite an Assist From Battery Storage",
-  "Why Daktronics Stock Plummeted by Almost 13% Today",
-  "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+  "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+  "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+  "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+  "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+  "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+  "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
+  "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
+  "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+  "Tech leads fresh rout across Asian markets as AI fears grow",
+  "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+  "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
+  "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
+  "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+  "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
+  "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
-  "He Claimed Social Security at 62 So He’d Never Have to Sell the Stock That Made Him a Millionaire. Now Wall Street Is Turning on It, and He Has 5 Months Left to Undo a $187,200 Mistake",
-  "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
-  "UPS Is Up 14% in a Year. J.P. Morgan Says That’s Enough",
-  "Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions",
-  "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
-  "Palantir CEO Alex Karp on AI's future",
-  "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+  "Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
+  "Asia stocks tumble as AI funding fears hammer chipmakers",
+  "5 Biggest Companies in the World by Market Cap Heading into 2027",
+  "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
+  "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
+  "Costco Says Its $30 Special Dividend to Workers’ 401(k)s Cut Its Taxes by $153 Million. A 61-Year-Old With 220 Costco Shares in Her 401(k) Got $6,600",
+  "COST Stock Edges Up Overnight: Costco Plans To Use $305M Q1 Tariff Refund To Lower Prices",
+  "Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference",
+  "Eli Lilly (LLY) Captivating Investor Interest With Interesting Prospects for the Coming Year",
+  "Coinbase (COIN) Stock Sees Modest Fair Value Cut As Analysts Trim Growth Views",
+  "Coinbase (COIN) Already Runs a 24-Hour Market. What Does It Tell Us?",
+  "What Costco Wholesale (COST) Said on Its Q1 Earnings Call",
   "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry",
-  "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation",
-  "Costco Wholesale Corp (COST) (Q1 2027) Earnings Call Highlights: Double-Digit Sales Growth, ...",
-  "Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast",
-  "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
-  "Is Broadcom Stock a Buy After It Raised Its 2027 AI Forecast to $125 Billion?",
-  "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
-  "Broadcom's AI Business Just Topped $22 Billion"
+  "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation"
  ],
  "portfolio": {
   "cash": 803.9,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 52.0
+    "held_h": 56.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 4.0
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,
