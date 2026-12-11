@@ -1,7 +1,7 @@
 {
- "version": "2026-12-03b",
+ "version": "2026-12-11",
  "channel": "beta",
- "notes": "Nowe komendy dla kierownika: /tunel — gdy «Grafik» pokazuje pusty ekran, uruchamia od nowa jego połączenie; /restart — ponowne uruchomienie całego bota (dane zostają). Bot sam ponawia połączenie co 3 minuty, jeśli po ponownym uruchomieniu się nie podniosło. Zawiera poprawkę «Nie mogę przyjść» z 2026-12-03 i wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261203b.zip",
- "sha256": "d3ccd40bea294e988d76c38fba94be44420f9c55be1b870173dea83bdcbdbb55"
+ "notes": "Grafik dla kadr: najwyżej 5 dni pracy z rzędu, potem dzień wolny (Kodeks pracy, z uwzględnieniem końca poprzedniego miesiąca). Bot przestrzega tego przy układaniu grafiku dla kadr, nie pozwala ręcznie wstawić 6. dnia z rzędu i pokazuje takie miejsca w «Naruszenia przepisów»; karta zastępstwa też o tym ostrzega. Zawiera wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261211.zip",
+ "sha256": "aecc3592596e0c41c003d1b5367a1bfb1518eada498ae9bef53f5b5a9672ac3f"
 }
