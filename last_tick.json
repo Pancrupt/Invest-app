@@ -1,23 +1,27 @@
 {
- "ts": 1797007459,
+ "ts": 1797021786,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797007459,
-     "equity": 990.86,
-     "bench_hold": 794.36,
-     "basket_hold": 872.91
+     "log": [
+      "LTC: тейк-профит (+5.74%)"
+     ],
+     "ts": 1797021786,
+     "equity": 993.34,
+     "bench_hold": 794.17,
+     "basket_hold": 873.99
     },
     "rules": {
-     "log": [],
-     "ts": 1797007459,
-     "equity": 912.91,
-     "bench_hold": 794.36,
-     "basket_hold": 872.91
+     "log": [
+      "купил LTC на $274"
+     ],
+     "ts": 1797021786,
+     "equity": 912.5,
+     "bench_hold": 794.17,
+     "basket_hold": 873.99
     }
    }
   },
@@ -27,17 +31,21 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797007459,
-     "equity": 1007.06,
-     "bench_hold": 986.23,
-     "basket_hold": 989.79
+     "ts": 1797021786,
+     "equity": 1008.26,
+     "bench_hold": 982.85,
+     "basket_hold": 990.62
     },
     "rules": {
-     "log": [],
-     "ts": 1797007459,
-     "equity": 990.45,
-     "bench_hold": 986.23,
-     "basket_hold": 989.79
+     "log": [
+      "AVGO: тейк-профит (+7.48%)",
+      "купил AVGO на $299",
+      "купил META на $299"
+     ],
+     "ts": 1797021786,
+     "equity": 997.21,
+     "bench_hold": 982.85,
+     "basket_hold": 990.62
     }
    }
   }
