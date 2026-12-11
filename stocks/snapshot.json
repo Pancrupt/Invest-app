@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1796977583,
- "generated_at_iso": "2026-12-11 08:26 UTC",
+ "generated_at": 1796978566,
+ "generated_at_iso": "2026-12-11 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -262,11 +262,11 @@
   "Is Micron Stock a Buy After Its 11% Jump?",
   "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
   "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
+  "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
   "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
   "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
   "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
   "Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’",
-  "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
   "'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban",
   "Palantir Technologies (PLTR) Unveils Sovereign AI Tools At AIPCon 12",
   "Costco (COST) Q1 2027 Earnings Call Transcript",
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 428.45599999999996,
     "tp": 452.50199999999995,
-    "held_h": 59.7
+    "held_h": 60.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 11.7
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
