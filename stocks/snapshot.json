@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797093784,
- "generated_at_iso": "2026-12-12 16:43 UTC",
+ "generated_at": 1797093865,
+ "generated_at_iso": "2026-12-12 16:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,7 +248,10 @@
   }
  },
  "news": [
+  "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
   "Dollar General takes on Walmart, Amazon with new delivery service",
+  "Credo Is Down 39% in 2026 and Just Hit a New 52-Week Low. Is the Selling Overdone?",
+  "“Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy?",
   "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
   "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?",
   "Billionaire David Booth’s Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
@@ -259,11 +262,8 @@
   "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
   "Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027.",
   "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG",
-  "Paying 28 Times for a Bank Is “Paying Tesla Prices for a Toyota.” Nubank Bulls Have an Answer",
-  "Tesla Stock-Split Watch: It's Been More Than 4 Years Since the Last One. Here's What Would Have to Happen for the Next.",
-  "Blasts Rip Through Major Serbian Explosives Factory",
+  "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
   "Buyers Make “a 10-Year, 15-Year Commitment” on Land and Power, Says Sandisk’s CEO. His Memory Contracts Should Hold Too",
-  "Holiday Sales Surge Could Change The Case For Shopify Stock",
   "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
   "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry",
   "Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk",
