@@ -1,23 +1,25 @@
 {
- "ts": 1797064972,
+ "ts": 1797065063,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797064972,
-     "equity": 993.55,
-     "bench_hold": 809.1,
-     "basket_hold": 880.24
+     "log": [
+      "купил AVAX на $99"
+     ],
+     "ts": 1797065063,
+     "equity": 993.44,
+     "bench_hold": 809.24,
+     "basket_hold": 880.58
     },
     "rules": {
      "log": [],
-     "ts": 1797064972,
-     "equity": 913.75,
-     "bench_hold": 809.1,
-     "basket_hold": 880.24
+     "ts": 1797065063,
+     "equity": 913.86,
+     "bench_hold": 809.24,
+     "basket_hold": 880.58
     }
    }
   },
@@ -27,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797064972,
+     "ts": 1797065063,
      "equity": 1009.95,
      "bench_hold": 980.25,
      "basket_hold": 990.35
     },
     "rules": {
      "log": [],
-     "ts": 1797064972,
+     "ts": 1797065063,
      "equity": 1002.08,
      "bench_hold": 980.25,
      "basket_hold": 990.35

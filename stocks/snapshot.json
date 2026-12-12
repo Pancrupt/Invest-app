@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797064972,
- "generated_at_iso": "2026-12-12 08:42 UTC",
+ "generated_at": 1797065063,
+ "generated_at_iso": "2026-12-12 08:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.17,
    "vs_sma200h_pct": -3.92,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 8.19
   },
   "QQQ": {
@@ -39,15 +39,15 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": -2.3,
    "vs_sma200h_pct": -2.99,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 6.55
   },
   "MSFT": {
    "price": 439.910004,
-   "ret_1h_pct": 0.04,
+   "ret_1h_pct": 0.03,
    "ret_24h_pct": -7.52,
    "ret_7d_pct": -17.43,
-   "rsi14_1h": 18.5,
+   "rsi14_1h": 18.4,
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -3.4,
    "vs_sma200h_pct": -11.62,
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 127.529999,
-   "ret_1h_pct": 0.09,
+   "ret_1h_pct": 0.07,
    "ret_24h_pct": -2.94,
    "ret_7d_pct": -31.92,
    "rsi14_1h": 46.4,
    "atr1h_pct": 1.62,
    "vs_sma50h_pct": -4.37,
    "vs_sma200h_pct": -19.3,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 48.18
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.96,
    "vs_sma50h_pct": -4.55,
    "vs_sma200h_pct": -5.57,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 13.43
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": 5.53,
    "vs_sma200h_pct": 9.5,
-   "volume_24h_vs_avg": 0.95,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 0.1
   },
   "TSLA": {
@@ -116,11 +116,11 @@
   },
   "AMD": {
    "price": 420.279999,
-   "ret_1h_pct": 0.09,
+   "ret_1h_pct": 0.19,
    "ret_24h_pct": -0.03,
    "ret_7d_pct": -5.75,
    "rsi14_1h": 46.7,
-   "atr1h_pct": 2.13,
+   "atr1h_pct": 2.14,
    "vs_sma50h_pct": -3.44,
    "vs_sma200h_pct": -9.96,
    "volume_24h_vs_avg": 0.55,
@@ -128,14 +128,14 @@
   },
   "AVGO": {
    "price": 350.799988,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 13.33,
    "ret_7d_pct": 20.14,
    "rsi14_1h": 70.1,
    "atr1h_pct": 1.84,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": 7.4,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.33,
    "pct_below_7d_high": 5.42
   },
   "NFLX": {
@@ -188,7 +188,7 @@
   },
   "LLY": {
    "price": 1374.859985,
-   "ret_1h_pct": 0.02,
+   "ret_1h_pct": 0.05,
    "ret_24h_pct": -3.77,
    "ret_7d_pct": 0.73,
    "rsi14_1h": 34.7,
