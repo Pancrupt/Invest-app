@@ -1,25 +1,23 @@
 {
- "ts": 1797050660,
+ "ts": 1797064972,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил LTC на $99"
-     ],
-     "ts": 1797050660,
-     "equity": 993.19,
-     "bench_hold": 810.78,
-     "basket_hold": 885.34
+     "log": [],
+     "ts": 1797064972,
+     "equity": 993.55,
+     "bench_hold": 809.1,
+     "basket_hold": 880.24
     },
     "rules": {
      "log": [],
-     "ts": 1797050660,
-     "equity": 912.77,
-     "bench_hold": 810.78,
-     "basket_hold": 885.34
+     "ts": 1797064972,
+     "equity": 913.75,
+     "bench_hold": 809.1,
+     "basket_hold": 880.24
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797050660,
+     "ts": 1797064972,
      "equity": 1009.95,
      "bench_hold": 980.25,
      "basket_hold": 990.35
     },
     "rules": {
      "log": [],
-     "ts": 1797050660,
+     "ts": 1797064972,
      "equity": 1002.08,
      "bench_hold": 980.25,
      "basket_hold": 990.35
