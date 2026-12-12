@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797036289,
- "generated_at_iso": "2026-12-12 00:44 UTC",
+ "generated_at": 1797042146,
+ "generated_at_iso": "2026-12-12 02:22 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.17,
    "vs_sma200h_pct": -3.92,
-   "volume_24h_vs_avg": 1.67,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 8.19
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": -1.38,
    "vs_sma200h_pct": -2.95,
-   "volume_24h_vs_avg": 2.51,
+   "volume_24h_vs_avg": 2.67,
    "pct_below_7d_high": 8.59
   },
   "AAPL": {
@@ -39,31 +39,31 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": -2.3,
    "vs_sma200h_pct": -2.99,
-   "volume_24h_vs_avg": 1.25,
+   "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 6.55
   },
   "MSFT": {
    "price": 439.910004,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -7.52,
    "ret_7d_pct": -17.43,
-   "rsi14_1h": 18.4,
+   "rsi14_1h": 18.5,
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -3.4,
    "vs_sma200h_pct": -11.62,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 24.63
   },
   "NVDA": {
    "price": 127.529999,
-   "ret_1h_pct": 0.07,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -2.94,
    "ret_7d_pct": -31.92,
    "rsi14_1h": 46.4,
    "atr1h_pct": 1.62,
    "vs_sma50h_pct": -4.37,
    "vs_sma200h_pct": -19.3,
-   "volume_24h_vs_avg": 1.55,
+   "volume_24h_vs_avg": 1.47,
    "pct_below_7d_high": 48.18
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": -1.19,
    "vs_sma200h_pct": -2.37,
-   "volume_24h_vs_avg": 0.85,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 9.08
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.96,
    "vs_sma50h_pct": -4.55,
    "vs_sma200h_pct": -5.57,
-   "volume_24h_vs_avg": 1.62,
+   "volume_24h_vs_avg": 1.46,
    "pct_below_7d_high": 13.43
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": 5.53,
    "vs_sma200h_pct": 9.5,
-   "volume_24h_vs_avg": 1.63,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 0.1
   },
   "TSLA": {
@@ -111,31 +111,31 @@
    "atr1h_pct": 1.2,
    "vs_sma50h_pct": -6.41,
    "vs_sma200h_pct": -8.79,
-   "volume_24h_vs_avg": 1.32,
+   "volume_24h_vs_avg": 1.37,
    "pct_below_7d_high": 23.29
   },
   "AMD": {
    "price": 420.279999,
-   "ret_1h_pct": 0.19,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -0.03,
    "ret_7d_pct": -5.75,
    "rsi14_1h": 46.7,
-   "atr1h_pct": 2.14,
+   "atr1h_pct": 2.13,
    "vs_sma50h_pct": -3.44,
    "vs_sma200h_pct": -9.96,
-   "volume_24h_vs_avg": 0.58,
+   "volume_24h_vs_avg": 0.55,
    "pct_below_7d_high": 41.33
   },
   "AVGO": {
    "price": 350.799988,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 13.33,
    "ret_7d_pct": 20.14,
    "rsi14_1h": 70.1,
    "atr1h_pct": 1.84,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": 7.4,
-   "volume_24h_vs_avg": 1.33,
+   "volume_24h_vs_avg": 1.45,
    "pct_below_7d_high": 5.42
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 1.13,
    "vs_sma50h_pct": 3.69,
    "vs_sma200h_pct": 1.35,
-   "volume_24h_vs_avg": 1.11,
+   "volume_24h_vs_avg": 1.03,
    "pct_below_7d_high": 4.31
   },
   "JPM": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": -2.96,
    "vs_sma200h_pct": -7.38,
-   "volume_24h_vs_avg": 1.22,
+   "volume_24h_vs_avg": 1.16,
    "pct_below_7d_high": 14.63
   },
   "V": {
@@ -183,12 +183,12 @@
    "atr1h_pct": 0.58,
    "vs_sma50h_pct": -3.39,
    "vs_sma200h_pct": -3.11,
-   "volume_24h_vs_avg": 1.03,
+   "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 7.13
   },
   "LLY": {
    "price": 1374.859985,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.02,
    "ret_24h_pct": -3.77,
    "ret_7d_pct": 0.73,
    "rsi14_1h": 34.7,
@@ -207,7 +207,7 @@
    "atr1h_pct": 1.47,
    "vs_sma50h_pct": -1.08,
    "vs_sma200h_pct": 5.84,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 0.85,
    "pct_below_7d_high": 6.89
   },
   "COIN": {
@@ -243,11 +243,13 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": -0.39,
    "vs_sma200h_pct": -5.56,
-   "volume_24h_vs_avg": 1.04,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 19.07
   }
  },
  "news": [
+  "Amazon's $5 delivery warning puts shoppers on alert",
+  "3 Founder Led Stocks With Earnings Growth Up To 38%",
   "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
   "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
   "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
@@ -257,27 +259,25 @@
   "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors?",
   "Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The DMA",
   "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
-  "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
-  "Who Will Win the Robotaxi Race?",
   "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
-  "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
-  "Arista Networks Offers Growth at a Reasonable Price",
+  "Review & Preview: Baby Bounce",
   "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
   "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
   "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
-  "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
   "AI models keep getting smarter, but 'customers don't really care'",
+  "Jim Cramer gives Costco investors blunt advice after $30 payout",
+  "Netflix Wins U.S. Rights To Men's 2030, 2034 World Cup, Outbids Fox",
+  "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
   "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks",
   "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
+  "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
   "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
   "Stock Market Today, Dec. 11: Netflix Rises After Winning World Cup Streaming Rights",
   "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
   "Missed The Pop But Dodged The Chop On Eli Lilly",
   "Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes",
-  "Update: Equity Indexes Mixed Amid Gains in Technology, Communication Services",
-  "Netflix Stock Downgraded As Viewer Engagement Wanes",
-  "Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Rises",
-  "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls"
+  "Who Will Win the Robotaxi Race?",
+  "KBW Announces Index Rebalancing for Fourth-Quarter 2026"
  ],
  "portfolio": {
   "cash": 801.24,
@@ -291,7 +291,7 @@
     "weight_pct": 10.6,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 28.0
+    "held_h": 29.6
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 661.8309999999999,
     "tp": 719.8264999999999,
-    "held_h": 8.0
+    "held_h": 9.7
    }
   ],
   "max_positions": 3,
