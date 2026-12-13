@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797194655,
- "generated_at_iso": "2026-12-13 20:44 UTC",
+ "generated_at": 1797205317,
+ "generated_at_iso": "2026-12-13 23:41 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.17,
    "vs_sma200h_pct": -3.92,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 8.19
   },
   "QQQ": {
@@ -39,15 +39,15 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": -2.3,
    "vs_sma200h_pct": -2.99,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 6.55
   },
   "MSFT": {
    "price": 439.910004,
-   "ret_1h_pct": 0.04,
+   "ret_1h_pct": 0.03,
    "ret_24h_pct": -7.52,
    "ret_7d_pct": -17.43,
-   "rsi14_1h": 18.5,
+   "rsi14_1h": 18.4,
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -3.4,
    "vs_sma200h_pct": -11.62,
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 127.529999,
-   "ret_1h_pct": 0.09,
+   "ret_1h_pct": 0.07,
    "ret_24h_pct": -2.94,
    "ret_7d_pct": -31.92,
    "rsi14_1h": 46.4,
    "atr1h_pct": 1.62,
    "vs_sma50h_pct": -4.37,
    "vs_sma200h_pct": -19.3,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 48.18
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.96,
    "vs_sma50h_pct": -4.55,
    "vs_sma200h_pct": -5.57,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 13.43
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": 5.53,
    "vs_sma200h_pct": 9.5,
-   "volume_24h_vs_avg": 0.95,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 0.1
   },
   "TSLA": {
@@ -116,11 +116,11 @@
   },
   "AMD": {
    "price": 420.279999,
-   "ret_1h_pct": 0.09,
+   "ret_1h_pct": 0.19,
    "ret_24h_pct": -0.03,
    "ret_7d_pct": -5.75,
    "rsi14_1h": 46.7,
-   "atr1h_pct": 2.13,
+   "atr1h_pct": 2.14,
    "vs_sma50h_pct": -3.44,
    "vs_sma200h_pct": -9.96,
    "volume_24h_vs_avg": 0.55,
@@ -128,14 +128,14 @@
   },
   "AVGO": {
    "price": 350.799988,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 13.33,
    "ret_7d_pct": 20.14,
    "rsi14_1h": 70.1,
    "atr1h_pct": 1.84,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": 7.4,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.33,
    "pct_below_7d_high": 5.42
   },
   "NFLX": {
@@ -188,7 +188,7 @@
   },
   "LLY": {
    "price": 1374.859985,
-   "ret_1h_pct": 0.02,
+   "ret_1h_pct": 0.05,
    "ret_24h_pct": -3.77,
    "ret_7d_pct": 0.73,
    "rsi14_1h": 34.7,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
-  "AI Has “a Lot of Warning Signs” of Circular Debt, Says Sen. Adam Schiff. Nvidia’s Financing Is Exhibit A",
-  "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
-  "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here’s the Better Buy for 2027.",
-  "‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’",
-  "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It",
-  "Nscale’s Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft’s Nscale Deals Look Shakier",
-  "Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027?",
-  "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
-  "Vanguard's Tech ETF Is More Than 20% Below Its Record. History Says How Long Its Other Bear Markets Lasted.",
-  "The 5 Best Stocks to Buy for 2027",
-  "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
-  "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
-  "Why Main Street Capital's 5.8% Headline Yield Is Misleading -- and What Income Investors Could Actually Collect in 2027",
-  "IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules",
-  "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
-  "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
-  "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
+  "Story of the MOST important startup in the world.",
+  "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
+  "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
+  "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
+  "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
+  "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem",
+  "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
+  "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
+  "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
+  "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+  "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates",
+  "Opinion: The “Steroids of This AI Build-Out” Will Wear Off, per Jim Chanos. Can Nvidia’s Profits Hold?",
+  "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
+  "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
+  "Cameco's Stock Price Has Dropped 52% From Its 52-Week High. The Next Contracts May Matter More Than the Last Ones.",
+  "Should McDonald's Stock Be Your First Dividend King for 2027?",
+  "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
+  "Where Will Ultra-High-Yield Enterprise Be a Decade From Now?",
+  "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
   "Nvidia investors may be walking into a dangerous trap",
+  "Netflix subscribers are getting a huge sports surprise",
+  "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
+  "Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock",
+  "Boom or Bubble? Lilly, Novo, and Pfizer Are All Betting Billions on Weight Loss. Here's Who Wins by 2030.",
+  "Her Credit Card’s Annual Fee Went Up, and She’s Ready to Cancel. Asking to Downgrade to a No-Fee Card Instead Can Keep Her Oldest Account Open and Her Credit Score Intact",
+  "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
+  "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
   "UBS stays bullish on Costco as tariff refunds cut members' prices",
-  "The 3 Best Healthcare Stocks to Own if the AI Bubble Keeps Deflating",
-  "Is Broadcom Stock a Buy Right Now?",
-  "I'm Putting My Next $1,000 Into This Pharma ETF",
-  "Costco is making a big change to the shopping experience",
-  "Uber Is “a Steal” in the $60s and $70s, Says Jason Calacanis. Arete Sees $46. Who’s Right?",
-  "This S&P 500 Stock Is Down More Than 10% From Its High. Here's Why It's Worth Buying Before 2027.",
-  "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
-  "Netflix’s Nearly $4 Billion World Cup Win Is Bad News for Fox. Here’s the Number That Matters",
-  "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave",
-  "REGENXBIO (RGNX) Stock Fair Value Falls After Analysts Trim Targets On Pipeline Updates"
+  "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here’s the Better Buy for 2027.",
+  "‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’"
  ],
  "portfolio": {
   "cash": 908.48,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 661.8309999999999,
     "tp": 719.8264999999999,
-    "held_h": 52.0
+    "held_h": 55.0
    }
   ],
   "max_positions": 3,

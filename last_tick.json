@@ -1,5 +1,5 @@
 {
- "ts": 1797194655,
+ "ts": 1797205317,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797194655,
-     "equity": 996.72,
-     "bench_hold": 817.88,
-     "basket_hold": 893.86
+     "ts": 1797205317,
+     "equity": 994.78,
+     "bench_hold": 813.44,
+     "basket_hold": 888.39
     },
     "rules": {
      "log": [],
-     "ts": 1797194655,
-     "equity": 930.22,
-     "bench_hold": 817.88,
-     "basket_hold": 893.86
+     "ts": 1797205317,
+     "equity": 926.3,
+     "bench_hold": 813.44,
+     "basket_hold": 888.39
     }
    }
   },
@@ -26,17 +26,15 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "AVGO: вышел срок удержания (+6.88%)"
-     ],
-     "ts": 1797194655,
+     "log": [],
+     "ts": 1797205317,
      "equity": 1009.79,
      "bench_hold": 980.25,
      "basket_hold": 990.35
     },
     "rules": {
      "log": [],
-     "ts": 1797194655,
+     "ts": 1797205317,
      "equity": 1002.08,
      "bench_hold": 980.25,
      "basket_hold": 990.35
