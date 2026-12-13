@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797146958,
- "generated_at_iso": "2026-12-13 07:29 UTC",
+ "generated_at": 1797151377,
+ "generated_at_iso": "2026-12-13 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -258,12 +258,12 @@
   "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
   "Is Self-Improving AI an Investment Risk or Opportunity?",
   "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-  "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
+  "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+  "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
   "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
   "How Much Enterprise Products Stock Would It Take to Become a Millionaire?",
   "Anthropic raises a red flag weeks before training its next model",
   "Will Micron Be the Next Memory Stock to Split Its Shares?",
-  "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
   "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
   "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
   "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
@@ -291,7 +291,7 @@
     "weight_pct": 10.6,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 58.8
+    "held_h": 60.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 661.8309999999999,
     "tp": 719.8264999999999,
-    "held_h": 38.8
+    "held_h": 40.0
    }
   ],
   "max_positions": 3,

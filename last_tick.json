@@ -1,25 +1,23 @@
 {
- "ts": 1797146958,
+ "ts": 1797151377,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "LTC: вышел срок удержания (+4.18%)"
-     ],
-     "ts": 1797146958,
-     "equity": 998.51,
-     "bench_hold": 826.92,
-     "basket_hold": 897.78
+     "log": [],
+     "ts": 1797151377,
+     "equity": 998.53,
+     "bench_hold": 825.49,
+     "basket_hold": 897.8
     },
     "rules": {
      "log": [],
-     "ts": 1797146958,
-     "equity": 925.07,
-     "bench_hold": 826.92,
-     "basket_hold": 897.78
+     "ts": 1797151377,
+     "equity": 928.43,
+     "bench_hold": 825.49,
+     "basket_hold": 897.8
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797146958,
+     "ts": 1797151377,
      "equity": 1009.95,
      "bench_hold": 980.25,
      "basket_hold": 990.35
     },
     "rules": {
      "log": [],
-     "ts": 1797146958,
+     "ts": 1797151377,
      "equity": 1002.08,
      "bench_hold": 980.25,
      "basket_hold": 990.35
