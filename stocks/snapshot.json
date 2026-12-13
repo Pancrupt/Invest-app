@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797151377,
- "generated_at_iso": "2026-12-13 08:42 UTC",
+ "generated_at": 1797151460,
+ "generated_at_iso": "2026-12-13 08:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
   "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
   "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
   "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
@@ -266,7 +267,6 @@
   "Will Micron Be the Next Memory Stock to Split Its Shares?",
   "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
   "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
-  "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
   "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
   "Coinbase Global (COIN) Gets Washington Ruling That Erases $4 Million Staking Fine",
   "What Investors Got Wrong About Lucid Group Before A 76% Slide",
