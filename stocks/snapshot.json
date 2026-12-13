@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797122642,
- "generated_at_iso": "2026-12-13 00:44 UTC",
+ "generated_at": 1797136973,
+ "generated_at_iso": "2026-12-13 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
+  "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+  "5 urgent governance challenges AI must answer",
+  "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+  "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
+  "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+  "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
   "Is Self-Improving AI an Investment Risk or Opportunity?",
+  "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
   "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
   "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
-  "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-  "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-  "Is Archer Aviation Stock a Buy Now?",
-  "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
-  "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.",
-  "Wedbush sends a blunt signal to Nvidia stock investors",
-  "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates?",
-  "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?",
-  "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+  "How Much Enterprise Products Stock Would It Take to Become a Millionaire?",
+  "Anthropic raises a red flag weeks before training its next model",
   "Will Micron Be the Next Memory Stock to Split Its Shares?",
   "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
   "Warren Buffett’s Greatest Investing Lessons and What’s Next for Berkshire Hathaway",
-  "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
+  "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
   "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
-  "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
-  "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
   "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
+  "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
+  "How Coinbase Engineers Are Using AI Agents",
+  "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
+  "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
   "Eli Lilly Just Delivered Incredible News to Investors for 2027",
   "The 5 Best Dividend Stocks to Buy Right Now for 2027",
   "Why Coinbase’s Base Wants to Ship a Hard Fork Every Two to Four Weeks Next Year",
   "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
   "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
   "Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX",
-  "Is Netflix Stock a Buy After Reportedly Landing the Next 2 Men's World Cups?",
-  "Josh Brown Says Netflix Has Been ‘Overly Punished’ With $15.75 Billion in Free Cash Flow Projected",
-  "Can Rivian’s adventurous spirit survive the robotaxi era?",
-  "Is Piper Sandler Wrong to Give Up on Netflix? Wall Street Still Sees $84"
+  "Is Netflix Stock a Buy After Reportedly Landing the Next 2 Men's World Cups?"
  ],
  "portfolio": {
   "cash": 801.24,
@@ -291,7 +291,7 @@
     "weight_pct": 10.6,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 52.0
+    "held_h": 56.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 661.8309999999999,
     "tp": 719.8264999999999,
-    "held_h": 32.0
+    "held_h": 36.0
    }
   ],
   "max_positions": 3,
