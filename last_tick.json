@@ -1,25 +1,25 @@
 {
- "ts": 1797151460,
+ "ts": 1797165815,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил AAVE на $80"
-     ],
-     "ts": 1797151460,
-     "equity": 998.37,
-     "bench_hold": 825.27,
-     "basket_hold": 897.58
+     "log": [],
+     "ts": 1797165815,
+     "equity": 995.84,
+     "bench_hold": 813.7,
+     "basket_hold": 888.47
     },
     "rules": {
-     "log": [],
-     "ts": 1797151460,
-     "equity": 929.08,
-     "bench_hold": 825.27,
-     "basket_hold": 897.58
+     "log": [
+      "купил UNI на $278"
+     ],
+     "ts": 1797165815,
+     "equity": 925.99,
+     "bench_hold": 813.7,
+     "basket_hold": 888.47
     }
    }
   },
@@ -29,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797151460,
+     "ts": 1797165815,
      "equity": 1009.95,
      "bench_hold": 980.25,
      "basket_hold": 990.35
     },
     "rules": {
      "log": [],
-     "ts": 1797151460,
+     "ts": 1797165815,
      "equity": 1002.08,
      "bench_hold": 980.25,
      "basket_hold": 990.35
