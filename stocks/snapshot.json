@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797108250,
- "generated_at_iso": "2026-12-12 20:44 UTC",
+ "generated_at": 1797122564,
+ "generated_at_iso": "2026-12-13 00:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.17,
    "vs_sma200h_pct": -3.92,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 8.19
   },
   "QQQ": {
@@ -39,15 +39,15 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": -2.3,
    "vs_sma200h_pct": -2.99,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 6.55
   },
   "MSFT": {
    "price": 439.910004,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -7.52,
    "ret_7d_pct": -17.43,
-   "rsi14_1h": 18.4,
+   "rsi14_1h": 18.5,
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -3.4,
    "vs_sma200h_pct": -11.62,
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 127.529999,
-   "ret_1h_pct": 0.07,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -2.94,
    "ret_7d_pct": -31.92,
    "rsi14_1h": 46.4,
    "atr1h_pct": 1.62,
    "vs_sma50h_pct": -4.37,
    "vs_sma200h_pct": -19.3,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 48.18
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.96,
    "vs_sma50h_pct": -4.55,
    "vs_sma200h_pct": -5.57,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 13.43
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": 5.53,
    "vs_sma200h_pct": 9.5,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 0.1
   },
   "TSLA": {
@@ -116,11 +116,11 @@
   },
   "AMD": {
    "price": 420.279999,
-   "ret_1h_pct": 0.19,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -0.03,
    "ret_7d_pct": -5.75,
    "rsi14_1h": 46.7,
-   "atr1h_pct": 2.14,
+   "atr1h_pct": 2.13,
    "vs_sma50h_pct": -3.44,
    "vs_sma200h_pct": -9.96,
    "volume_24h_vs_avg": 0.55,
@@ -128,14 +128,14 @@
   },
   "AVGO": {
    "price": 350.799988,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 13.33,
    "ret_7d_pct": 20.14,
    "rsi14_1h": 70.1,
    "atr1h_pct": 1.84,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": 7.4,
-   "volume_24h_vs_avg": 1.33,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 5.42
   },
   "NFLX": {
@@ -188,7 +188,7 @@
   },
   "LLY": {
    "price": 1374.859985,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.02,
    "ret_24h_pct": -3.77,
    "ret_7d_pct": 0.73,
    "rsi14_1h": 34.7,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Is Self-Improving AI an Investment Risk or Opportunity?",
+  "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
+  "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+  "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+  "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
+  "Is Archer Aviation Stock a Buy Now?",
+  "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
   "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.",
   "Wedbush sends a blunt signal to Nvidia stock investors",
   "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates?",
   "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?",
   "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
-  "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn",
-  "You Can Now Trade Stocks at 3 a.m. Please Don't.",
-  "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks",
-  "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
-  "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft’s Brad Smith. Rules Are Coming for Microsoft Too",
-  "Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy?",
-  "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
-  "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right?",
-  "Nvidia Made a Choice That “Arguably Cost Them Over $2 Trillion,” per a Hard Fork Guest. Was It Worth It?",
-  "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang",
-  "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
+  "Will Micron Be the Next Memory Stock to Split Its Shares?",
+  "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
+  "Warren Buffett’s Greatest Investing Lessons and What’s Next for Berkshire Hathaway",
   "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
-  "Why Roblox Stock Could Be a Big Winner in 2027",
+  "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
   "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
-  "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
+  "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+  "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
+  "Eli Lilly Just Delivered Incredible News to Investors for 2027",
+  "The 5 Best Dividend Stocks to Buy Right Now for 2027",
+  "Why Coinbase’s Base Wants to Ship a Hard Fork Every Two to Four Weeks Next Year",
   "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
   "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
   "Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX",
   "Is Netflix Stock a Buy After Reportedly Landing the Next 2 Men's World Cups?",
   "Josh Brown Says Netflix Has Been ‘Overly Punished’ With $15.75 Billion in Free Cash Flow Projected",
   "Can Rivian’s adventurous spirit survive the robotaxi era?",
-  "Is Piper Sandler Wrong to Give Up on Netflix? Wall Street Still Sees $84",
-  "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
-  "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
-  "Netflix Just Won the World Cup Rights for 2030 and 2034"
+  "Is Piper Sandler Wrong to Give Up on Netflix? Wall Street Still Sees $84"
  ],
  "portfolio": {
   "cash": 801.24,
@@ -291,7 +291,7 @@
     "weight_pct": 10.6,
     "stop": 312.52375,
     "tp": 356.70250000000004,
-    "held_h": 48.0
+    "held_h": 52.0
    },
    {
     "symbol": "META",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 661.8309999999999,
     "tp": 719.8264999999999,
-    "held_h": 28.0
+    "held_h": 32.0
    }
   ],
   "max_positions": 3,
