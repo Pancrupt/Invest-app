@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797194571,
- "generated_at_iso": "2026-12-13 20:42 UTC",
+ "generated_at": 1797194655,
+ "generated_at_iso": "2026-12-13 20:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.17,
    "vs_sma200h_pct": -3.92,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 8.19
   },
   "QQQ": {
@@ -39,15 +39,15 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": -2.3,
    "vs_sma200h_pct": -2.99,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 6.55
   },
   "MSFT": {
    "price": 439.910004,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -7.52,
    "ret_7d_pct": -17.43,
-   "rsi14_1h": 18.4,
+   "rsi14_1h": 18.5,
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -3.4,
    "vs_sma200h_pct": -11.62,
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 127.529999,
-   "ret_1h_pct": 0.07,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -2.94,
    "ret_7d_pct": -31.92,
    "rsi14_1h": 46.4,
    "atr1h_pct": 1.62,
    "vs_sma50h_pct": -4.37,
    "vs_sma200h_pct": -19.3,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 48.18
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.96,
    "vs_sma50h_pct": -4.55,
    "vs_sma200h_pct": -5.57,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 13.43
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": 5.53,
    "vs_sma200h_pct": 9.5,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 0.1
   },
   "TSLA": {
@@ -116,11 +116,11 @@
   },
   "AMD": {
    "price": 420.279999,
-   "ret_1h_pct": 0.19,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -0.03,
    "ret_7d_pct": -5.75,
    "rsi14_1h": 46.7,
-   "atr1h_pct": 2.14,
+   "atr1h_pct": 2.13,
    "vs_sma50h_pct": -3.44,
    "vs_sma200h_pct": -9.96,
    "volume_24h_vs_avg": 0.55,
@@ -128,14 +128,14 @@
   },
   "AVGO": {
    "price": 350.799988,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 13.33,
    "ret_7d_pct": 20.14,
    "rsi14_1h": 70.1,
    "atr1h_pct": 1.84,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": 7.4,
-   "volume_24h_vs_avg": 1.33,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 5.42
   },
   "NFLX": {
@@ -188,7 +188,7 @@
   },
   "LLY": {
    "price": 1374.859985,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.02,
    "ret_24h_pct": -3.77,
    "ret_7d_pct": 0.73,
    "rsi14_1h": 34.7,
@@ -280,19 +280,9 @@
   "REGENXBIO (RGNX) Stock Fair Value Falls After Analysts Trim Targets On Pipeline Updates"
  ],
  "portfolio": {
-  "cash": 801.24,
-  "equity": 1009.95,
+  "cash": 908.48,
+  "equity": 1009.79,
   "positions": [
-   {
-    "symbol": "AVGO",
-    "entry": 327.41362499999997,
-    "now": 350.79998779296875,
-    "pnl_pct": 7.14,
-    "weight_pct": 10.6,
-    "stop": 312.52375,
-    "tp": 356.70250000000004,
-    "held_h": 72.0
-   },
    {
     "symbol": "META",
     "entry": 682.6411499999999,
@@ -308,19 +298,6 @@
   "max_position_pct": 30.0
  },
  "recent_trades": [
-  {
-   "ts": 1796661789,
-   "side": "sell",
-   "symbol": "V",
-   "price": 434.7575125,
-   "qty": 0.23363582824242887,
-   "usd": 101.57493151755563,
-   "fee": 0.10157493151755563,
-   "pnl": 0.36656262460054734,
-   "pnl_pct": 0.36254994371630017,
-   "reason": "вышел срок удержания",
-   "held_h": 72.0
-  },
   {
    "ts": 1796661789,
    "side": "buy",
@@ -422,6 +399,19 @@
    "usd": 100.72046100521062,
    "fee": 0.10072046100521062,
    "reason": "+7,9% за неделю при SPY −4,35%, выше SMA50h (+0,7%) и SMA200h (+3,9%), в 3,7% от недельного максимума, RSI 44 без перегрева; новости «Why Meta will win the AI agent race», закрытие WhatsApp для чужих ИИ-ассистентов. Стоп ≈2,6 ATR, цель/стоп 1,83, малый размер из-за распродажи в техе."
+  },
+  {
+   "ts": 1797194655,
+   "side": "sell",
+   "symbol": "AVGO",
+   "price": 350.6245877990723,
+   "qty": 0.30616800360346935,
+   "usd": 107.35003006073131,
+   "fee": 0.10735003006073132,
+   "pnl": 6.898760192006975,
+   "pnl_pct": 6.875115306536797,
+   "reason": "вышел срок удержания",
+   "held_h": 72.0
   }
  ],
  "rules": {
