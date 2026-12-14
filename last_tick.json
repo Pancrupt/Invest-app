@@ -1,25 +1,23 @@
 {
- "ts": 1797266595,
+ "ts": 1797266689,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "AAVE: стоп-лосс (-3.79%)"
-     ],
-     "ts": 1797266595,
-     "equity": 988.42,
-     "bench_hold": 797.99,
-     "basket_hold": 876.76
+     "log": [],
+     "ts": 1797266689,
+     "equity": 988.51,
+     "bench_hold": 797.33,
+     "basket_hold": 876.38
     },
     "rules": {
      "log": [],
-     "ts": 1797266595,
-     "equity": 918.71,
-     "bench_hold": 797.99,
-     "basket_hold": 876.76
+     "ts": 1797266689,
+     "equity": 919.02,
+     "bench_hold": 797.33,
+     "basket_hold": 876.38
     }
    }
   },
@@ -29,19 +27,19 @@
    "books": {
     "ai": {
      "log": [
-      "META: вышел срок удержания (-1.62%)"
+      "купил META на $101"
      ],
-     "ts": 1797266595,
-     "equity": 1007.56,
-     "bench_hold": 981.25,
-     "basket_hold": 988.47
+     "ts": 1797266689,
+     "equity": 1007.41,
+     "bench_hold": 980.51,
+     "basket_hold": 987.86
     },
     "rules": {
      "log": [],
-     "ts": 1797266595,
-     "equity": 1001.15,
-     "bench_hold": 981.25,
-     "basket_hold": 988.47
+     "ts": 1797266689,
+     "equity": 1000.69,
+     "bench_hold": 980.51,
+     "basket_hold": 987.86
     }
    }
   }
