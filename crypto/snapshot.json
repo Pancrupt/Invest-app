@@ -1,70 +1,70 @@
 {
  "market": "crypto",
  "title": "Крипта",
- "generated_at": 1797252180,
- "generated_at_iso": "2026-12-14 12:43 UTC",
+ "generated_at": 1797252260,
+ "generated_at_iso": "2026-12-14 12:44 UTC",
  "session_open": true,
  "benchmark": "BTC",
  "features": {
   "BTC": {
-   "price": 46798.89,
-   "ret_1h_pct": -0.13,
-   "ret_24h_pct": -1.97,
-   "ret_7d_pct": -0.11,
-   "rsi14_1h": 31.6,
+   "price": 46788.04,
+   "ret_1h_pct": -0.15,
+   "ret_24h_pct": -1.99,
+   "ret_7d_pct": -0.13,
+   "rsi14_1h": 31.5,
    "atr1h_pct": 0.76,
-   "vs_sma50h_pct": -1.94,
-   "vs_sma200h_pct": -1.45,
+   "vs_sma50h_pct": -1.96,
+   "vs_sma200h_pct": -1.47,
    "volume_24h_vs_avg": 0.41,
-   "pct_below_7d_high": 9.26
+   "pct_below_7d_high": 9.29
   },
   "ETH": {
-   "price": 1449.87,
-   "ret_1h_pct": -0.14,
-   "ret_24h_pct": -1.5,
-   "ret_7d_pct": -0.93,
-   "rsi14_1h": 39.4,
+   "price": 1449.77,
+   "ret_1h_pct": -0.15,
+   "ret_24h_pct": -1.51,
+   "ret_7d_pct": -0.94,
+   "rsi14_1h": 39.3,
    "atr1h_pct": 0.83,
-   "vs_sma50h_pct": -1.46,
-   "vs_sma200h_pct": -0.5,
+   "vs_sma50h_pct": -1.47,
+   "vs_sma200h_pct": -0.51,
    "volume_24h_vs_avg": 0.81,
-   "pct_below_7d_high": 6.3
+   "pct_below_7d_high": 6.31
   },
   "SOL": {
-   "price": 57.14,
-   "ret_1h_pct": -0.02,
-   "ret_24h_pct": -0.63,
-   "ret_7d_pct": -7.13,
-   "rsi14_1h": 40.9,
+   "price": 57.17,
+   "ret_1h_pct": 0.03,
+   "ret_24h_pct": -0.57,
+   "ret_7d_pct": -7.09,
+   "rsi14_1h": 41.5,
    "atr1h_pct": 0.84,
-   "vs_sma50h_pct": -0.87,
-   "vs_sma200h_pct": -3.44,
+   "vs_sma50h_pct": -0.82,
+   "vs_sma200h_pct": -3.39,
    "volume_24h_vs_avg": 0.49,
-   "pct_below_7d_high": 10.69
+   "pct_below_7d_high": 10.63
   },
   "XRP": {
-   "price": 0.775,
-   "ret_1h_pct": -0.08,
-   "ret_24h_pct": -0.95,
-   "ret_7d_pct": -1.79,
-   "rsi14_1h": 35.2,
+   "price": 0.7752,
+   "ret_1h_pct": -0.05,
+   "ret_24h_pct": -0.92,
+   "ret_7d_pct": -1.76,
+   "rsi14_1h": 35.4,
    "atr1h_pct": 0.7,
-   "vs_sma50h_pct": -1.1,
-   "vs_sma200h_pct": -1.42,
+   "vs_sma50h_pct": -1.08,
+   "vs_sma200h_pct": -1.4,
    "volume_24h_vs_avg": 0.44,
-   "pct_below_7d_high": 7.63
+   "pct_below_7d_high": 7.6
   },
   "ADA": {
-   "price": 0.12306,
-   "ret_1h_pct": -0.24,
-   "ret_24h_pct": -0.3,
-   "ret_7d_pct": -5.26,
-   "rsi14_1h": 44.4,
+   "price": 0.12313,
+   "ret_1h_pct": -0.19,
+   "ret_24h_pct": -0.24,
+   "ret_7d_pct": -5.2,
+   "rsi14_1h": 45.0,
    "atr1h_pct": 0.79,
-   "vs_sma50h_pct": -1.07,
-   "vs_sma200h_pct": -3.06,
+   "vs_sma50h_pct": -1.02,
+   "vs_sma200h_pct": -3.01,
    "volume_24h_vs_avg": 0.8,
-   "pct_below_7d_high": 8.47
+   "pct_below_7d_high": 8.41
   },
   "DOGE": {
    "price": 0.04742,
@@ -79,28 +79,28 @@
    "pct_below_7d_high": 7.63
   },
   "AVAX": {
-   "price": 5.68,
-   "ret_1h_pct": -0.09,
-   "ret_24h_pct": -2.1,
-   "ret_7d_pct": 0.66,
-   "rsi14_1h": 39.6,
+   "price": 5.685,
+   "ret_1h_pct": 0.0,
+   "ret_24h_pct": -2.02,
+   "ret_7d_pct": 0.74,
+   "rsi14_1h": 40.2,
    "atr1h_pct": 0.76,
-   "vs_sma50h_pct": -1.58,
-   "vs_sma200h_pct": -0.44,
+   "vs_sma50h_pct": -1.49,
+   "vs_sma200h_pct": -0.35,
    "volume_24h_vs_avg": 0.83,
-   "pct_below_7d_high": 5.32
+   "pct_below_7d_high": 5.22
   },
   "LINK": {
-   "price": 7.154,
-   "ret_1h_pct": -0.11,
-   "ret_24h_pct": -0.65,
-   "ret_7d_pct": -4.29,
-   "rsi14_1h": 43.8,
+   "price": 7.155,
+   "ret_1h_pct": -0.1,
+   "ret_24h_pct": -0.64,
+   "ret_7d_pct": -4.28,
+   "rsi14_1h": 43.9,
    "atr1h_pct": 0.81,
-   "vs_sma50h_pct": -0.85,
-   "vs_sma200h_pct": -2.34,
+   "vs_sma50h_pct": -0.84,
+   "vs_sma200h_pct": -2.32,
    "volume_24h_vs_avg": 0.45,
-   "pct_below_7d_high": 7.53
+   "pct_below_7d_high": 7.52
   },
   "DOT": {
    "price": 0.5562,
@@ -115,31 +115,31 @@
    "pct_below_7d_high": 3.36
   },
   "LTC": {
-   "price": 39.374,
-   "ret_1h_pct": 0.41,
-   "ret_24h_pct": -2.14,
-   "ret_7d_pct": 13.29,
-   "rsi14_1h": 40.9,
-   "atr1h_pct": 1.1,
-   "vs_sma50h_pct": -1.11,
-   "vs_sma200h_pct": 7.13,
+   "price": 39.456,
+   "ret_1h_pct": 0.62,
+   "ret_24h_pct": -1.94,
+   "ret_7d_pct": 13.53,
+   "rsi14_1h": 42.6,
+   "atr1h_pct": 1.09,
+   "vs_sma50h_pct": -0.91,
+   "vs_sma200h_pct": 7.35,
    "volume_24h_vs_avg": 0.58,
-   "pct_below_7d_high": 3.52
+   "pct_below_7d_high": 3.3
   },
   "BCH": {
-   "price": 185.51,
-   "ret_1h_pct": -0.05,
-   "ret_24h_pct": 0.3,
-   "ret_7d_pct": 0.57,
-   "rsi14_1h": 37.8,
+   "price": 185.55,
+   "ret_1h_pct": -0.03,
+   "ret_24h_pct": 0.32,
+   "ret_7d_pct": 0.59,
+   "rsi14_1h": 38.1,
    "atr1h_pct": 0.69,
-   "vs_sma50h_pct": -0.66,
-   "vs_sma200h_pct": 0.45,
-   "volume_24h_vs_avg": 0.56,
-   "pct_below_7d_high": 4.57
+   "vs_sma50h_pct": -0.64,
+   "vs_sma200h_pct": 0.47,
+   "volume_24h_vs_avg": 0.57,
+   "pct_below_7d_high": 4.55
   },
   "UNI": {
-   "price": 4.0077,
+   "price": 4.0075,
    "ret_1h_pct": 0.1,
    "ret_24h_pct": 2.19,
    "ret_7d_pct": 2.12,
@@ -163,28 +163,28 @@
    "pct_below_7d_high": 7.91
   },
   "NEAR": {
-   "price": 2.4916,
-   "ret_1h_pct": 0.09,
-   "ret_24h_pct": -0.59,
-   "ret_7d_pct": -10.06,
-   "rsi14_1h": 46.7,
+   "price": 2.4987,
+   "ret_1h_pct": 0.37,
+   "ret_24h_pct": -0.31,
+   "ret_7d_pct": -9.8,
+   "rsi14_1h": 48.7,
    "atr1h_pct": 1.17,
-   "vs_sma50h_pct": -0.79,
-   "vs_sma200h_pct": -8.29,
+   "vs_sma50h_pct": -0.51,
+   "vs_sma200h_pct": -8.03,
    "volume_24h_vs_avg": 0.56,
-   "pct_below_7d_high": 22.02
+   "pct_below_7d_high": 21.67
   },
   "AAVE": {
-   "price": 89.58,
-   "ret_1h_pct": 0.1,
-   "ret_24h_pct": -0.41,
-   "ret_7d_pct": 6.73,
-   "rsi14_1h": 42.9,
+   "price": 89.69,
+   "ret_1h_pct": 0.22,
+   "ret_24h_pct": -0.29,
+   "ret_7d_pct": 6.86,
+   "rsi14_1h": 43.9,
    "atr1h_pct": 1.01,
-   "vs_sma50h_pct": -0.39,
-   "vs_sma200h_pct": 1.14,
+   "vs_sma50h_pct": -0.27,
+   "vs_sma200h_pct": 1.27,
    "volume_24h_vs_avg": 0.69,
-   "pct_below_7d_high": 6.63
+   "pct_below_7d_high": 6.5
   }
  },
  "news": [
@@ -220,37 +220,34 @@
   "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading"
  ],
  "portfolio": {
-  "cash": 912.94,
-  "equity": 991.74,
+  "cash": 833.6,
+  "equity": 991.71,
   "positions": [
    {
     "symbol": "AAVE",
     "entry": 90.72534,
-    "now": 89.58,
-    "pnl_pct": -1.26,
-    "weight_pct": 7.9,
+    "now": 89.69,
+    "pnl_pct": -1.14,
+    "weight_pct": 8.0,
     "stop": 87.5062,
     "tp": 96.12080000000002,
     "held_h": 28.0
+   },
+   {
+    "symbol": "UNI",
+    "entry": 4.00950375,
+    "now": 4.0075,
+    "pnl_pct": -0.05,
+    "weight_pct": 8.0,
+    "stop": 3.9073125,
+    "tp": 4.1878375,
+    "held_h": 0.0
    }
   ],
   "max_positions": 3,
   "max_position_pct": 30.0
  },
  "recent_trades": [
-  {
-   "ts": 1796949784,
-   "side": "sell",
-   "symbol": "AAVE",
-   "price": 90.65544960000001,
-   "qty": 1.0483059386867162,
-   "usd": 95.0346461899943,
-   "fee": 0.09503464618999431,
-   "pnl": -4.253048175579565,
-   "pnl_pct": -4.2876642158920255,
-   "reason": "стоп-лосс",
-   "held_h": 12.0
-  },
   {
    "ts": 1796993068,
    "side": "buy",
@@ -352,6 +349,16 @@
    "pnl_pct": -2.6012143869327136,
    "reason": "вышел срок удержания",
    "held_h": 48.0
+  },
+  {
+   "ts": 1797252260,
+   "side": "buy",
+   "symbol": "UNI",
+   "price": 4.00950375,
+   "qty": 19.769850319497422,
+   "usd": 79.34663562859221,
+   "fee": 0.07934663562859222,
+   "reason": "+2,2% за сутки при BTC −2,0%, выше SMA50h (+2,0%) и SMA200h (+3,0%), RSI 54,5 без перегрева, в 2% от недельного максимума, объём 0,95× — лучший на рынке. Стоп ≈2,3 ATR, цель/стоп 1,8; малый размер из-за медвежьего фона."
   }
  ],
  "rules": {
