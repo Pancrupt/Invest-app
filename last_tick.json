@@ -1,27 +1,23 @@
 {
- "ts": 1797280965,
+ "ts": 1797281048,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "UNI: стоп-лосс (-2.79%)"
-     ],
-     "ts": 1797280965,
+     "log": [],
+     "ts": 1797281048,
      "equity": 987.58,
-     "bench_hold": 793.89,
-     "basket_hold": 865.85
+     "bench_hold": 794.17,
+     "basket_hold": 865.86
     },
     "rules": {
-     "log": [
-      "закрыл UNI"
-     ],
-     "ts": 1797280965,
+     "log": [],
+     "ts": 1797281048,
      "equity": 912.68,
-     "bench_hold": 793.89,
-     "basket_hold": 865.85
+     "bench_hold": 794.17,
+     "basket_hold": 865.86
     }
    }
   },
@@ -30,20 +26,23 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797280965,
-     "equity": 1005.65,
-     "bench_hold": 972.86,
-     "basket_hold": 978.59
+     "log": [
+      "купил AVGO на $101"
+     ],
+     "ts": 1797281048,
+     "equity": 1005.52,
+     "bench_hold": 973.18,
+     "basket_hold": 978.88
     },
     "rules": {
      "log": [
-      "META: стоп-лосс (-3.21%)"
+      "AVGO: вышел срок удержания (+0.75%)",
+      "купил AVGO на $297"
      ],
-     "ts": 1797280965,
-     "equity": 990.89,
-     "bench_hold": 972.86,
-     "basket_hold": 978.59
+     "ts": 1797281048,
+     "equity": 990.3,
+     "bench_hold": 973.18,
+     "basket_hold": 978.88
     }
    }
   }
