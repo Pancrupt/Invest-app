@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797209077,
- "generated_at_iso": "2026-12-14 00:44 UTC",
+ "generated_at": 1797223379,
+ "generated_at_iso": "2026-12-14 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.17,
    "vs_sma200h_pct": -3.92,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 8.19
   },
   "QQQ": {
@@ -39,15 +39,15 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": -2.3,
    "vs_sma200h_pct": -2.99,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 6.55
   },
   "MSFT": {
    "price": 439.910004,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -7.52,
    "ret_7d_pct": -17.43,
-   "rsi14_1h": 18.4,
+   "rsi14_1h": 18.5,
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -3.4,
    "vs_sma200h_pct": -11.62,
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 127.529999,
-   "ret_1h_pct": 0.07,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -2.94,
    "ret_7d_pct": -31.92,
    "rsi14_1h": 46.4,
    "atr1h_pct": 1.62,
    "vs_sma50h_pct": -4.37,
    "vs_sma200h_pct": -19.3,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 48.18
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.96,
    "vs_sma50h_pct": -4.55,
    "vs_sma200h_pct": -5.57,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 13.43
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.19,
    "vs_sma50h_pct": 5.53,
    "vs_sma200h_pct": 9.5,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 0.1
   },
   "TSLA": {
@@ -116,11 +116,11 @@
   },
   "AMD": {
    "price": 420.279999,
-   "ret_1h_pct": 0.19,
+   "ret_1h_pct": 0.09,
    "ret_24h_pct": -0.03,
    "ret_7d_pct": -5.75,
    "rsi14_1h": 46.7,
-   "atr1h_pct": 2.14,
+   "atr1h_pct": 2.13,
    "vs_sma50h_pct": -3.44,
    "vs_sma200h_pct": -9.96,
    "volume_24h_vs_avg": 0.55,
@@ -128,14 +128,14 @@
   },
   "AVGO": {
    "price": 350.799988,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 13.33,
    "ret_7d_pct": 20.14,
    "rsi14_1h": 70.1,
    "atr1h_pct": 1.84,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": 7.4,
-   "volume_24h_vs_avg": 1.33,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 5.42
   },
   "NFLX": {
@@ -188,7 +188,7 @@
   },
   "LLY": {
    "price": 1374.859985,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.02,
    "ret_24h_pct": -3.77,
    "ret_7d_pct": 0.73,
    "rsi14_1h": 34.7,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
-  "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
-  "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
-  "Story of the MOST important startup in the world.",
-  "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
-  "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-  "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
-  "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
-  "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
-  "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem",
-  "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-  "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
-  "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
-  "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
-  "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates",
-  "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
-  "Cameco's Stock Price Has Dropped 52% From Its 52-Week High. The Next Contracts May Matter More Than the Last Ones.",
-  "Should McDonald's Stock Be Your First Dividend King for 2027?",
-  "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
-  "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+  "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+  "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
+  "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+  "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+  "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
+  "Jensen Huang's Nvidia gets a doubling call despite open probes",
+  "Elon Musk Agrees ‘Universal Epic Income’ Means Everyone Lives Better Than John D. Rockefeller as the Cost of a Great Life Drops Close to Zero",
+  "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+  "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+  "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+  "5-star analyst revamps Nvidia target, warns stock hasn’t bottomed",
+  "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
+  "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
+  "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+  "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+  "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+  "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+  "History Says Investors Who Make This 1 Simple Decision During Market Downturns Are the Most Likely to Come Out Ahead",
+  "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
+  "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
+  "Costco Stock Faces Reality Check After Worst Week Since May – Here’s What Analysts See Ahead",
+  "Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives",
+  "JPMorgan Is Bullish on Memory Stocks but Starts Pricing in the Downturn",
   "Will Palantir Be Paying a Dividend in 5 Years?",
+  "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
   "Netflix subscribers are getting a huge sports surprise",
+  "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
   "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
   "Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock",
-  "Boom or Bubble? Lilly, Novo, and Pfizer Are All Betting Billions on Weight Loss. Here's Who Wins by 2030.",
-  "Her Credit Card’s Annual Fee Went Up, and She’s Ready to Cancel. Asking to Downgrade to a No-Fee Card Instead Can Keep Her Oldest Account Open and Her Credit Score Intact",
-  "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
-  "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
-  "UBS stays bullish on Costco as tariff refunds cut members' prices",
-  "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here’s the Better Buy for 2027."
+  "Boom or Bubble? Lilly, Novo, and Pfizer Are All Betting Billions on Weight Loss. Here's Who Wins by 2030."
  ],
  "portfolio": {
   "cash": 908.48,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 661.8309999999999,
     "tp": 719.8264999999999,
-    "held_h": 56.0
+    "held_h": 60.0
    }
   ],
   "max_positions": 3,
