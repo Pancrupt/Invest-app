@@ -1,25 +1,23 @@
 {
- "ts": 1797237872,
+ "ts": 1797252180,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "AVAX: вышел срок удержания (-2.60%)"
-     ],
-     "ts": 1797237872,
-     "equity": 992.04,
-     "bench_hold": 800.62,
-     "basket_hold": 886.05
+     "log": [],
+     "ts": 1797252180,
+     "equity": 991.74,
+     "bench_hold": 798.02,
+     "basket_hold": 882.44
     },
     "rules": {
      "log": [],
-     "ts": 1797237872,
-     "equity": 923.69,
-     "bench_hold": 800.62,
-     "basket_hold": 886.05
+     "ts": 1797252180,
+     "equity": 923.21,
+     "bench_hold": 798.02,
+     "basket_hold": 882.44
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797237872,
+     "ts": 1797252180,
      "equity": 1009.79,
      "bench_hold": 980.25,
      "basket_hold": 990.35
     },
     "rules": {
      "log": [],
-     "ts": 1797237872,
+     "ts": 1797252180,
      "equity": 1002.08,
      "bench_hold": 980.25,
      "basket_hold": 990.35
