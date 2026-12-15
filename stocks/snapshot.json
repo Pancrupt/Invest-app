@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797295445,
- "generated_at_iso": "2026-12-15 00:44 UTC",
+ "generated_at": 1797309786,
+ "generated_at_iso": "2026-12-15 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": -2.57,
    "vs_sma200h_pct": -4.74,
-   "volume_24h_vs_avg": 1.48,
+   "volume_24h_vs_avg": 1.05,
    "pct_below_7d_high": 9.41
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.86,
    "vs_sma50h_pct": -2.0,
    "vs_sma200h_pct": -4.02,
-   "volume_24h_vs_avg": 2.01,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 10.09
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": -3.52,
    "vs_sma200h_pct": -4.66,
-   "volume_24h_vs_avg": 1.56,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 8.46
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.8,
    "vs_sma50h_pct": -4.9,
    "vs_sma200h_pct": -13.45,
-   "volume_24h_vs_avg": 1.11,
+   "volume_24h_vs_avg": 0.85,
    "pct_below_7d_high": 28.05
   },
   "NVDA": {
@@ -60,10 +60,10 @@
    "ret_24h_pct": -5.22,
    "ret_7d_pct": -29.69,
    "rsi14_1h": 45.0,
-   "atr1h_pct": 1.57,
+   "atr1h_pct": 1.56,
    "vs_sma50h_pct": -4.87,
    "vs_sma200h_pct": -20.36,
-   "volume_24h_vs_avg": 1.23,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 44.92
   },
   "AMZN": {
@@ -72,10 +72,10 @@
    "ret_24h_pct": -0.7,
    "ret_7d_pct": -5.47,
    "rsi14_1h": 49.0,
-   "atr1h_pct": 0.92,
+   "atr1h_pct": 0.93,
    "vs_sma50h_pct": -0.57,
    "vs_sma200h_pct": -2.1,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.52
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": -4.32,
    "vs_sma200h_pct": -6.22,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 14.4
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.29,
    "vs_sma50h_pct": 0.51,
    "vs_sma200h_pct": 4.71,
-   "volume_24h_vs_avg": 1.3,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 5.08
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.31,
    "vs_sma50h_pct": -0.57,
    "vs_sma200h_pct": -4.93,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 18.73
   },
   "AMD": {
@@ -119,7 +119,7 @@
    "ret_1h_pct": 0.03,
    "ret_24h_pct": -4.02,
    "ret_7d_pct": -19.2,
-   "rsi14_1h": 45.9,
+   "rsi14_1h": 46.0,
    "atr1h_pct": 2.36,
    "vs_sma50h_pct": -4.02,
    "vs_sma200h_pct": -12.07,
@@ -135,7 +135,7 @@
    "atr1h_pct": 2.04,
    "vs_sma50h_pct": 6.99,
    "vs_sma200h_pct": 6.29,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.44,
    "pct_below_7d_high": 6.23
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.88,
    "vs_sma50h_pct": -4.64,
    "vs_sma200h_pct": -9.62,
-   "volume_24h_vs_avg": 1.9,
+   "volume_24h_vs_avg": 1.42,
    "pct_below_7d_high": 18.06
   },
   "V": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": -3.75,
    "vs_sma200h_pct": -4.25,
-   "volume_24h_vs_avg": 1.23,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 8.4
   },
   "LLY": {
@@ -191,11 +191,11 @@
    "ret_1h_pct": 0.03,
    "ret_24h_pct": -3.19,
    "ret_7d_pct": -3.61,
-   "rsi14_1h": 41.1,
+   "rsi14_1h": 41.0,
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -2.68,
    "vs_sma200h_pct": -2.75,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 8.21
   },
   "PLTR": {
@@ -219,7 +219,7 @@
    "atr1h_pct": 1.74,
    "vs_sma50h_pct": -3.76,
    "vs_sma200h_pct": -17.48,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 46.65
   },
   "UBER": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.93,
    "vs_sma50h_pct": -2.92,
    "vs_sma200h_pct": -9.16,
-   "volume_24h_vs_avg": 1.55,
+   "volume_24h_vs_avg": 1.31,
    "pct_below_7d_high": 18.31
   },
   "ASML": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.25,
    "vs_sma50h_pct": -2.75,
    "vs_sma200h_pct": -7.94,
-   "volume_24h_vs_avg": 1.07,
+   "volume_24h_vs_avg": 1.01,
    "pct_below_7d_high": 22.96
   }
  },
  "news": [
-  "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-  "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-  "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
-  "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
-  "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-  "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
-  "Electrovaya Inc (ELVA) Q4 2026 Earnings Call Highlights: Record $70. ...",
-  "Tapper questions CEO on his company’s pending sale to Nvidia",
+  "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
   "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-  "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers",
-  "Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need",
-  "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-  "Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says",
-  "Why Nvidia Stock Will Be Nursing Its Scandal Hangover for a Long Time",
-  "Where Will XRP Be in 5 Years?",
-  "AI cloud firm Nscale weighed Ionic Digital merger before talks collapsed - Reuters",
-  "Why Netflix Stock Got Rocked Today",
-  "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
-  "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
-  "Uzbekistan lines up $33bn of US deals on G20 debut in Miami",
-  "The Gold Eagle He Bought At Costco In March Is Worth About 30% Less Than He Paid For It. He Can Sell It Today To Harvest The Tax Loss And Buy It Back Tomorrow With No Penalty",
-  "JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High",
-  "Visa and Rawayana Join Forces to Celebrate the Band’s Highly Anticipated Return to Venezuela",
-  "Bank of America vs. JPMorgan Chase: Which Bank Stock Is a Better Buy for 2027?",
-  "Netflix Stock Jumped in a Week When the S&P 500 Sank. History Says What Came Next the Other 6 Times It Happened.",
-  "Johnson & Johnson vs. Eli Lilly: Which Healthcare Stock Is a Better Buy for 2027?",
-  "JPMorgan tracks binge drinking and bankruptcies in America’s betting boom",
-  "DoorDash vs. Uber Technologies: One Stock Could Have More Room to Run",
-  "Stock Market Today, Dec. 14: Netflix Falls on Analyst Price Target Cut and Heavy Sports Rights Spending",
-  "Uber (UBER) Begins Fully Driverless Robotaxi Rides In Las Vegas"
+  "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+  "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
+  "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
+  "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+  "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+  "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+  "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
+  "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
+  "Coca-Cola Has Raised Its Dividend 64 Years in a Row. Here's Where I Think the Payout Will Be in 5 Years.",
+  "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
+  "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
+  "Wall Street makes bold call on Anthropic stock after 46% rally",
+  "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
+  "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+  "Elon Musk loves Reality View, but the feature he promised is late",
+  "Oracle's next move could rattle more than its own stock",
+  "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+  "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+  "What Is Eli Lilly (LLY) Really Gaining From Its New Myelofibrosis Trial Data?",
+  "JPMorgan Chase (JPM) Faces New Defamation Claim Over Trump Account Closures",
+  "Visa (V) Plans €500 Million France Data Centre For EU Payments",
+  "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",
+  "Dan Ives Says Palantir’s AI Play Is About 'Giving Customers The Use Cases'— 'Karp’s Been That Sort Of Flashlight In A Dark Tunnel’",
+  "Costco’s CFO just warned which big-ticket items are getting pricier",
+  "Cambodia's national QR code goes regional as ASEAN payment links multiply",
+  "Costco (COST) Members Keep Renewing. Is the Stock Worth Its Premium Price?",
+  "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+  "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading"
  ],
  "portfolio": {
   "cash": 806.24,
@@ -291,7 +291,7 @@
     "weight_pct": 9.8,
     "stop": 648.83705,
     "tp": 712.7122,
-    "held_h": 8.0
+    "held_h": 12.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 4.0
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,
