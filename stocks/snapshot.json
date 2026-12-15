@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797309866,
- "generated_at_iso": "2026-12-15 04:44 UTC",
+ "generated_at": 1797324179,
+ "generated_at_iso": "2026-12-15 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": -2.57,
    "vs_sma200h_pct": -4.74,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 1.05,
    "pct_below_7d_high": 9.41
   },
   "QQQ": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": -3.52,
    "vs_sma200h_pct": -4.66,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 8.46
   },
   "MSFT": {
@@ -60,10 +60,10 @@
    "ret_24h_pct": -5.22,
    "ret_7d_pct": -29.69,
    "rsi14_1h": 45.0,
-   "atr1h_pct": 1.57,
+   "atr1h_pct": 1.56,
    "vs_sma50h_pct": -4.87,
    "vs_sma200h_pct": -20.36,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 44.92
   },
   "AMZN": {
@@ -72,7 +72,7 @@
    "ret_24h_pct": -0.7,
    "ret_7d_pct": -5.47,
    "rsi14_1h": 49.0,
-   "atr1h_pct": 0.92,
+   "atr1h_pct": 0.93,
    "vs_sma50h_pct": -0.57,
    "vs_sma200h_pct": -2.1,
    "volume_24h_vs_avg": 0.77,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": -4.32,
    "vs_sma200h_pct": -6.22,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 14.4
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.29,
    "vs_sma50h_pct": 0.51,
    "vs_sma200h_pct": 4.71,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 5.08
   },
   "TSLA": {
@@ -119,7 +119,7 @@
    "ret_1h_pct": 0.03,
    "ret_24h_pct": -4.02,
    "ret_7d_pct": -19.2,
-   "rsi14_1h": 45.9,
+   "rsi14_1h": 46.0,
    "atr1h_pct": 2.36,
    "vs_sma50h_pct": -4.02,
    "vs_sma200h_pct": -12.07,
@@ -135,7 +135,7 @@
    "atr1h_pct": 2.04,
    "vs_sma50h_pct": 6.99,
    "vs_sma200h_pct": 6.29,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.44,
    "pct_below_7d_high": 6.23
   },
   "NFLX": {
@@ -191,7 +191,7 @@
    "ret_1h_pct": 0.03,
    "ret_24h_pct": -3.19,
    "ret_7d_pct": -3.61,
-   "rsi14_1h": 41.1,
+   "rsi14_1h": 41.0,
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -2.68,
    "vs_sma200h_pct": -2.75,
@@ -219,7 +219,7 @@
    "atr1h_pct": 1.74,
    "vs_sma50h_pct": -3.76,
    "vs_sma200h_pct": -17.48,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 46.65
   },
   "UBER": {
@@ -248,26 +248,28 @@
   }
  },
  "news": [
+  "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.",
+  "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 — ‘It’s The Most Attractive Setup I’ve Seen Since 2023’",
+  "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets",
+  "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
+  "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+  "SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
+  "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+  "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
+  "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters",
+  "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AI",
+  "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+  "Satya Nadella's Microsoft outage hit 51,000 IndiGo flyers",
+  "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
   "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
-  "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-  "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
-  "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
-  "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
-  "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
-  "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
-  "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
-  "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
+  "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
   "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
-  "Coca-Cola Has Raised Its Dividend 64 Years in a Row. Here's Where I Think the Payout Will Be in 5 Years.",
-  "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
-  "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
-  "Wall Street makes bold call on Anthropic stock after 46% rally",
-  "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
-  "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+  "Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend",
   "Elon Musk loves Reality View, but the feature he promised is late",
-  "Oracle's next move could rattle more than its own stock",
-  "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
-  "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+  "Magnite Sees Flat DV+ in 2027, With Google Remedies and OpenAI as Potential Upside",
+  "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 — ‘It’s The Most Attractive Setup I’ve Seen Since 2023’",
+  "Top European utility stocks for 2027, according to JP Morgan",
+  "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
   "What Is Eli Lilly (LLY) Really Gaining From Its New Myelofibrosis Trial Data?",
   "JPMorgan Chase (JPM) Faces New Defamation Claim Over Trump Account Closures",
   "Visa (V) Plans €500 Million France Data Centre For EU Payments",
@@ -275,9 +277,7 @@
   "Dan Ives Says Palantir’s AI Play Is About 'Giving Customers The Use Cases'— 'Karp’s Been That Sort Of Flashlight In A Dark Tunnel’",
   "Costco’s CFO just warned which big-ticket items are getting pricier",
   "Cambodia's national QR code goes regional as ASEAN payment links multiply",
-  "Costco (COST) Members Keep Renewing. Is the Stock Worth Its Premium Price?",
-  "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
-  "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading"
+  "Costco (COST) Members Keep Renewing. Is the Stock Worth Its Premium Price?"
  ],
  "portfolio": {
   "cash": 806.24,
@@ -291,7 +291,7 @@
     "weight_pct": 9.8,
     "stop": 648.83705,
     "tp": 712.7122,
-    "held_h": 12.0
+    "held_h": 16.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 8.0
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
