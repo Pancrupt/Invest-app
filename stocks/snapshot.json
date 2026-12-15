@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797338587,
- "generated_at_iso": "2026-12-15 12:43 UTC",
+ "generated_at": 1797338678,
+ "generated_at_iso": "2026-12-15 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": -2.57,
    "vs_sma200h_pct": -4.74,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 9.41
   },
   "QQQ": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": -3.52,
    "vs_sma200h_pct": -4.66,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 8.46
   },
   "MSFT": {
@@ -60,10 +60,10 @@
    "ret_24h_pct": -5.22,
    "ret_7d_pct": -29.69,
    "rsi14_1h": 45.0,
-   "atr1h_pct": 1.56,
+   "atr1h_pct": 1.57,
    "vs_sma50h_pct": -4.87,
    "vs_sma200h_pct": -20.36,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 44.92
   },
   "AMZN": {
@@ -72,7 +72,7 @@
    "ret_24h_pct": -0.7,
    "ret_7d_pct": -5.47,
    "rsi14_1h": 49.0,
-   "atr1h_pct": 0.93,
+   "atr1h_pct": 0.92,
    "vs_sma50h_pct": -0.57,
    "vs_sma200h_pct": -2.1,
    "volume_24h_vs_avg": 0.77,
@@ -87,7 +87,7 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": -4.32,
    "vs_sma200h_pct": -6.22,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 14.4
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.29,
    "vs_sma50h_pct": 0.51,
    "vs_sma200h_pct": 4.71,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 1.05,
    "pct_below_7d_high": 5.08
   },
   "TSLA": {
@@ -119,7 +119,7 @@
    "ret_1h_pct": 0.03,
    "ret_24h_pct": -4.02,
    "ret_7d_pct": -19.2,
-   "rsi14_1h": 46.0,
+   "rsi14_1h": 45.9,
    "atr1h_pct": 2.36,
    "vs_sma50h_pct": -4.02,
    "vs_sma200h_pct": -12.07,
@@ -135,7 +135,7 @@
    "atr1h_pct": 2.04,
    "vs_sma50h_pct": 6.99,
    "vs_sma200h_pct": 6.29,
-   "volume_24h_vs_avg": 1.44,
+   "volume_24h_vs_avg": 1.42,
    "pct_below_7d_high": 6.23
   },
   "NFLX": {
@@ -191,7 +191,7 @@
    "ret_1h_pct": 0.03,
    "ret_24h_pct": -3.19,
    "ret_7d_pct": -3.61,
-   "rsi14_1h": 41.0,
+   "rsi14_1h": 41.1,
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -2.68,
    "vs_sma200h_pct": -2.75,
@@ -219,7 +219,7 @@
    "atr1h_pct": 1.74,
    "vs_sma50h_pct": -3.76,
    "vs_sma200h_pct": -17.48,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 46.65
   },
   "UBER": {
@@ -264,7 +264,7 @@
   "Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster’s jump",
   "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following",
   "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
-  "60% Upside for Vertiv? Citi Thinks So, and Here’s How",
+  "A Philadelphia 'whiz kid' took $100K to ditch MIT. He's now sold 2 startups — to Apple and OpenAI. Meet Ari Weinstein",
   "Is The Whole Stock Market Falling, Or Seven Giants?",
   "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet",
   "Tango Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
