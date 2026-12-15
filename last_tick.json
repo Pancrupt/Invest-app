@@ -1,5 +1,5 @@
 {
- "ts": 1797281048,
+ "ts": 1797295366,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,42 +7,37 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797281048,
+     "ts": 1797295366,
      "equity": 987.58,
-     "bench_hold": 794.17,
-     "basket_hold": 865.86
+     "bench_hold": 779.79,
+     "basket_hold": 851.35
     },
     "rules": {
      "log": [],
-     "ts": 1797281048,
+     "ts": 1797295366,
      "equity": 912.68,
-     "bench_hold": 794.17,
-     "basket_hold": 865.86
+     "bench_hold": 779.79,
+     "basket_hold": 851.35
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил AVGO на $101"
-     ],
-     "ts": 1797281048,
-     "equity": 1005.52,
-     "bench_hold": 973.18,
-     "basket_hold": 978.88
+     "log": [],
+     "ts": 1797295366,
+     "equity": 1004.41,
+     "bench_hold": 969.33,
+     "basket_hold": 974.28
     },
     "rules": {
-     "log": [
-      "AVGO: вышел срок удержания (+0.75%)",
-      "купил AVGO на $297"
-     ],
-     "ts": 1797281048,
-     "equity": 990.3,
-     "bench_hold": 973.18,
-     "basket_hold": 978.88
+     "log": [],
+     "ts": 1797295366,
+     "equity": 987.74,
+     "bench_hold": 969.33,
+     "basket_hold": 974.28
     }
    }
   }
