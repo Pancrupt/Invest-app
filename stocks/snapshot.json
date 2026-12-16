@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797400309,
- "generated_at_iso": "2026-12-16 05:51 UTC",
+ "generated_at": 1797410570,
+ "generated_at_iso": "2026-12-16 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,11 +11,11 @@
    "ret_1h_pct": 0.01,
    "ret_24h_pct": -2.56,
    "ret_7d_pct": -8.01,
-   "rsi14_1h": 11.0,
+   "rsi14_1h": 11.1,
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -3.1,
    "vs_sma200h_pct": -5.66,
-   "volume_24h_vs_avg": 1.07,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 10.82
   },
   "QQQ": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.4,
    "vs_sma50h_pct": -6.4,
    "vs_sma200h_pct": -21.65,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 48.92
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.92,
    "vs_sma50h_pct": -4.71,
    "vs_sma200h_pct": -7.43,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 16.15
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.22,
    "vs_sma50h_pct": -0.49,
    "vs_sma200h_pct": 4.23,
-   "volume_24h_vs_avg": 1.02,
+   "volume_24h_vs_avg": 1.01,
    "pct_below_7d_high": 5.31
   },
   "TSLA": {
@@ -119,9 +119,9 @@
    "ret_1h_pct": 0.05,
    "ret_24h_pct": 0.52,
    "ret_7d_pct": -18.89,
-   "rsi14_1h": 29.6,
+   "rsi14_1h": 29.5,
    "atr1h_pct": 2.1,
-   "vs_sma50h_pct": -1.28,
+   "vs_sma50h_pct": -1.29,
    "vs_sma200h_pct": -10.02,
    "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 42.86
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.75,
    "vs_sma50h_pct": 5.87,
    "vs_sma200h_pct": 6.6,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 1.18,
    "pct_below_7d_high": 5.68
   },
   "NFLX": {
@@ -144,7 +144,7 @@
    "ret_24h_pct": -2.66,
    "ret_7d_pct": -6.86,
    "rsi14_1h": 35.3,
-   "atr1h_pct": 1.27,
+   "atr1h_pct": 1.26,
    "vs_sma50h_pct": -1.75,
    "vs_sma200h_pct": -3.62,
    "volume_24h_vs_avg": 1.23,
@@ -212,10 +212,10 @@
   },
   "COIN": {
    "price": 90.300003,
-   "ret_1h_pct": 0.06,
+   "ret_1h_pct": 0.03,
    "ret_24h_pct": -9.46,
    "ret_7d_pct": -31.03,
-   "rsi14_1h": 20.6,
+   "rsi14_1h": 20.5,
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": -7.91,
    "vs_sma200h_pct": -19.89,
@@ -248,25 +248,24 @@
   }
  },
  "news": [
-  "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
-  "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
-  "Bank of America aggressively revamps Nvidia stock target for 2027",
-  "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-  "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-  "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
-  "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-  "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-  "Amazon & Meta shares could rise before their free cash flow rebounds",
-  "Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout",
-  "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
   "Asian stocks extend selling as traders eye more rate hikes",
-  "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-  "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-  "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
-  "Trump Says Jensen Huang Has ‘Right’ to Work for China if US Treats Him Badly Enough: ‘Things Like That Can Happen’",
-  "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
-  "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-  "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
+  "Where Will Nvidia Stock Be in 3 Years?",
+  "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+  "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
+  "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+  "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
+  "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+  "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+  "Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028–2029",
+  "3 Compliance Software Stocks Investors May Watch As Export Rules Tighten",
+  "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
+  "Bill Gates Just Made A Bold Prediction About Bitcoin",
+  "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
+  "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
+  "What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?",
+  "Everforth Quinnox Wins 'Best Overall Testing Project - Finance' at the North American Software Testing Awards 2026",
+  "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
+  "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
   "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
   "COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
   "Netflix is betting big on something subscribers barely watch",
@@ -277,7 +276,8 @@
   "Is Costco (COST)’s Premium Price Tag Still Worth Paying?",
   "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
   "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-  "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off"
+  "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+  "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding"
  ],
  "portfolio": {
   "cash": 705.47,
@@ -291,7 +291,7 @@
     "weight_pct": 9.8,
     "stop": 648.83705,
     "tp": 712.7122,
-    "held_h": 37.1
+    "held_h": 40.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 33.1
+    "held_h": 36.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 413.7756,
     "tp": 439.10880000000003,
-    "held_h": 13.1
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
