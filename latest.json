@@ -1,6 +1,6 @@
 {
- "version": "2026-12-11d",
- "notes": "W karcie pracownika można wybrać formę umowy: umowa o pracę (domyślnie) albo umowa zlecenie. Przy umowie zlecenie bot nie stosuje przepisów Kodeksu pracy (11 h, 35 h, niedziele, 5 dni z rzędu) w grafiku dla kadr, zastępstwach i prośbach o dodatkowe zmiany. Zawiera wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261211d.zip",
- "sha256": "0354527214650ab488317526ed68abe12fce3db848b108e8548cbad198460d9d"
+  "version": "2026-12-16",
+  "notes": "Bot może startować sam po włączeniu komputera, także gdy nikt nie zaloguje się do Windows (np. po aktualizacji Windows albo zaniku prądu). Komenda /autostart (kierownik lub właściciel): przycisk «⚙️ Ustaw autostart», na komputerze bota trzeba raz nacisnąć «Tak» w oknie Windows. Przy okazji komputer przestaje się usypiać przy zasilaniu z sieci. Wyłączenie: /autostart off. Zawiera wszystkie wcześniejsze zmiany.",
+  "zip": "aktualizacja-20261216.zip",
+  "sha256": "506aa9123d017712717a20424dc0fe477a34fac5847f837e0229f90434a77e26"
 }
