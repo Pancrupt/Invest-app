@@ -1,5 +1,5 @@
 {
- "ts": 1797425055,
+ "ts": 1797439378,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,37 +7,39 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797425055,
+     "ts": 1797439378,
      "equity": 987.58,
-     "bench_hold": 753.43,
-     "basket_hold": 843.2
+     "bench_hold": 724.98,
+     "basket_hold": 821.18
     },
     "rules": {
      "log": [],
-     "ts": 1797425055,
-     "equity": 901.81,
-     "bench_hold": 753.43,
-     "basket_hold": 843.2
+     "ts": 1797439378,
+     "equity": 897.59,
+     "bench_hold": 724.98,
+     "basket_hold": 821.18
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797425055,
-     "equity": 1003.34,
-     "bench_hold": 957.01,
-     "basket_hold": 962.98
+     "log": [
+      "V: стоп-лосс (-2.29%)"
+     ],
+     "ts": 1797439378,
+     "equity": 1005.14,
+     "bench_hold": 959.63,
+     "basket_hold": 964.75
     },
     "rules": {
      "log": [],
-     "ts": 1797425055,
-     "equity": 989.29,
-     "bench_hold": 957.01,
-     "basket_hold": 962.98
+     "ts": 1797439378,
+     "equity": 994.1,
+     "bench_hold": 959.63,
+     "basket_hold": 964.75
     }
    }
   }
