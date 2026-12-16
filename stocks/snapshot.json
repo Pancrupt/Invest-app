@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797381854,
- "generated_at_iso": "2026-12-16 00:44 UTC",
+ "generated_at": 1797396166,
+ "generated_at_iso": "2026-12-16 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -3.1,
    "vs_sma200h_pct": -5.66,
-   "volume_24h_vs_avg": 1.3,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 10.82
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": -2.29,
    "vs_sma200h_pct": -4.53,
-   "volume_24h_vs_avg": 1.88,
+   "volume_24h_vs_avg": 0.8,
    "pct_below_7d_high": 11.02
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": -4.27,
    "vs_sma200h_pct": -6.04,
-   "volume_24h_vs_avg": 1.33,
+   "volume_24h_vs_avg": 1.0,
    "pct_below_7d_high": 10.12
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.78,
    "vs_sma50h_pct": -5.44,
    "vs_sma200h_pct": -14.04,
-   "volume_24h_vs_avg": 0.93,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 26.96
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.4,
    "vs_sma50h_pct": -6.4,
    "vs_sma200h_pct": -21.65,
-   "volume_24h_vs_avg": 1.84,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 48.92
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.91,
    "vs_sma50h_pct": -1.48,
    "vs_sma200h_pct": -3.03,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 9.57
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.92,
    "vs_sma50h_pct": -4.71,
    "vs_sma200h_pct": -7.43,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 16.15
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.22,
    "vs_sma50h_pct": -0.49,
    "vs_sma200h_pct": 4.23,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 5.31
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.25,
    "vs_sma50h_pct": 2.09,
    "vs_sma200h_pct": -3.74,
-   "volume_24h_vs_avg": 2.11,
+   "volume_24h_vs_avg": 0.97,
    "pct_below_7d_high": 17.56
   },
   "AMD": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.75,
    "vs_sma50h_pct": 5.87,
    "vs_sma200h_pct": 6.6,
-   "volume_24h_vs_avg": 1.31,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 5.68
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.78,
    "vs_sma50h_pct": -4.63,
    "vs_sma200h_pct": -10.29,
-   "volume_24h_vs_avg": 1.7,
+   "volume_24h_vs_avg": 1.48,
    "pct_below_7d_high": 19.56
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -3.33,
    "vs_sma200h_pct": -1.83,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 5.86
   },
   "COST": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 1.0,
    "vs_sma50h_pct": -5.6,
    "vs_sma200h_pct": -12.67,
-   "volume_24h_vs_avg": 1.49,
+   "volume_24h_vs_avg": 1.35,
    "pct_below_7d_high": 23.4
   },
   "ASML": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-  "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-  "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
-  "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
-  "Nvidia investors may be mistaking a warning for an opportunity",
-  "Brazil, Canada and Mexico Are Starting Their Own Trade Club",
-  "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
-  "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
-  "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
-  "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next?",
-  "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-  "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
-  "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
-  "3 AI Stocks With Revenue Growth Up To 35%",
-  "The Buffett Indicator Is Near Its Highest Level in History. Does That Mean a Stock Market Crash Is Coming in 2027?",
-  "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
-  "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
+  "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
+  "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+  "Amazon & Meta shares could rise before their free cash flow rebounds",
+  "Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout",
+  "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
+  "Asian stocks extend selling as traders eye more rate hikes",
+  "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+  "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
+  "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
+  "Trump Says Jensen Huang Has ‘Right’ to Work for China if US Treats Him Badly Enough: ‘Things Like That Can Happen’",
+  "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+  "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+  "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
+  "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+  "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+  "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
+  "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+  "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+  "Netflix is betting big on something subscribers barely watch",
+  "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
+  "Asia Pacific Emerging as a Home for AI-powered Entrepreneurship, with Eight Markets in the Global Top 30: Visa Report",
+  "Costco reveals what drives nearly 78% of its sales",
   "Is Costco (COST)’s Premium Price Tag Still Worth Paying?",
+  "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
   "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
   "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
   "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
   "Visa (V) Registers a Bigger Fall Than the Market: Important Facts to Note",
   "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
-  "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
-  "JPMorganChase Declares Preferred Stock Dividends",
-  "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-  "4DMT to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "GoodRx to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-  "Prediction: This Will Be Broadcom's Stock Price at the End of 2027",
-  "Ex-JPMorgan Advisor Claims Firm Retaliated After Harassment Complaint"
+  "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know"
  ],
  "portfolio": {
   "cash": 705.47,
@@ -291,7 +291,7 @@
     "weight_pct": 9.8,
     "stop": 648.83705,
     "tp": 712.7122,
-    "held_h": 32.0
+    "held_h": 36.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 28.0
+    "held_h": 32.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 413.7756,
     "tp": 439.10880000000003,
-    "held_h": 8.0
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
