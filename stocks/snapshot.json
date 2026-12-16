@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797410643,
- "generated_at_iso": "2026-12-16 08:44 UTC",
+ "generated_at": 1797424974,
+ "generated_at_iso": "2026-12-16 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Asian stocks extend selling as traders eye more rate hikes",
-  "Where Will Nvidia Stock Be in 3 Years?",
-  "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-  "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
-  "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-  "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
-  "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-  "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-  "Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028–2029",
-  "3 Compliance Software Stocks Investors May Watch As Export Rules Tighten",
-  "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
-  "Bill Gates Just Made A Bold Prediction About Bitcoin",
-  "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
-  "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
-  "What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?",
-  "Everforth Quinnox Wins 'Best Overall Testing Project - Finance' at the North American Software Testing Awards 2026",
-  "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
-  "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
-  "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
-  "COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
-  "Netflix is betting big on something subscribers barely watch",
-  "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
-  "Asia Pacific Emerging as a Home for AI-powered Entrepreneurship, with Eight Markets in the Global Top 30: Visa Report",
-  "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
-  "Costco reveals what drives nearly 78% of its sales",
-  "Is Costco (COST)’s Premium Price Tag Still Worth Paying?",
-  "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-  "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-  "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-  "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding"
+  "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'",
+  "The Range cyber attack: What to do if your personal data is stolen by hackers",
+  "Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise",
+  "Meta Expands Muse AI Agent To India After EU Rollout — Targets Market With Over 500M WhatsApp Users",
+  "Everyone Is Watching AI. Few Are Noticing How Cheap NVIDIA Has Become",
+  "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
+  "Why Google and Meta’s Cloud Deals Set Up an Oracle Surge in 2027",
+  "Prediction: This Company Will Surpass Apple as the World's Largest in 2027",
+  "UBS delivers telling verdict to Nvidia stock investors",
+  "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+  "The Chip Fund That Made Early Retirees Rich Just Lost 37%, About What the S&P 500 Lost in All of 2008",
+  "Billionaire Bill Ackman Says Some Of His Best Businesses Haven’t Been This Cheap Since March 2020. Here Are His Biggest Bets",
+  "Stock Futures Rise Following Broad Market Selloff; Traders Await Retail Sales Data",
+  "JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027",
+  "OpenAI's Skydive lets you run your computer just by talking",
+  "AROBS signed an agreement to acquire Carl Zeiss Digital Innovation GmbH, strengthening its DACH footprint in MedTech, semiconductors, pharma and industrial manufacturing",
+  "Is Constellation Energy Stock Paying You Enough For The Swings?",
+  "AI Chips Update - AI Infrastructure Boom Fuels Tech Supply Chain Growth",
+  "MiniMed to Participate in J.P. Morgan 2027 Healthcare Conference",
+  "Is Netflix Still a Subscription Stock Worth Buying in December and Holding Until 2030?",
+  "GIDX and Visa collaborate on telehealth payment and risk tools",
+  "Why Is Everybody Paying A Premium For Lilly Stock?",
+  "Metaplanet Moves $381M in Bitcoin to Coinbase, Bringing Total Deposits to 52% of Holdings",
+  "Palantir and Zeta add Tealium data to expanded partnership",
+  "Opinion: “Crypto Is Done,” per Steve Eisman. Coinbase and Strategy Have the Most to Lose",
+  "Opinion: Walmart, Costco and Starbucks Multiples Are “Frankly Indefensible,” per Ed Elson. Who Falls First?",
+  "Retirees Never Bought Palantir. Their Tech ETF Did, After Its 2,600% Run",
+  "Cerebras Soars 13% in a Week as Broadcom and Oracle Revive the AI Trade. Time to Buy?",
+  "Circle Sinks 12% in a Week to a New 52-Week Low. Is the Selling Overdone?",
+  "Prediction: These Dividend Stocks May Be the Gift That Keeps on Giving in 2027"
  ],
  "portfolio": {
   "cash": 705.47,
@@ -291,7 +291,7 @@
     "weight_pct": 9.8,
     "stop": 648.83705,
     "tp": 712.7122,
-    "held_h": 40.0
+    "held_h": 44.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 36.0
+    "held_h": 40.0
    },
    {
     "symbol": "V",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 413.7756,
     "tp": 439.10880000000003,
-    "held_h": 16.0
+    "held_h": 20.0
    }
   ],
   "max_positions": 3,
