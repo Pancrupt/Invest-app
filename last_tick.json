@@ -1,5 +1,5 @@
 {
- "ts": 1797439459,
+ "ts": 1797440424,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797439459,
+     "ts": 1797440424,
      "equity": 987.58,
-     "bench_hold": 728.45,
-     "basket_hold": 824.26
+     "bench_hold": 731.06,
+     "basket_hold": 825.97
     },
     "rules": {
      "log": [],
-     "ts": 1797439459,
-     "equity": 898.9,
-     "bench_hold": 728.45,
-     "basket_hold": 824.26
+     "ts": 1797440424,
+     "equity": 898.26,
+     "bench_hold": 731.06,
+     "basket_hold": 825.97
     }
    }
   },
@@ -27,19 +27,19 @@
    "books": {
     "ai": {
      "log": [
-      "купил PLTR на $80"
+      "META: вышел срок удержания (-1.03%)"
      ],
-     "ts": 1797439459,
-     "equity": 1005.68,
-     "bench_hold": 961.71,
-     "basket_hold": 967.34
+     "ts": 1797440424,
+     "equity": 1006.27,
+     "bench_hold": 962.28,
+     "basket_hold": 968.18
     },
     "rules": {
      "log": [],
-     "ts": 1797439459,
-     "equity": 995.18,
-     "bench_hold": 961.71,
-     "basket_hold": 967.34
+     "ts": 1797440424,
+     "equity": 995.93,
+     "bench_hold": 962.28,
+     "basket_hold": 968.18
     }
    }
   }
