@@ -1,5 +1,5 @@
 {
- "ts": 1797540191,
+ "ts": 1797540279,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797540191,
-     "equity": 990.57,
-     "bench_hold": 786.97,
-     "basket_hold": 901.63
+     "ts": 1797540279,
+     "equity": 990.51,
+     "bench_hold": 785.65,
+     "basket_hold": 901.06
     },
     "rules": {
      "log": [],
-     "ts": 1797540191,
-     "equity": 928.45,
-     "bench_hold": 786.97,
-     "basket_hold": 901.63
+     "ts": 1797540279,
+     "equity": 927.79,
+     "bench_hold": 785.65,
+     "basket_hold": 901.06
     }
    }
   },
@@ -27,19 +27,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797540191,
-     "equity": 1016.29,
-     "bench_hold": 997.71,
-     "basket_hold": 1017.89
+     "ts": 1797540279,
+     "equity": 1016.23,
+     "bench_hold": 997.24,
+     "basket_hold": 1017.54
     },
     "rules": {
-     "log": [
-      "AVGO: тейк-профит (+9.73%)"
-     ],
-     "ts": 1797540191,
+     "log": [],
+     "ts": 1797540279,
      "equity": 1019.65,
-     "bench_hold": 997.71,
-     "basket_hold": 1017.89
+     "bench_hold": 997.24,
+     "basket_hold": 1017.54
     }
    }
   }
