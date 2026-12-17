@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797463410,
- "generated_at_iso": "2026-12-16 23:23 UTC",
+ "generated_at": 1797468194,
+ "generated_at_iso": "2026-12-17 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -250,34 +250,34 @@
  "news": [
   "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
   "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+  "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+  "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+  "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+  "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+  "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+  "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+  "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
+  "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
   "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
+  "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
   "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
-  "Tesla kicks off regulatory push to bring robotaxi service to California",
-  "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
-  "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
-  "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
-  "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+  "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
   "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”",
-  "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
   "Cathie Wood sells $48.3 million of tumbling semiconductor stock",
-  "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
   "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-  "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need ‘Dry Powder’",
-  "Google’s latest service shutdown says a lot about where it’s headed",
+  "5 Stocks I'm Most Excited to Own in 2027",
+  "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
+  "How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story",
+  "Uber’s Co-Founder Just Called Toast an “Abusive Food Tech Company.” Should Investors Worry?",
   "Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk",
+  "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
   "Uber Technologies (UBER) Outpaces Stock Market Gains: What You Should Know",
   "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
-  "Why Palantir Technologies (PLTR) Is Back In The Spotlight",
-  "Beta Bionics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "HOOD vs COIN pair trade: valuation gap, setup, and timing risks",
-  "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
   "HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License",
+  "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+  "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
   "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
-  "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile",
-  "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
-  "TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters”",
-  "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
-  "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today"
+  "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile"
  ],
  "portfolio": {
   "cash": 823.19,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 50.7
+    "held_h": 52.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 174.42374999999998,
     "tp": 191.595,
-    "held_h": 6.7
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,
