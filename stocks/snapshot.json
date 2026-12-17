@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797511465,
- "generated_at_iso": "2026-12-17 12:44 UTC",
+ "generated_at": 1797511767,
+ "generated_at_iso": "2026-12-17 12:49 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -253,6 +253,7 @@
   "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
   "AI is now building the AI labs, from code to chips",
   "Apple stock could be in serious trouble in 2027 as these risks loom",
+  "OpenAI Could Make Its IPO Filing Public as Soon as February",
   "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
   "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
   "Is Nvidia's $390 Billion Supply Promise A Risk?",
@@ -260,7 +261,6 @@
   "What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To",
   "Nvidia Has Lost Half Its Value -- Wall Street Still Expects 73% Revenue Growth",
   "Nvidia's $118 Billion Backstop Says a Lot About Who's Really Paying for AI",
-  "Amazon Stock In 2027: Can AWS Outrun Rising AI CapEx?",
   "Elon Musk Says SpaceX-Broadcom AI Chip Partnership Report Is 'Not True'",
   "Own Oracle Stock? The Case Rests On One Thing",
   "Anthropic Joins the Nasdaq-100 Before the End of the Year. History Says This Is What Happens Next.",
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 64.0
+    "held_h": 64.1
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 174.42374999999998,
     "tp": 191.595,
-    "held_h": 20.0
+    "held_h": 20.1
    }
   ],
   "max_positions": 3,
