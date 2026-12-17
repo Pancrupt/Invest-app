@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797511383,
- "generated_at_iso": "2026-12-17 12:43 UTC",
+ "generated_at": 1797511465,
+ "generated_at_iso": "2026-12-17 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -253,6 +253,7 @@
   "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
   "AI is now building the AI labs, from code to chips",
   "Apple stock could be in serious trouble in 2027 as these risks loom",
+  "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
   "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
   "Is Nvidia's $390 Billion Supply Promise A Risk?",
   "Micron's Wild Ride Tests the Case for Buying High",
@@ -260,7 +261,6 @@
   "Nvidia Has Lost Half Its Value -- Wall Street Still Expects 73% Revenue Growth",
   "Nvidia's $118 Billion Backstop Says a Lot About Who's Really Paying for AI",
   "Amazon Stock In 2027: Can AWS Outrun Rising AI CapEx?",
-  "Is Nvidia Stock Worth Buying Right Now?",
   "Elon Musk Says SpaceX-Broadcom AI Chip Partnership Report Is 'Not True'",
   "Own Oracle Stock? The Case Rests On One Thing",
   "Anthropic Joins the Nasdaq-100 Before the End of the Year. History Says This Is What Happens Next.",
@@ -268,7 +268,6 @@
   "Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway",
   "Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",
   "Alphabet Stock Is Down 30% From Its High. Here's What I'm Doing Before 2027.",
-  "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
   "AMD Stock Is Still 30% Off Its High After a 9% Day. Don’t Chase It Yet",
   "Edwards Lifesciences to Present at the J.P. Morgan Healthcare Conference",
   "Wells Fargo lists 8 chips stocks to buy for 2027",
@@ -277,7 +276,8 @@
   "Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference",
   "Do You Really Understand The Risk In Uber Stock?",
   "LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes",
-  "Cathie Wood Dumps $42 Million in Nvidia Stock, Buys 2 Others"
+  "Cathie Wood Dumps $42 Million in Nvidia Stock, Buys 2 Others",
+  "Nvidia's Top Chip Supplier Makes Major $22.6 Billion Move"
  ],
  "portfolio": {
   "cash": 823.19,
