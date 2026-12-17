@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797485853,
- "generated_at_iso": "2026-12-17 05:37 UTC",
+ "generated_at": 1797496973,
+ "generated_at_iso": "2026-12-17 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "NVDA, Memory Stocks Face Risk As Banks Grow Cautious of AI Financing — NAND Prices ‘Cracking Extremely Quickly,’ Says SemiAnalysis",
+  "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over Microsoft In AI Race",
+  "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+  "Saudi Arabia's Mnzil raises $61.4 million as it transforms blue collar lives across the region",
+  "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+  "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+  "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+  "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks",
+  "Amazon Sets $1 Trillion Revenue Target For AWS — CEO Calls Potential Curbs On Open-Weight Models ‘A Significant Mistake’",
+  "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
   "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
-  "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
-  "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
-  "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
-  "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-  "Asia stocks rise on chipmaker gains; central bank decisions loom",
-  "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
-  "Why AI Agents Making Money Is Scarier Than You Think",
-  "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
-  "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-  "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-  "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
-  "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
-  "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
-  "Coinbase takes on Wall Street with stock perpetuals",
+  "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+  "Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?",
+  "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
+  "Tech firms resume market gains on fresh AI-linked investor optimism",
   "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
-  "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
-  "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
+  "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
+  "AP Top Extended Financial Headlines at 3:21 a.m. EST",
+  "AP Top Financial News at 3:21 a.m. EST",
+  "Coinbase takes on Wall Street with stock perpetuals",
+  "Chipotle Mexican Grill (CMG) Stock Sees Modest Fair Value Lift As Analysts Weigh Growth Risks",
   "MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
+  "Asia stocks rise on chipmaker gains; central bank decisions loom",
+  "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
+  "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
   "Nvidia's secret weapon, ASML, is suddenly in trouble",
   "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
   "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
   "UBS has strong words for Broadcom stock market investors",
-  "Netflix has a subscriber problem that Amazon Prime avoids",
-  "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
-  "5 Stocks I'm Most Excited to Own in 2027",
-  "Tronox (TROX) Stock Sees Fair Value Cut As Analysts Flag Debt And TiO2 Pressure",
-  "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
-  "Why Wall Street Is Turning Bullish on Coherent Stock",
-  "What Does Broadcom (AVGO) TrueSource Security Launch Mean For Its Software Push?"
+  "Is Novo Nordisk the Cheapest Way to Own the Obesity Boom? Here's My Honest Take"
  ],
  "portfolio": {
   "cash": 823.19,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 56.9
+    "held_h": 60.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 174.42374999999998,
     "tp": 191.595,
-    "held_h": 12.9
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
