@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797482584,
- "generated_at_iso": "2026-12-17 04:43 UTC",
+ "generated_at": 1797482688,
+ "generated_at_iso": "2026-12-17 04:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -1.53,
    "vs_sma200h_pct": -4.3,
-   "volume_24h_vs_avg": 1.03,
+   "volume_24h_vs_avg": 1.05,
    "pct_below_7d_high": 9.61
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": -0.22,
    "vs_sma200h_pct": -2.37,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 8.71
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.7,
    "vs_sma50h_pct": -3.72,
    "vs_sma200h_pct": -6.11,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 1.1,
    "pct_below_7d_high": 10.49
   },
   "MSFT": {
@@ -61,9 +61,9 @@
    "ret_7d_pct": -29.71,
    "rsi14_1h": 59.2,
    "atr1h_pct": 1.47,
-   "vs_sma50h_pct": -2.31,
+   "vs_sma50h_pct": -2.32,
    "vs_sma200h_pct": -17.49,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 42.67
   },
   "AMZN": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.16,
    "vs_sma50h_pct": 2.06,
    "vs_sma200h_pct": 7.14,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 2.17
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.75,
    "vs_sma50h_pct": 6.8,
    "vs_sma200h_pct": 9.43,
-   "volume_24h_vs_avg": 1.0,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 2.53
   },
   "NFLX": {
@@ -194,7 +194,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -3.36,
-   "vs_sma200h_pct": -4.66,
+   "vs_sma200h_pct": -4.67,
    "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 10.83
   },
