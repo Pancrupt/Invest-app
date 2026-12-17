@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797482688,
- "generated_at_iso": "2026-12-17 04:44 UTC",
+ "generated_at": 1797485853,
+ "generated_at_iso": "2026-12-17 05:37 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,9 @@
   }
  },
  "news": [
+  "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
+  "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
+  "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
   "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
   "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
   "Asia stocks rise on chipmaker gains; central bank decisions loom",
@@ -257,27 +260,24 @@
   "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
   "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
   "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
-  "MacKenzie Scott Just Gave Feeding America $1 Billion, About 1% of What Her Amazon Shares From the Jeff Bezos Divorce Would Be Worth Today. Here’s What a 66-Year-Old Who Bought Amazon That Day Saves by Giving the Way She Does",
-  "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
-  "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
-  "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-  "Nvidia's secret weapon, ASML, is suddenly in trouble",
-  "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
+  "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
   "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
   "Coinbase takes on Wall Street with stock perpetuals",
+  "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
   "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
   "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
-  "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
+  "MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
+  "Nvidia's secret weapon, ASML, is suddenly in trouble",
   "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
   "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
   "UBS has strong words for Broadcom stock market investors",
   "Netflix has a subscriber problem that Amazon Prime avoids",
   "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
   "5 Stocks I'm Most Excited to Own in 2027",
-  "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
   "Tronox (TROX) Stock Sees Fair Value Cut As Analysts Flag Debt And TiO2 Pressure",
   "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
-  "Why Wall Street Is Turning Bullish on Coherent Stock"
+  "Why Wall Street Is Turning Bullish on Coherent Stock",
+  "What Does Broadcom (AVGO) TrueSource Security Launch Mean For Its Software Push?"
  ],
  "portfolio": {
   "cash": 823.19,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 56.0
+    "held_h": 56.9
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 174.42374999999998,
     "tp": 191.595,
-    "held_h": 12.0
+    "held_h": 12.9
    }
   ],
   "max_positions": 3,
