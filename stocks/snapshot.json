@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797497062,
- "generated_at_iso": "2026-12-17 08:44 UTC",
+ "generated_at": 1797511383,
+ "generated_at_iso": "2026-12-17 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -1.53,
    "vs_sma200h_pct": -4.3,
-   "volume_24h_vs_avg": 1.03,
+   "volume_24h_vs_avg": 1.05,
    "pct_below_7d_high": 9.61
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": -0.22,
    "vs_sma200h_pct": -2.37,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 8.71
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.7,
    "vs_sma50h_pct": -3.72,
    "vs_sma200h_pct": -6.11,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 1.1,
    "pct_below_7d_high": 10.49
   },
   "MSFT": {
@@ -61,9 +61,9 @@
    "ret_7d_pct": -29.71,
    "rsi14_1h": 59.2,
    "atr1h_pct": 1.47,
-   "vs_sma50h_pct": -2.31,
+   "vs_sma50h_pct": -2.32,
    "vs_sma200h_pct": -17.49,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 42.67
   },
   "AMZN": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.16,
    "vs_sma50h_pct": 2.06,
    "vs_sma200h_pct": 7.14,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 2.17
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.75,
    "vs_sma50h_pct": 6.8,
    "vs_sma200h_pct": 9.43,
-   "volume_24h_vs_avg": 1.0,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 2.53
   },
   "NFLX": {
@@ -194,7 +194,7 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -3.36,
-   "vs_sma200h_pct": -4.66,
+   "vs_sma200h_pct": -4.67,
    "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 10.83
   },
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "NVDA, Memory Stocks Face Risk As Banks Grow Cautious of AI Financing — NAND Prices ‘Cracking Extremely Quickly,’ Says SemiAnalysis",
-  "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over Microsoft In AI Race",
-  "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
-  "Saudi Arabia's Mnzil raises $61.4 million as it transforms blue collar lives across the region",
-  "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-  "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
-  "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-  "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks",
-  "Amazon Sets $1 Trillion Revenue Target For AWS — CEO Calls Potential Curbs On Open-Weight Models ‘A Significant Mistake’",
-  "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
-  "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
-  "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-  "Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?",
-  "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
-  "Tech firms resume market gains on fresh AI-linked investor optimism",
-  "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
-  "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-  "AP Top Financial News at 3:21 a.m. EST",
-  "AP Top Extended Financial Headlines at 3:21 a.m. EST",
-  "Coinbase takes on Wall Street with stock perpetuals",
-  "Chipotle Mexican Grill (CMG) Stock Sees Modest Fair Value Lift As Analysts Weigh Growth Risks",
-  "MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
-  "Asia stocks rise on chipmaker gains; central bank decisions loom",
-  "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
-  "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-  "Nvidia's secret weapon, ASML, is suddenly in trouble",
-  "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
-  "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-  "UBS has strong words for Broadcom stock market investors",
-  "Is Novo Nordisk the Cheapest Way to Own the Obesity Boom? Here's My Honest Take"
+  "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal",
+  "Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate",
+  "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
+  "AI is now building the AI labs, from code to chips",
+  "Apple stock could be in serious trouble in 2027 as these risks loom",
+  "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+  "Is Nvidia's $390 Billion Supply Promise A Risk?",
+  "Micron's Wild Ride Tests the Case for Buying High",
+  "What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To",
+  "Nvidia Has Lost Half Its Value -- Wall Street Still Expects 73% Revenue Growth",
+  "Nvidia's $118 Billion Backstop Says a Lot About Who's Really Paying for AI",
+  "Amazon Stock In 2027: Can AWS Outrun Rising AI CapEx?",
+  "Is Nvidia Stock Worth Buying Right Now?",
+  "Elon Musk Says SpaceX-Broadcom AI Chip Partnership Report Is 'Not True'",
+  "Own Oracle Stock? The Case Rests On One Thing",
+  "Anthropic Joins the Nasdaq-100 Before the End of the Year. History Says This Is What Happens Next.",
+  "Solid Raises $6M Seed to Deliver Autonomous Business Operations",
+  "Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway",
+  "Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",
+  "Alphabet Stock Is Down 30% From Its High. Here's What I'm Doing Before 2027.",
+  "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
+  "AMD Stock Is Still 30% Off Its High After a 9% Day. Don’t Chase It Yet",
+  "Edwards Lifesciences to Present at the J.P. Morgan Healthcare Conference",
+  "Wells Fargo lists 8 chips stocks to buy for 2027",
+  "Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain",
+  "Marengo Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
+  "Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "Do You Really Understand The Risk In Uber Stock?",
+  "LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes",
+  "Cathie Wood Dumps $42 Million in Nvidia Stock, Buys 2 Others"
  ],
  "portfolio": {
   "cash": 823.19,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 60.0
+    "held_h": 64.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 174.42374999999998,
     "tp": 191.595,
-    "held_h": 16.0
+    "held_h": 20.0
    }
   ],
   "max_positions": 3,
