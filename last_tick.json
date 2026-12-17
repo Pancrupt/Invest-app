@@ -1,5 +1,5 @@
 {
- "ts": 1797525772,
+ "ts": 1797525864,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,21 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797525772,
-     "equity": 989.89,
-     "bench_hold": 779.32,
-     "basket_hold": 894.73
+     "ts": 1797525864,
+     "equity": 989.76,
+     "bench_hold": 777.9,
+     "basket_hold": 893.76
     },
     "rules": {
-     "log": [
-      "DOT: тейк-профит (+6.68%)",
-      "купил BCH на $277",
-      "купил AAVE на $276"
-     ],
-     "ts": 1797525772,
-     "equity": 921.2,
-     "bench_hold": 779.32,
-     "basket_hold": 894.73
+     "log": [],
+     "ts": 1797525864,
+     "equity": 920.05,
+     "bench_hold": 777.9,
+     "basket_hold": 893.76
     }
    }
   },
@@ -30,21 +26,18 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "AVGO: тейк-профит (+7.73%)",
-      "купил META на $81"
-     ],
-     "ts": 1797525772,
-     "equity": 1016.49,
-     "bench_hold": 994.51,
-     "basket_hold": 1013.04
+     "log": [],
+     "ts": 1797525864,
+     "equity": 1016.43,
+     "bench_hold": 994.4,
+     "basket_hold": 1013.0
     },
     "rules": {
      "log": [],
-     "ts": 1797525772,
-     "equity": 1014.54,
-     "bench_hold": 994.51,
-     "basket_hold": 1013.04
+     "ts": 1797525864,
+     "equity": 1014.75,
+     "bench_hold": 994.4,
+     "basket_hold": 1013.0
     }
    }
   }
