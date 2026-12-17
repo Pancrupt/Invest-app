@@ -1,5 +1,5 @@
 {
- "ts": 1797525864,
+ "ts": 1797531523,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797525864,
-     "equity": 989.76,
-     "bench_hold": 777.9,
-     "basket_hold": 893.76
+     "ts": 1797531523,
+     "equity": 990.67,
+     "bench_hold": 789.94,
+     "basket_hold": 901.9
     },
     "rules": {
      "log": [],
-     "ts": 1797525864,
-     "equity": 920.05,
-     "bench_hold": 777.9,
-     "basket_hold": 893.76
+     "ts": 1797531523,
+     "equity": 928.85,
+     "bench_hold": 789.94,
+     "basket_hold": 901.9
     }
    }
   },
@@ -26,18 +26,20 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797525864,
-     "equity": 1016.43,
-     "bench_hold": 994.4,
-     "basket_hold": 1013.0
+     "log": [
+      "PLTR: тейк-профит (+5.74%)"
+     ],
+     "ts": 1797531523,
+     "equity": 1016.77,
+     "bench_hold": 997.01,
+     "basket_hold": 1017.34
     },
     "rules": {
      "log": [],
-     "ts": 1797525864,
-     "equity": 1014.75,
-     "bench_hold": 994.4,
-     "basket_hold": 1013.0
+     "ts": 1797531523,
+     "equity": 1018.46,
+     "bench_hold": 997.01,
+     "basket_hold": 1017.34
     }
    }
   }
