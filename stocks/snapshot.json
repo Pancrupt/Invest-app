@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797468272,
- "generated_at_iso": "2026-12-17 00:44 UTC",
+ "generated_at": 1797482584,
+ "generated_at_iso": "2026-12-17 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": -1.53,
    "vs_sma200h_pct": -4.3,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 1.03,
    "pct_below_7d_high": 9.61
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": -0.22,
    "vs_sma200h_pct": -2.37,
-   "volume_24h_vs_avg": 1.68,
+   "volume_24h_vs_avg": 0.82,
    "pct_below_7d_high": 8.71
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.7,
    "vs_sma50h_pct": -3.72,
    "vs_sma200h_pct": -6.11,
-   "volume_24h_vs_avg": 1.16,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 10.49
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": -4.5,
    "vs_sma200h_pct": -13.23,
-   "volume_24h_vs_avg": 1.02,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 25.41
   },
   "NVDA": {
@@ -61,9 +61,9 @@
    "ret_7d_pct": -29.71,
    "rsi14_1h": 59.2,
    "atr1h_pct": 1.47,
-   "vs_sma50h_pct": -2.32,
+   "vs_sma50h_pct": -2.31,
    "vs_sma200h_pct": -17.49,
-   "volume_24h_vs_avg": 1.3,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 42.67
   },
   "AMZN": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.16,
    "vs_sma50h_pct": 2.06,
    "vs_sma200h_pct": 7.14,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 2.17
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.31,
    "vs_sma50h_pct": 1.5,
    "vs_sma200h_pct": -4.27,
-   "volume_24h_vs_avg": 1.63,
+   "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 18.41
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 2.21,
    "vs_sma50h_pct": 7.06,
    "vs_sma200h_pct": -1.47,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.64,
    "pct_below_7d_high": 30.71
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.75,
    "vs_sma50h_pct": 6.8,
    "vs_sma200h_pct": 9.43,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 1.0,
    "pct_below_7d_high": 2.53
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.72,
    "vs_sma50h_pct": -3.03,
    "vs_sma200h_pct": -9.22,
-   "volume_24h_vs_avg": 1.8,
+   "volume_24h_vs_avg": 1.55,
    "pct_below_7d_high": 18.9
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -2.42,
    "vs_sma200h_pct": -1.27,
-   "volume_24h_vs_avg": 1.26,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 5.38
   },
   "COST": {
@@ -194,8 +194,8 @@
    "rsi14_1h": 29.9,
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": -3.36,
-   "vs_sma200h_pct": -4.67,
-   "volume_24h_vs_avg": 0.96,
+   "vs_sma200h_pct": -4.66,
+   "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 10.83
   },
   "PLTR": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-  "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-  "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
-  "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
-  "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-  "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
-  "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
-  "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
-  "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
-  "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
-  "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
-  "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-  "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
-  "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
-  "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”",
-  "Cathie Wood sells $48.3 million of tumbling semiconductor stock",
-  "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+  "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+  "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+  "Asia stocks rise on chipmaker gains; central bank decisions loom",
+  "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
+  "Why AI Agents Making Money Is Scarier Than You Think",
+  "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
+  "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+  "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+  "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
+  "MacKenzie Scott Just Gave Feeding America $1 Billion, About 1% of What Her Amazon Shares From the Jeff Bezos Divorce Would Be Worth Today. Here’s What a 66-Year-Old Who Bought Amazon That Day Saves by Giving the Way She Does",
+  "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+  "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+  "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
+  "Nvidia's secret weapon, ASML, is suddenly in trouble",
+  "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
+  "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+  "Coinbase takes on Wall Street with stock perpetuals",
+  "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+  "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
+  "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
+  "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+  "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+  "UBS has strong words for Broadcom stock market investors",
+  "Netflix has a subscriber problem that Amazon Prime avoids",
+  "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
   "5 Stocks I'm Most Excited to Own in 2027",
   "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
-  "How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story",
-  "Uber’s Co-Founder Just Called Toast an “Abusive Food Tech Company.” Should Investors Worry?",
-  "Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk",
-  "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-  "Uber Technologies (UBER) Outpaces Stock Market Gains: What You Should Know",
-  "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
-  "HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License",
-  "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-  "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-  "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
-  "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile"
+  "Tronox (TROX) Stock Sees Fair Value Cut As Analysts Flag Debt And TiO2 Pressure",
+  "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+  "Why Wall Street Is Turning Bullish on Coherent Stock"
  ],
  "portfolio": {
   "cash": 823.19,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 333.5925,
     "tp": 379.242,
-    "held_h": 52.0
+    "held_h": 56.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.1,
     "stop": 174.42374999999998,
     "tp": 191.595,
-    "held_h": 8.0
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,

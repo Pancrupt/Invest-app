@@ -1,25 +1,25 @@
 {
- "ts": 1797468272,
+ "ts": 1797482584,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил AVAX на $69"
-     ],
-     "ts": 1797468272,
-     "equity": 987.48,
-     "bench_hold": 756.96,
-     "basket_hold": 848.61
+     "log": [],
+     "ts": 1797482584,
+     "equity": 987.97,
+     "bench_hold": 769.62,
+     "basket_hold": 865.25
     },
     "rules": {
-     "log": [],
-     "ts": 1797468272,
-     "equity": 894.69,
-     "bench_hold": 756.96,
-     "basket_hold": 848.61
+     "log": [
+      "купил DOT на $269"
+     ],
+     "ts": 1797482584,
+     "equity": 896.19,
+     "bench_hold": 769.62,
+     "basket_hold": 865.25
     }
    }
   },
@@ -29,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797468272,
+     "ts": 1797482584,
      "equity": 1007.65,
      "bench_hold": 967.55,
      "basket_hold": 977.21
     },
     "rules": {
      "log": [],
-     "ts": 1797468272,
+     "ts": 1797482584,
      "equity": 998.35,
      "bench_hold": 967.55,
      "basket_hold": 977.21
