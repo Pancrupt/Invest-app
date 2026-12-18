@@ -1,5 +1,5 @@
 {
- "ts": 1797626599,
+ "ts": 1797626707,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,16 +7,16 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797626599,
-     "equity": 991.11,
-     "bench_hold": 774.99,
+     "ts": 1797626707,
+     "equity": 991.15,
+     "bench_hold": 775.54,
      "basket_hold": 898.28
     },
     "rules": {
      "log": [],
-     "ts": 1797626599,
-     "equity": 917.32,
-     "bench_hold": 774.99,
+     "ts": 1797626707,
+     "equity": 917.61,
+     "bench_hold": 775.54,
      "basket_hold": 898.28
     }
    }
@@ -26,21 +26,20 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797626599,
-     "equity": 1017.25,
-     "bench_hold": 1010.0,
-     "basket_hold": 1036.34
+     "log": [
+      "купил AVGO на $81"
+     ],
+     "ts": 1797626707,
+     "equity": 1017.18,
+     "bench_hold": 1010.09,
+     "basket_hold": 1036.62
     },
     "rules": {
-     "log": [
-      "купил AVGO на $306",
-      "купил TSLA на $306"
-     ],
-     "ts": 1797626599,
-     "equity": 1018.73,
-     "bench_hold": 1010.0,
-     "basket_hold": 1036.34
+     "log": [],
+     "ts": 1797626707,
+     "equity": 1019.27,
+     "bench_hold": 1010.09,
+     "basket_hold": 1036.62
     }
    }
   }
