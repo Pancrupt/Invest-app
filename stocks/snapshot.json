@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797559415,
- "generated_at_iso": "2026-12-18 02:03 UTC",
+ "generated_at": 1797568982,
+ "generated_at_iso": "2026-12-18 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 1.8,
    "vs_sma200h_pct": -1.05,
-   "volume_24h_vs_avg": 2.53,
+   "volume_24h_vs_avg": 1.1,
    "pct_below_7d_high": 5.7
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.77,
    "vs_sma50h_pct": 3.77,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 1.81,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.23
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.65,
    "vs_sma50h_pct": -2.14,
    "vs_sma200h_pct": -5.34,
-   "volume_24h_vs_avg": 1.82,
+   "volume_24h_vs_avg": 1.16,
    "pct_below_7d_high": 9.76
   },
   "MSFT": {
@@ -51,19 +51,19 @@
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": 0.3,
    "vs_sma200h_pct": -9.13,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.03,
    "pct_below_7d_high": 20.21
   },
   "NVDA": {
    "price": 137.770004,
-   "ret_1h_pct": -0.13,
+   "ret_1h_pct": -0.14,
    "ret_24h_pct": 9.22,
    "ret_7d_pct": -16.29,
    "rsi14_1h": 86.4,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 8.17,
    "vs_sma200h_pct": -6.8,
-   "volume_24h_vs_avg": 2.31,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 24.48
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": 3.12,
    "vs_sma200h_pct": -0.95,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 8.95
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.14,
    "vs_sma50h_pct": 4.94,
    "vs_sma200h_pct": 10.62,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 1.23
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.24,
    "vs_sma50h_pct": 4.24,
    "vs_sma200h_pct": -1.28,
-   "volume_24h_vs_avg": 1.29,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 14.48
   },
   "AMD": {
@@ -135,19 +135,19 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 11.54,
    "vs_sma200h_pct": 16.92,
-   "volume_24h_vs_avg": 1.37,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 0.15
   },
   "NFLX": {
    "price": 60.48,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 1.84,
    "ret_7d_pct": -4.62,
-   "rsi14_1h": 79.2,
+   "rsi14_1h": 79.0,
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.15,
    "vs_sma200h_pct": 0.19,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 5.74
   },
   "JPM": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 1.08,
    "vs_sma50h_pct": -1.27,
    "vs_sma200h_pct": -9.57,
-   "volume_24h_vs_avg": 1.38,
+   "volume_24h_vs_avg": 1.36,
    "pct_below_7d_high": 20.3
   },
   "ASML": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.25,
    "vs_sma50h_pct": 6.44,
    "vs_sma200h_pct": 2.12,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 7.9
   }
  },
  "news": [
-  "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
-  "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-  "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
-  "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
-  "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
-  "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
-  "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
-  "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
-  "Is Nvidia Stock a Bargain or a Falling Knife?",
-  "What Micron Technology (MU) Said on Its Q1 Earnings Call",
-  "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
-  "Micron Technology Q1 Earnings Call Highlights",
-  "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
-  "Top 5 Debt Free Stocks to Buy for 2027",
-  "U.S. stock futures fall; Micron slides past upbeat earnings",
-  "Review & Preview: Tech Rebound",
-  "Could Applied Digital Actually Climb 55%? Or Is Wells Fargo Totally Wrong?",
+  "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
+  "Morgan Stanley rethinks Nvidia stock after key filing",
+  "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+  "Foxconn cooperating with probe after report of Nvidia chip theft",
+  "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
+  "Businesses have a costly reason to take AI automation seriously",
+  "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
+  "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
+  "Cramer Says Jensen Huang Is Home Free After Lutnick Hearing, but Senators Want More",
+  "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+  "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+  "Asian stock markets head into weekend on AI-backed rally",
+  "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
+  "Rapid7 (RPD) Stock Could Be 41% Below Fair Value Following AI Security Testing News",
+  "Astera Labs (ALAB) Turns Heads as Xi-Trump Deal Fuels China Hopes",
+  "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+  "Bill Ackman Just Called the Market Bottom. Time To Buy?",
+  "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense",
+  "'AI Bears Have Won Big' in 2026, Daniel Newman Says, But Here's What the Market May Be Missing: 'Time Will Tell'",
+  "Reddit’s Google risk explained as data deal enters final 120-day stage",
+  "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
+  "How Investors Are Reacting To Visa (V) AI Payments Expansion",
+  "MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
+  "History of Uber: Company timeline, facts & milestones",
+  "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
   "ASML Holding (ASML) Knows What It Will Ship in 2028. That Is Why It Does Not Need to Borrow",
   "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
   "How Tokenized ETF Launches At BlackRock (BLK) Have Changed Its Investment Story",
   "Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
-  "Netflix confirms deal for World Cup US broadcasting rights",
-  "‘Does He Know You Pay for Cable TV?’: Ross Gerber Slams Zohran Mamdani After NYC Mayor Pushes Back Against Netflix FIFA Deal",
-  "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
-  "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
-  "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-  "63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First",
-  "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
-  "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
-  "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang"
+  "Netflix confirms deal for World Cup US broadcasting rights"
  ],
  "portfolio": {
   "cash": 935.28,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 9.3
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
