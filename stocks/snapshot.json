@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797547401,
- "generated_at_iso": "2026-12-17 22:43 UTC",
+ "generated_at": 1797554606,
+ "generated_at_iso": "2026-12-18 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 1.8,
    "vs_sma200h_pct": -1.05,
-   "volume_24h_vs_avg": 2.53,
+   "volume_24h_vs_avg": 1.51,
    "pct_below_7d_high": 5.7
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.77,
    "vs_sma50h_pct": 3.77,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 1.81,
+   "volume_24h_vs_avg": 2.24,
    "pct_below_7d_high": 3.23
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.65,
    "vs_sma50h_pct": -2.14,
    "vs_sma200h_pct": -5.34,
-   "volume_24h_vs_avg": 1.82,
+   "volume_24h_vs_avg": 1.46,
    "pct_below_7d_high": 9.76
   },
   "MSFT": {
@@ -51,19 +51,19 @@
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": 0.3,
    "vs_sma200h_pct": -9.13,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.38,
    "pct_below_7d_high": 20.21
   },
   "NVDA": {
    "price": 137.770004,
-   "ret_1h_pct": -0.13,
+   "ret_1h_pct": -0.14,
    "ret_24h_pct": 9.22,
    "ret_7d_pct": -16.29,
    "rsi14_1h": 86.4,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 8.17,
    "vs_sma200h_pct": -6.8,
-   "volume_24h_vs_avg": 2.31,
+   "volume_24h_vs_avg": 1.99,
    "pct_below_7d_high": 24.48
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": 3.12,
    "vs_sma200h_pct": -0.95,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.17,
    "pct_below_7d_high": 8.95
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.14,
    "vs_sma50h_pct": 4.94,
    "vs_sma200h_pct": 10.62,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 1.33,
    "pct_below_7d_high": 1.23
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.24,
    "vs_sma50h_pct": 4.24,
    "vs_sma200h_pct": -1.28,
-   "volume_24h_vs_avg": 1.29,
+   "volume_24h_vs_avg": 1.84,
    "pct_below_7d_high": 14.48
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 2.0,
    "vs_sma50h_pct": 16.15,
    "vs_sma200h_pct": 9.24,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 15.89
   },
   "AVGO": {
@@ -135,19 +135,19 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 11.54,
    "vs_sma200h_pct": 16.92,
-   "volume_24h_vs_avg": 1.37,
+   "volume_24h_vs_avg": 1.26,
    "pct_below_7d_high": 0.15
   },
   "NFLX": {
    "price": 60.48,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 1.84,
    "ret_7d_pct": -4.62,
-   "rsi14_1h": 79.2,
+   "rsi14_1h": 79.0,
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.15,
    "vs_sma200h_pct": 0.19,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 5.74
   },
   "JPM": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.56,
    "vs_sma50h_pct": -0.91,
    "vs_sma200h_pct": -0.14,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 4.21
   },
   "COST": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 1.3,
    "vs_sma50h_pct": 6.28,
    "vs_sma200h_pct": 13.42,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 0.59
   },
   "COIN": {
@@ -219,7 +219,7 @@
    "atr1h_pct": 1.8,
    "vs_sma50h_pct": -3.04,
    "vs_sma200h_pct": -14.76,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 1.03,
    "pct_below_7d_high": 42.37
   },
   "UBER": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 1.25,
    "vs_sma50h_pct": 6.44,
    "vs_sma200h_pct": 2.12,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 7.9
   }
  },
  "news": [
-  "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-  "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-  "Elon Musk says owning a Tesla, or any car, will soon be optional",
-  "TEAMSTERS-BACKED DELIVERY PROTECTION ACT PASSES IN NEW YORK CITY COUNCIL",
-  "There’s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI.",
-  "Dell Technologies (DELL) Senate Testimony Exposed AI Server Export Channels And Looming Indictments",
-  "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
-  "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
-  "Optical Cable Corporation Q4 2026 Earnings Call Summary",
-  "FactSet Research Systems Inc. Q1 2027 Earnings Call Summary",
-  "General Mills, Inc. Q2 2027 Earnings Call Summary",
-  "CarMax, Inc. Q3 2027 Earnings Call Summary",
-  "Cintas Corporation Q2 2027 Earnings Call Summary",
-  "Arqit Quantum Inc. Q4 2026 Earnings Call Summary",
-  "NeuroOne Medical Technologies Corporation Q4 2026 Earnings Call Summary",
-  "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
-  "Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds",
-  "Embecta to Participate at the J.P. Morgan 2027 Healthcare Conference",
-  "Perplexity CEO on new coding agent, enterprise expansions",
-  "Deepwater’s Munster Shifts From ‘Cautious To Cautiously Optimistic’ On Alphabet As Google Clamps Down On Rival AI Agents",
+  "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+  "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+  "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+  "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
+  "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+  "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
+  "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+  "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+  "Is Nvidia Stock a Bargain or a Falling Knife?",
+  "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+  "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
+  "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+  "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+  "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
+  "Micron Technology Q1 Earnings Call Highlights",
+  "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+  "Apollo Stock And The AI Financing Wave What Comes Next",
+  "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
+  "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
+  "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
+  "Netflix confirms deal for World Cup US broadcasting rights",
+  "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+  "63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First",
+  "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
   "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
   "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”",
   "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
-  "Cytek Biosciences to present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-  "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
-  "Regeneron Announces Presentation at the 45th Annual J.P. Morgan Healthcare Conference",
-  "GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference",
-  "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027",
-  "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback"
+  "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
+  "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
+  "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”"
  ],
  "portfolio": {
   "cash": 935.28,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 6.0
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,

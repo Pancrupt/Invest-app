@@ -1,5 +1,5 @@
 {
- "ts": 1797547401,
+ "ts": 1797554606,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,20 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797547401,
-     "equity": 990.06,
-     "bench_hold": 780.38,
-     "basket_hold": 894.09
+     "ts": 1797554606,
+     "equity": 989.65,
+     "bench_hold": 770.38,
+     "basket_hold": 883.7
     },
     "rules": {
-     "log": [],
-     "ts": 1797547401,
-     "equity": 921.68,
-     "bench_hold": 780.38,
-     "basket_hold": 894.09
+     "log": [
+      "BCH: стоп-лосс (-3.02%)",
+      "купил DOT на $273"
+     ],
+     "ts": 1797554606,
+     "equity": 908.61,
+     "bench_hold": 770.38,
+     "basket_hold": 883.7
     }
    }
   },
@@ -27,14 +30,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797547401,
+     "ts": 1797554606,
      "equity": 1016.24,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
     },
     "rules": {
      "log": [],
-     "ts": 1797547401,
+     "ts": 1797554606,
      "equity": 1019.65,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
