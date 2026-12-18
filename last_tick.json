@@ -1,26 +1,26 @@
 {
- "ts": 1797554606,
+ "ts": 1797554699,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797554606,
-     "equity": 989.65,
-     "bench_hold": 770.38,
-     "basket_hold": 883.7
+     "log": [
+      "AVAX: вышел срок удержания (+2.81%)",
+      "купил LINK на $59"
+     ],
+     "ts": 1797554699,
+     "equity": 989.43,
+     "bench_hold": 769.55,
+     "basket_hold": 882.96
     },
     "rules": {
-     "log": [
-      "BCH: стоп-лосс (-3.02%)",
-      "купил DOT на $273"
-     ],
-     "ts": 1797554606,
-     "equity": 908.61,
-     "bench_hold": 770.38,
-     "basket_hold": 883.7
+     "log": [],
+     "ts": 1797554699,
+     "equity": 908.38,
+     "bench_hold": 769.55,
+     "basket_hold": 882.96
     }
    }
   },
@@ -30,14 +30,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797554606,
+     "ts": 1797554699,
      "equity": 1016.24,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
     },
     "rules": {
      "log": [],
-     "ts": 1797554606,
+     "ts": 1797554699,
      "equity": 1019.65,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
