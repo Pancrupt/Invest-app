@@ -1,5 +1,5 @@
 {
- "ts": 1797626707,
+ "ts": 1797636678,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,39 +7,37 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797626707,
-     "equity": 991.15,
-     "bench_hold": 775.54,
-     "basket_hold": 898.28
+     "ts": 1797636678,
+     "equity": 994.62,
+     "bench_hold": 778.02,
+     "basket_hold": 906.79
     },
     "rules": {
      "log": [],
-     "ts": 1797626707,
-     "equity": 917.61,
-     "bench_hold": 775.54,
-     "basket_hold": 898.28
+     "ts": 1797636678,
+     "equity": 928.15,
+     "bench_hold": 778.02,
+     "basket_hold": 906.79
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил AVGO на $81"
-     ],
-     "ts": 1797626707,
-     "equity": 1017.18,
-     "bench_hold": 1010.09,
-     "basket_hold": 1036.62
+     "log": [],
+     "ts": 1797636678,
+     "equity": 1017.11,
+     "bench_hold": 1010.97,
+     "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797626707,
-     "equity": 1019.27,
-     "bench_hold": 1010.09,
-     "basket_hold": 1036.62
+     "ts": 1797636678,
+     "equity": 1023.1,
+     "bench_hold": 1010.97,
+     "basket_hold": 1037.94
     }
    }
   }
