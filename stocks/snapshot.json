@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797580832,
- "generated_at_iso": "2026-12-18 08:00 UTC",
+ "generated_at": 1797583373,
+ "generated_at_iso": "2026-12-18 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -249,6 +249,10 @@
  },
  "news": [
   "Asian stock markets head into weekend on AI-backed rally",
+  "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+  "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
+  "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+  "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
   "SPY, QQQ Hold Up Amid Tech Rally, But This Asian Market Has Come Out On Top",
   "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
   "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
@@ -258,26 +262,22 @@
   "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
   "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
   "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
-  "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
-  "Morgan Stanley rethinks Nvidia stock after key filing",
-  "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
   "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
   "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
-  "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
   "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
   "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus",
-  "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+  "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
   "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
   "Netflix confirms deal for World Cup US broadcasting rights",
   "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
   "JPMorgan’s Dimon says targeting post-quantum encryption by July - Reuters",
   "What The Bulls Got Wrong Before Coinbase Global Fell 61%",
+  "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
   "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
   "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
   "Visa (V) Reaches 1 Billion Tap To Phone Payments As AI Commerce Scales",
   "What Could Eli Lilly (LLY) Gain From Its New AI Drug Discovery Deal?",
-  "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
-  "How Investors Are Reacting To Visa (V) AI Payments Expansion"
+  "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge"
  ],
  "portfolio": {
   "cash": 935.28,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 15.3
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
