@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797583459,
- "generated_at_iso": "2026-12-18 08:44 UTC",
+ "generated_at": 1797597775,
+ "generated_at_iso": "2026-12-18 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 1.8,
    "vs_sma200h_pct": -1.05,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.1,
    "pct_below_7d_high": 5.7
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.77,
    "vs_sma50h_pct": 3.77,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 3.23
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.65,
    "vs_sma50h_pct": -2.14,
    "vs_sma200h_pct": -5.34,
-   "volume_24h_vs_avg": 1.17,
+   "volume_24h_vs_avg": 1.16,
    "pct_below_7d_high": 9.76
   },
   "MSFT": {
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 137.770004,
-   "ret_1h_pct": -0.13,
+   "ret_1h_pct": -0.14,
    "ret_24h_pct": 9.22,
    "ret_7d_pct": -16.29,
    "rsi14_1h": 86.4,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 8.17,
    "vs_sma200h_pct": -6.8,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 24.48
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": 3.12,
    "vs_sma200h_pct": -0.95,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 8.95
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.14,
    "vs_sma50h_pct": 4.94,
    "vs_sma200h_pct": 10.62,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 1.23
   },
   "TSLA": {
@@ -135,15 +135,15 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 11.54,
    "vs_sma200h_pct": 16.92,
-   "volume_24h_vs_avg": 1.01,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 0.15
   },
   "NFLX": {
    "price": 60.48,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 1.84,
    "ret_7d_pct": -4.62,
-   "rsi14_1h": 79.2,
+   "rsi14_1h": 79.0,
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.15,
    "vs_sma200h_pct": 0.19,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Asian stock markets head into weekend on AI-backed rally",
-  "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
-  "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
-  "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
-  "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-  "SPY, QQQ Hold Up Amid Tech Rally, But This Asian Market Has Come Out On Top",
-  "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
-  "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
-  "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up",
-  "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-  "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
-  "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
-  "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
-  "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
-  "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
-  "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
-  "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
-  "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus",
-  "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
-  "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-  "Netflix confirms deal for World Cup US broadcasting rights",
-  "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
-  "JPMorgan’s Dimon says targeting post-quantum encryption by July - Reuters",
-  "What The Bulls Got Wrong Before Coinbase Global Fell 61%",
-  "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
-  "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
-  "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
-  "Visa (V) Reaches 1 Billion Tap To Phone Payments As AI Commerce Scales",
-  "What Could Eli Lilly (LLY) Gain From Its New AI Drug Discovery Deal?",
-  "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge"
+  "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+  "Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises",
+  "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
+  "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027",
+  "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
+  "Nvidia Wants the First $5 an Hour From Cloud Partners' GPUs",
+  "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+  "Jim Cramer Says Amazon Stock Is “Due for a Breakout”",
+  "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+  "Nvidia Is $2 Million Of Your Retirement. Now What?",
+  "The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak",
+  "Market Chatter: US Justice Department Sought to Question Senior Commerce Official Over Nvidia-China Probe",
+  "The Real Bull Case for Snowflake May Be Its Growing Role in Enterprise AI",
+  "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+  "Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling",
+  "Cybersecurity, AI Natives And Vertical Software Could Emerge As 2027 Winners, Says Wells Fargo — CRWD, PANW, ZS Targets Raised",
+  "VTI's 57% Crash Hit Retirees. Selling Hurt Far More",
+  "Stocks rise after AI rally fires up Wall Street",
+  "Micron, Nike, Sandisk and More Stocks That Explain Today’s Markets",
+  "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership",
+  "Costco adds new feature that could change how members shop",
+  "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+  "Market Chatter: Eli Lilly to Begin Foundayo Launch in Europe This Month",
+  "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+  "JPMorgan tells investors to 'keep hedges' for 2027. Protect your portfolio while you still can",
+  "What Could Send Broadcom Stock Higher?",
+  "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
+  "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+  "31% Upside for Pfizer? Argus Thinks So, and Here’s How",
+  "S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base"
  ],
  "portfolio": {
   "cash": 935.28,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 16.0
+    "held_h": 20.0
    }
   ],
   "max_positions": 3,

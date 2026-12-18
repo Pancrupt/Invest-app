@@ -1,5 +1,5 @@
 {
- "ts": 1797583459,
+ "ts": 1797597775,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797583459,
-     "equity": 989.36,
-     "bench_hold": 760.12,
-     "basket_hold": 874.06
+     "ts": 1797597775,
+     "equity": 989.49,
+     "bench_hold": 757.96,
+     "basket_hold": 873.91
     },
     "rules": {
      "log": [],
-     "ts": 1797583459,
-     "equity": 904.86,
-     "bench_hold": 760.12,
-     "basket_hold": 874.06
+     "ts": 1797597775,
+     "equity": 898.98,
+     "bench_hold": 757.96,
+     "basket_hold": 873.91
     }
    }
   },
@@ -27,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797583459,
+     "ts": 1797597775,
      "equity": 1016.24,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
     },
     "rules": {
      "log": [],
-     "ts": 1797583459,
+     "ts": 1797597775,
      "equity": 1019.65,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
