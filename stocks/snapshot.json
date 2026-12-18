@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797597775,
- "generated_at_iso": "2026-12-18 12:42 UTC",
+ "generated_at": 1797597869,
+ "generated_at_iso": "2026-12-18 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.55,
    "vs_sma50h_pct": 1.8,
    "vs_sma200h_pct": -1.05,
-   "volume_24h_vs_avg": 1.1,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 5.7
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.77,
    "vs_sma50h_pct": 3.77,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 3.23
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.65,
    "vs_sma50h_pct": -2.14,
    "vs_sma200h_pct": -5.34,
-   "volume_24h_vs_avg": 1.16,
+   "volume_24h_vs_avg": 1.17,
    "pct_below_7d_high": 9.76
   },
   "MSFT": {
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 137.770004,
-   "ret_1h_pct": -0.14,
+   "ret_1h_pct": -0.13,
    "ret_24h_pct": 9.22,
    "ret_7d_pct": -16.29,
    "rsi14_1h": 86.4,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 8.17,
    "vs_sma200h_pct": -6.8,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 24.48
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.83,
    "vs_sma50h_pct": 3.12,
    "vs_sma200h_pct": -0.95,
-   "volume_24h_vs_avg": 0.79,
+   "volume_24h_vs_avg": 0.8,
    "pct_below_7d_high": 8.95
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 1.14,
    "vs_sma50h_pct": 4.94,
    "vs_sma200h_pct": 10.62,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 1.23
   },
   "TSLA": {
@@ -135,15 +135,15 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 11.54,
    "vs_sma200h_pct": 16.92,
-   "volume_24h_vs_avg": 1.02,
+   "volume_24h_vs_avg": 1.01,
    "pct_below_7d_high": 0.15
   },
   "NFLX": {
    "price": 60.48,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 1.84,
    "ret_7d_pct": -4.62,
-   "rsi14_1h": 79.0,
+   "rsi14_1h": 79.2,
    "atr1h_pct": 0.84,
    "vs_sma50h_pct": 1.15,
    "vs_sma200h_pct": 0.19,
