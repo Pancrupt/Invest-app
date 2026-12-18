@@ -1,26 +1,23 @@
 {
- "ts": 1797554699,
+ "ts": 1797559415,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "AVAX: вышел срок удержания (+2.81%)",
-      "купил LINK на $59"
-     ],
-     "ts": 1797554699,
-     "equity": 989.43,
-     "bench_hold": 769.55,
-     "basket_hold": 882.96
+     "log": [],
+     "ts": 1797559415,
+     "equity": 989.79,
+     "bench_hold": 768.85,
+     "basket_hold": 884.41
     },
     "rules": {
      "log": [],
-     "ts": 1797554699,
-     "equity": 908.38,
-     "bench_hold": 769.55,
-     "basket_hold": 882.96
+     "ts": 1797559415,
+     "equity": 910.67,
+     "bench_hold": 768.85,
+     "basket_hold": 884.41
     }
    }
   },
@@ -30,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797554699,
+     "ts": 1797559415,
      "equity": 1016.24,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
     },
     "rules": {
      "log": [],
-     "ts": 1797554699,
+     "ts": 1797559415,
      "equity": 1019.65,
      "bench_hold": 999.5,
      "basket_hold": 1019.39
