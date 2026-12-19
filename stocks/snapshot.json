@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797709389,
- "generated_at_iso": "2026-12-19 19:43 UTC",
+ "generated_at": 1797712977,
+ "generated_at_iso": "2026-12-19 20:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.12,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.0,
+   "rsi14_1h": 71.1,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.56,
+   "vs_sma50h_pct": 14.57,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.73,
+   "vs_sma50h_pct": 8.74,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+  "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+  "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+  "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
+  "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
   "If You Had Invested $10,000 in Amazon Stock 20 Years Ago, Here's How Much You'd Have Today",
+  "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
+  "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
   "All roads lead to Austin in the country's driverless era",
   "What Atea (OB:ATEA) Holders Saw Early",
   "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+  "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
   "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
   "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
   "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
-  "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-  "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
-  "Meta’s new AI video tool sends a signal to Meta stock investors",
-  "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It",
-  "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
-  "Jim Cramer cuts to the chase with Amazon stock investors",
-  "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
-  "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
-  "Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant",
+  "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+  "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
+  "Americans have moved on from hating Walmart. Here’s why",
+  "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
   "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
-  "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
-  "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+  "Netflix Just Made a $4 Billion Bet. Here's Why It Could Pay Off Big Time",
+  "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
   "The Top Stocks to Double Up on for 2027",
   "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
-  "Costco cuts prices after major windfall",
-  "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-  "Breakfast News: Two Fools Duel Over AMD",
-  "Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29%",
   "Galaxy Digital Is Down 52% in a Year, and Mike Novogratz Is “Leaning In.” Time to Load Up?",
   "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
   "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
   "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-  "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?"
+  "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
+  "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 23.0
+    "held_h": 24.0
    }
   ],
   "max_positions": 3,
