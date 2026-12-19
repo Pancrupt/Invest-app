@@ -1,25 +1,23 @@
 {
- "ts": 1797684287,
+ "ts": 1797695292,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил UNI на $80"
-     ],
-     "ts": 1797684287,
-     "equity": 998.98,
-     "bench_hold": 803.27,
-     "basket_hold": 929.72
+     "log": [],
+     "ts": 1797695292,
+     "equity": 999.88,
+     "bench_hold": 807.33,
+     "basket_hold": 932.33
     },
     "rules": {
      "log": [],
-     "ts": 1797684287,
-     "equity": 945.05,
-     "bench_hold": 803.27,
-     "basket_hold": 929.72
+     "ts": 1797695292,
+     "equity": 946.99,
+     "bench_hold": 807.33,
+     "basket_hold": 932.33
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797684287,
+     "ts": 1797695292,
      "equity": 1017.11,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797684287,
+     "ts": 1797695292,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
