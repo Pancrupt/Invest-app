@@ -1,40 +1,31 @@
 {
- "ts": 1797695292,
+ "ts": 1797698599,
  "markets": {
   "crypto": {
-   "session_open": true,
-   "errors": [],
-   "books": {
-    "ai": {
-     "log": [],
-     "ts": 1797695292,
-     "equity": 999.88,
-     "bench_hold": 807.33,
-     "basket_hold": 932.33
-    },
-    "rules": {
-     "log": [],
-     "ts": 1797695292,
-     "equity": 946.99,
-     "bench_hold": 807.33,
-     "basket_hold": 932.33
-    }
-   }
+   "error": [
+    "BTC: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-07T05%3A43%3A19Z&end=2026-12-19T16%3A43%3A19Z",
+    "ETH: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=3600&start=2026-12-07T05%3A43%3A19Z&end=2026-12-19T16%3A43%3A19Z",
+    "SOL: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-12-07T05%3A43%3A19Z&end=2026-12-19T16%3A43%3A19Z",
+    "XRP: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/XRP-USD/candles?granularity=3600&start=2026-12-07T05%3A43%3A19Z&end=2026-12-19T16%3A43%3A19Z",
+    "ADA: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/ADA-USD/candles?granularity=3600&start=2026-12-07T05%3A43%3A20Z&end=2026-12-19T16%3A43%3A20Z"
+   ]
   },
   "stocks": {
    "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797695292,
-     "equity": 1017.11,
+     "log": [
+      "META: вышел срок удержания (+0.62%)"
+     ],
+     "ts": 1797698599,
+     "equity": 1016.98,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797695292,
+     "ts": 1797698599,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
