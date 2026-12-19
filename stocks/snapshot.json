@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797676630,
- "generated_at_iso": "2026-12-19 10:37 UTC",
+ "generated_at": 1797684188,
+ "generated_at_iso": "2026-12-19 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.12,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.0,
+   "rsi14_1h": 71.1,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.56,
+   "vs_sma50h_pct": 14.57,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.73,
+   "vs_sma50h_pct": 8.74,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -248,24 +248,27 @@
   }
  },
  "news": [
+  "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+  "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027",
+  "Tesla Stock And The China Minerals Question Investors Cannot Ignore",
+  "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
+  "Nvidia’s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It “Would Have Missed the Midpoint,” WSJ Says",
+  "Should You Buy Tesla Stock Before Its First Delivery Report of 2027?",
+  "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
+  "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
+  "Why This AI Cloud Stock Is at the Top of My Watchlist for 2027 After Its 57% Crash",
+  "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
+  "If Micron’s Margin Is “Not Going to Decline Below 70 Percent,” One Analyst’s Target Holds. Can Micron Prove It?",
+  "51% of Berkshire Hathaway's $304 Billion Portfolio Is in Just 3 Stocks",
+  "The AI Build-Out Is “Nowhere Close to the End,” per Bloomberg Intelligence’s Mandeep Singh. Micron’s Problem Is Pace",
+  "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?",
+  "MarketBeat Week In Review - 12/14 - 12/18",
+  "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
+  "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
+  "Alibaba’s Qwen3.8 Flash Beats Qwen4 Max and Claude Fable 5.1 on the DualEntry Accounting AI Benchmark",
+  "Opinion: Pharma’s Giants Will Be “Vertically Integrated AI Companies” in 10 Years, per Elad Gil. Eli Lilly Should Worry",
+  "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML",
   "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-  "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here’s What Happens Next",
-  "My 3 Favorite AI Semiconductor Stocks for 2027",
-  "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
-  "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
-  "Nvidia Board Tells Senator Cory Booker It Consulted Trump Admin Officials Before Reinstating Jensen Huang As CEO: Report",
-  "Where Is Alice Huang?",
-  "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results.",
-  "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
-  "How Many Shares of Realty Income Would You Need to Earn $1,000 a Month?",
-  "Pfizer Just Announced Terrible News. Here's Why I'm Still Bullish on the Stock",
-  "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
-  "What Warren Buffett Would Say About the Micron Earnings Sell-Off (Hint: It's Bullish)",
-  "A Major Data Center Project Was Paused Over Financing. Here's the Industrial Stock With the Most Backlog at Risk -- and the 1 With the Least.",
-  "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
-  "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
-  "The 2 Biggest Threats to President Donald Trump's Economy and the AI-Driven Bull Market in 2027 Are, Ironically, Trump and AI",
-  "Taiwan’s record AI fundraising boom faces growing risks in 2027",
   "OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters",
   "9 Big Funds Bought Uber. It’s 32% Below Its High. Bargain or Trap?",
   "BMO Raises Its Visa Target to $485. Is It Still Too Low?",
@@ -273,11 +276,8 @@
   "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
   "Darden Restaurants Stock Is Up 6.0% What's Changed After Guidance Raise",
   "Darden's Q2 2027 Earnings Call: What to Know",
-  "What Is Darden Restaurants (DRI) Changing With Its Exclusive Delivery Deal?",
-  "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
-  "Costco, Sam’s Club finally agree on key store policy",
-  "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
-  "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside"
+  "Cathie Wood and 2 Other Big Funds Bought Circle Internet Last Quarter. It’s Down 44% Since. Time to Buy?",
+  "My 3 Favorite AI Semiconductor Stocks for 2027"
  ],
  "portfolio": {
   "cash": 853.89,
@@ -291,7 +291,7 @@
     "weight_pct": 8.1,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 41.9
+    "held_h": 44.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 13.9
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
