@@ -1,5 +1,5 @@
 {
- "ts": 1797655387,
+ "ts": 1797655467,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797655387,
-     "equity": 999.0,
-     "bench_hold": 800.84,
-     "basket_hold": 930.63
+     "ts": 1797655467,
+     "equity": 998.86,
+     "bench_hold": 799.84,
+     "basket_hold": 929.9
     },
     "rules": {
-     "log": [
-      "купил AAVE на $285"
-     ],
-     "ts": 1797655387,
-     "equity": 948.28,
-     "bench_hold": 800.84,
-     "basket_hold": 930.63
+     "log": [],
+     "ts": 1797655467,
+     "equity": 947.53,
+     "bench_hold": 799.84,
+     "basket_hold": 929.9
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797655387,
+     "ts": 1797655467,
      "equity": 1017.11,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797655387,
+     "ts": 1797655467,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
