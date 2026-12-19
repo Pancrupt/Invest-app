@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797655467,
- "generated_at_iso": "2026-12-19 04:44 UTC",
+ "generated_at": 1797656055,
+ "generated_at_iso": "2026-12-19 04:54 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.12,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.0,
+   "rsi14_1h": 71.1,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.56,
+   "vs_sma50h_pct": 14.57,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.73,
+   "vs_sma50h_pct": 8.74,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -266,7 +266,6 @@
   "Review & Preview: Santa’s Coming!",
   "Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.",
   "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-  "Darden Restaurants Stock Is Up 6.0% What's Changed After Guidance Raise",
   "Darden's Q2 2027 Earnings Call: What to Know",
   "What Is Darden Restaurants (DRI) Changing With Its Exclusive Delivery Deal?",
   "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
@@ -277,7 +276,8 @@
   "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
   "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
   "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research",
-  "Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap"
+  "Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap",
+  "Christmas Grocery Price Check: Costco, Walmart, Wegmans, and more"
  ],
  "portfolio": {
   "cash": 853.89,
@@ -291,7 +291,7 @@
     "weight_pct": 8.1,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 36.0
+    "held_h": 36.2
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 8.0
+    "held_h": 8.2
    }
   ],
   "max_positions": 3,
