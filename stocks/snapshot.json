@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797669880,
- "generated_at_iso": "2026-12-19 08:44 UTC",
+ "generated_at": 1797676630,
+ "generated_at_iso": "2026-12-19 10:37 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
+  "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here’s What Happens Next",
+  "My 3 Favorite AI Semiconductor Stocks for 2027",
   "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
   "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
   "Nvidia Board Tells Senator Cory Booker It Consulted Trump Admin Officials Before Reinstating Jensen Huang As CEO: Report",
   "Where Is Alice Huang?",
   "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results.",
-  "3 Monster Stocks to Hold for the Next 20 Years",
-  "Is VGT an AI Bubble Waiting to Pop? Look at Its Top 3 Holdings.",
-  "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-  "Rapid7 (RPD) AI Security Push Puts Its Valuation Story Back In Focus",
-  "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-  "1 Major Red Flag for Apple Investors in 2027",
+  "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
+  "How Many Shares of Realty Income Would You Need to Earn $1,000 a Month?",
+  "Pfizer Just Announced Terrible News. Here's Why I'm Still Bullish on the Stock",
   "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
   "What Warren Buffett Would Say About the Micron Earnings Sell-Off (Hint: It's Bullish)",
   "A Major Data Center Project Was Paused Over Financing. Here's the Industrial Stock With the Most Backlog at Risk -- and the 1 With the Least.",
   "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
-  "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
-  "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
-  "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+  "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+  "The 2 Biggest Threats to President Donald Trump's Economy and the AI-Driven Bull Market in 2027 Are, Ironically, Trump and AI",
   "Taiwan’s record AI fundraising boom faces growing risks in 2027",
+  "OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters",
+  "9 Big Funds Bought Uber. It’s 32% Below Its High. Bargain or Trap?",
+  "BMO Raises Its Visa Target to $485. Is It Still Too Low?",
   "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+  "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
   "Darden Restaurants Stock Is Up 6.0% What's Changed After Guidance Raise",
   "Darden's Q2 2027 Earnings Call: What to Know",
   "What Is Darden Restaurants (DRI) Changing With Its Exclusive Delivery Deal?",
   "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
   "Costco, Sam’s Club finally agree on key store policy",
   "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
-  "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-  "What Visa (V) Got for Roughly $2.4 Billion",
-  "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
-  "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off"
+  "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside"
  ],
  "portfolio": {
   "cash": 853.89,
@@ -291,7 +291,7 @@
     "weight_pct": 8.1,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 40.0
+    "held_h": 41.9
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 12.0
+    "held_h": 13.9
    }
   ],
   "max_positions": 3,
