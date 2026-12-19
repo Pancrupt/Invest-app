@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797640995,
- "generated_at_iso": "2026-12-19 00:43 UTC",
+ "generated_at": 1797641082,
+ "generated_at_iso": "2026-12-19 00:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
   "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
   "Meta's AI ambitions circle back to advertising",
   "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
@@ -263,12 +264,12 @@
   "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
   "Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.",
   "Hedge Funds’ 5 Favorite Stocks Right Now",
-  "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
   "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
   "Costco, Sam’s Club finally agree on key store policy",
   "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
   "What Visa (V) Got for Roughly $2.4 Billion",
   "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
+  "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
   "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research",
   "Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap",
   "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
@@ -276,8 +277,7 @@
   "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
   "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
   "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
-  "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
-  "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys"
+  "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary"
  ],
  "portfolio": {
   "cash": 853.89,
