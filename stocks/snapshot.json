@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797713072,
- "generated_at_iso": "2026-12-19 20:44 UTC",
+ "generated_at": 1797720942,
+ "generated_at_iso": "2026-12-19 22:55 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,10 @@
   }
  },
  "news": [
+  "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
+  "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
+  "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+  "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
   "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
   "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
   "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
@@ -256,28 +260,24 @@
   "If You Had Invested $10,000 in Amazon Stock 20 Years Ago, Here's How Much You'd Have Today",
   "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
   "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
-  "All roads lead to Austin in the country's driverless era",
-  "What Atea (OB:ATEA) Holders Saw Early",
-  "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
-  "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-  "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
-  "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
-  "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+  "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+  "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
   "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+  "Toys \"R\" Us Is Back From The Dead... or is it?",
   "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
-  "Americans have moved on from hating Walmart. Here’s why",
+  "“The big drawdown is coming” — Gareth Soloway on what to do now",
+  "Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
   "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
-  "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+  "Novo's newest weapon could shake up its fight with Lilly",
   "Netflix Just Made a $4 Billion Bet. Here's Why It Could Pay Off Big Time",
+  "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
   "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
   "The Top Stocks to Double Up on for 2027",
   "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
+  "All roads lead to Austin in the country's driverless era",
   "Galaxy Digital Is Down 52% in a Year, and Mike Novogratz Is “Leaning In.” Time to Load Up?",
   "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
-  "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-  "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-  "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
-  "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?"
+  "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 24.0
+    "held_h": 26.2
    }
   ],
   "max_positions": 3,
