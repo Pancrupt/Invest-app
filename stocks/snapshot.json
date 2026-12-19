@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797636678,
- "generated_at_iso": "2026-12-18 23:31 UTC",
+ "generated_at": 1797640995,
+ "generated_at_iso": "2026-12-19 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,25 +248,25 @@
   }
  },
  "news": [
+  "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
+  "Meta's AI ambitions circle back to advertising",
+  "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
+  "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
   "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
   "Apple and 4 More Stocks Get Analyst Attention",
   "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
-  "Trump Brings Bessent, Lutnick In for ‘Unity’ Meeting Amid Feud",
-  "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-  "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-  "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
-  "Here Group Limited Q1 2027 Earnings Call Summary",
+  "Why Quantinuum Stock Popped on Friday",
+  "Warren Buffett’s Timeless Wisdom and AI’s Reality Check",
+  "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
   "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
   "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
   "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
-  "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful",
-  "Wall Street stocks rally rolls on",
-  "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+  "Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.",
   "Hedge Funds’ 5 Favorite Stocks Right Now",
   "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-  "The Bond Market Will Send You the Bill",
-  "Anthropic market cap tops $2 trillion as stock soars to record high",
   "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
+  "Costco, Sam’s Club finally agree on key store policy",
+  "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
   "What Visa (V) Got for Roughly $2.4 Billion",
   "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
   "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research",
@@ -275,9 +275,9 @@
   "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
   "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
   "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-  "Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership",
-  "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-  "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research"
+  "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
+  "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+  "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys"
  ],
  "portfolio": {
   "cash": 853.89,
@@ -291,7 +291,7 @@
     "weight_pct": 8.1,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 30.8
+    "held_h": 32.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 2.8
+    "held_h": 4.0
    }
   ],
   "max_positions": 3,

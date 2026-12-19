@@ -1,23 +1,30 @@
 {
- "ts": 1797636678,
+ "ts": 1797640995,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797636678,
-     "equity": 994.62,
-     "bench_hold": 778.02,
-     "basket_hold": 906.79
+     "log": [
+      "LINK: тейк-профит (+5.24%)",
+      "AAVE: тейк-профит (+5.24%)"
+     ],
+     "ts": 1797640995,
+     "equity": 998.08,
+     "bench_hold": 787.78,
+     "basket_hold": 921.6
     },
     "rules": {
-     "log": [],
-     "ts": 1797636678,
-     "equity": 928.15,
-     "bench_hold": 778.02,
-     "basket_hold": 906.79
+     "log": [
+      "AVAX: тейк-профит (+5.19%)",
+      "AAVE: тейк-профит (+6.58%)",
+      "купил XRP на $282"
+     ],
+     "ts": 1797640995,
+     "equity": 940.71,
+     "bench_hold": 787.78,
+     "basket_hold": 921.6
     }
    }
   },
@@ -27,14 +34,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797636678,
+     "ts": 1797640995,
      "equity": 1017.11,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797636678,
+     "ts": 1797640995,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
