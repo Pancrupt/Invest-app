@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797641082,
- "generated_at_iso": "2026-12-19 00:44 UTC",
+ "generated_at": 1797655387,
+ "generated_at_iso": "2026-12-19 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 2.07,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 1.96,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.86,
    "vs_sma50h_pct": 3.43,
    "vs_sma200h_pct": -5.89,
-   "volume_24h_vs_avg": 1.17,
+   "volume_24h_vs_avg": 1.11,
    "pct_below_7d_high": 16.76
   },
   "NVDA": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 1.51,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.12,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 1.32,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,19 +99,19 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.0,
+   "rsi14_1h": 71.1,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 9.45
   },
   "AMD": {
@@ -121,9 +121,9 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.56,
+   "vs_sma50h_pct": 14.57,
    "vs_sma200h_pct": 9.98,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
   },
   "AVGO": {
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.73,
+   "vs_sma50h_pct": 8.74,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 2.38,
    "vs_sma200h_pct": 2.04,
-   "volume_24h_vs_avg": 1.38,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 2.35
   },
   "JPM": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.59,
    "vs_sma50h_pct": 1.75,
    "vs_sma200h_pct": -4.71,
-   "volume_24h_vs_avg": 1.55,
+   "volume_24h_vs_avg": 1.22,
    "pct_below_7d_high": 13.9
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 0.46,
    "vs_sma200h_pct": 0.87,
-   "volume_24h_vs_avg": 1.11,
+   "volume_24h_vs_avg": 1.0,
    "pct_below_7d_high": 3.1
   },
   "COST": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": -2.42,
    "vs_sma200h_pct": -5.54,
-   "volume_24h_vs_avg": 1.58,
+   "volume_24h_vs_avg": 1.04,
    "pct_below_7d_high": 12.19
   },
   "PLTR": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 1.32,
    "vs_sma50h_pct": 9.86,
    "vs_sma200h_pct": 17.87,
-   "volume_24h_vs_avg": 1.26,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 1.01
   },
   "COIN": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Is VGT an AI Bubble Waiting to Pop? Look at Its Top 3 Holdings.",
+  "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+  "Rapid7 (RPD) AI Security Push Puts Its Valuation Story Back In Focus",
+  "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
+  "1 Major Red Flag for Apple Investors in 2027",
+  "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
+  "Court Rejects Meta’s Attempt to Dismiss Consumer Fraud Case",
+  "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+  "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+  "Nvidia Stock’s Recovery Is an Uphill Battle",
   "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
   "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
-  "Meta's AI ambitions circle back to advertising",
-  "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-  "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-  "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-  "Apple and 4 More Stocks Get Analyst Attention",
-  "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
-  "Why Quantinuum Stock Popped on Friday",
-  "Warren Buffett’s Timeless Wisdom and AI’s Reality Check",
-  "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
-  "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-  "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
-  "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
+  "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
+  "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+  "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
+  "Review & Preview: Santa’s Coming!",
   "Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.",
-  "Hedge Funds’ 5 Favorite Stocks Right Now",
-  "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
+  "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+  "Darden's Q2 2027 Earnings Call: What to Know",
+  "What Is Darden Restaurants (DRI) Changing With Its Exclusive Delivery Deal?",
+  "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
   "Costco, Sam’s Club finally agree on key store policy",
   "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
+  "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
   "What Visa (V) Got for Roughly $2.4 Billion",
   "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
   "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
   "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research",
   "Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap",
-  "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
-  "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
-  "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
-  "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-  "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
-  "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary"
+  "Christmas Grocery Price Check: Costco, Walmart, Wegmans, and more"
  ],
  "portfolio": {
   "cash": 853.89,
@@ -291,7 +291,7 @@
     "weight_pct": 8.1,
     "stop": 681.2514,
     "tp": 748.3176000000001,
-    "held_h": 32.0
+    "held_h": 36.0
    },
    {
     "symbol": "AVGO",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 4.0
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,
