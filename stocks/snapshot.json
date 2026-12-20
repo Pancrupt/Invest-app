@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797731231,
- "generated_at_iso": "2026-12-20 01:47 UTC",
+ "generated_at": 1797741790,
+ "generated_at_iso": "2026-12-20 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
+  "Microsoft has a $33 billion business investors may overlook",
+  "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+  "Wells Fargo resets Nvidia stock price target",
+  "Broadcom CEO sends a strong warning to Nvidia investors",
+  "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+  "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
   "Amazon Could Be the Catalyst Vistra Stock Needs",
   "Amazon loses NYC delivery fight, warns of potential $5 fee",
   "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
   "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
   "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
   "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
-  "Better AI Stock for 2027: Nvidia vs. Anthropic",
-  "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
-  "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
-  "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
-  "Here's What Nvidia's Stock Price Could Be by the End of 2027",
   "Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened",
   "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
   "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
   "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
-  "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
-  "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+  "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
   "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
-  "“The big drawdown is coming” — Gareth Soloway on what to do now",
   "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
   "Armstrong recasts Coinbase as an ‘agentic finance company’ built for AI agents",
   "Novo's newest weapon could shake up its fight with Lilly",
+  "Netflix Stock Has Fallen 45% and Trades Cheap, But Here’s Why Caution Is Warranted",
   "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
   "Netflix Just Made a $4 Billion Bet. Here's Why It Could Pay Off Big Time",
   "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
   "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
   "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
   "The Top Stocks to Double Up on for 2027",
-  "Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?",
-  "All roads lead to Austin in the country's driverless era"
+  "Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 29.0
+    "held_h": 32.0
    }
   ],
   "max_positions": 3,
