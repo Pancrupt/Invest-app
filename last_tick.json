@@ -1,5 +1,5 @@
 {
- "ts": 1797801406,
+ "ts": 1797808861,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,20 +7,19 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797801406,
-     "equity": 997.9,
-     "bench_hold": 795.66,
-     "basket_hold": 920.11
+     "ts": 1797808861,
+     "equity": 996.49,
+     "bench_hold": 789.37,
+     "basket_hold": 911.71
     },
     "rules": {
      "log": [
-      "закрыл AAVE",
-      "закрыл DOT"
+      "закрыл XRP"
      ],
-     "ts": 1797801406,
-     "equity": 933.84,
-     "bench_hold": 795.66,
-     "basket_hold": 920.11
+     "ts": 1797808861,
+     "equity": 930.78,
+     "bench_hold": 789.37,
+     "basket_hold": 911.71
     }
    }
   },
@@ -30,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797801406,
+     "ts": 1797808861,
      "equity": 1016.98,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797801406,
+     "ts": 1797808861,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
