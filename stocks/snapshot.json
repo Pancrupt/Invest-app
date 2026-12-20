@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797753231,
- "generated_at_iso": "2026-12-20 07:53 UTC",
+ "generated_at": 1797756183,
+ "generated_at_iso": "2026-12-20 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
   "AI Boom Faces New Threats As Apollo’s Torsten Slok Warns Wall Street Is Too Optimistic About 2027",
   "Microsoft and National Grid at odds over UK data centre rules",
   "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
@@ -263,10 +264,9 @@
   "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
   "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
   "Amazon Could Be the Catalyst Vistra Stock Needs",
-  "Amazon loses NYC delivery fight, warns of potential $5 fee",
-  "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
   "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
   "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
+  "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious",
   "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027",
   "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
   "Armstrong recasts Coinbase as an ‘agentic finance company’ built for AI agents",
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 35.1
+    "held_h": 36.0
    }
   ],
   "max_positions": 3,
