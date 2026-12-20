@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797776417,
- "generated_at_iso": "2026-12-20 14:20 UTC",
+ "generated_at": 1797785012,
+ "generated_at_iso": "2026-12-20 16:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 1.21,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.42,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.12,
+   "ret_1h_pct": -0.11,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.1,
+   "rsi14_1h": 71.0,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.57,
+   "vs_sma50h_pct": 14.56,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.74,
+   "vs_sma50h_pct": 8.73,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back.",
-  "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
-  "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
-  "Should China Chip Sales Optimism Require Action From Ultra Clean Holdings Stock Investors?",
-  "Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?",
-  "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant",
-  "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
-  "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
-  "Prediction: This Will Be the First Stock to Reach a $4 Trillion Valuation in 2027",
-  "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
-  "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender.",
-  "Own one of these iPhones? Claim your share of Apple's $250M",
-  "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-  "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
-  "Should You Invest $1,000 in BWX Technologies Right Now?",
-  "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
-  "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
-  "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
-  "‘$100 From 1965 Is Now a Little Over 6 Million’: Wes Moss on Why Berkshire Is Beating the S&P 4-to-1 Without Buffett",
-  "Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.",
+  "Senate passes chip export control legislation, sends package to House",
+  "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+  "What We Learned About AI in 2026",
+  "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
+  "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+  "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+  "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
+  "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
+  "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
+  "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
+  "3 AI Infrastructure Stocks With Data Center Demand in Focus",
+  "Corning Is Up 31% in a Year but Down 56% From Its June High. Time to Load Up?",
+  "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
+  "GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts",
+  "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
+  "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+  "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+  "Paychex Pays Retirees a 4.3% Yield and Has Raised Its Dividend 164% in 10 Years. Here’s What $1,000 Became",
+  "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
+  "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+  "Walmart and Costco Dominate Vanguard's Consumer Staples ETF. These 2 Smaller Holdings Could Be Better Buys.",
+  "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
+  "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Audit Push",
+  "Opinion: GLP-1s Are “the More Transformative Technology,” per Scott Galloway. Their Sales Now Top OpenAI and Anthropic Combined, He Says",
+  "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
   "Costco will do something that only happens 7 times a year",
   "Better Payments Stock for 2027: Visa or Mastercard?",
   "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
   "Is Eli Lilly Still a Buy After Its Huge Run? Here's What I'd Do Before 2027.",
-  "The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly",
-  "Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang",
-  "Costco vs. Sam’s Club vs. BJ’s: Which Membership Saves You the Most Money?",
-  "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
-  "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious",
-  "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027"
+  "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 41.6
+    "held_h": 44.0
    }
   ],
   "max_positions": 3,
