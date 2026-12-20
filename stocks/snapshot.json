@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797799388,
- "generated_at_iso": "2026-12-20 20:43 UTC",
+ "generated_at": 1797801406,
+ "generated_at_iso": "2026-12-20 21:16 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -256,7 +256,7 @@
   "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
   "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
   "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
-  "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
+  "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
   "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
   "“Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs",
   "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
@@ -264,20 +264,20 @@
   "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
   "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
   "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+  "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+  "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
   "A Retiree Who Puts $300,000 Into Three Preferred Stock Funds Gets Paid Before Common Shareholders. The Catch Is How Hard Rates Can Hit the Price",
   "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite",
-  "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
-  "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
   "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
   "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+  "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
   "Palantir CEO has a blunt message for AI copycats",
   "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
   "Walmart and Costco Dominate Vanguard's Consumer Staples ETF. These 2 Smaller Holdings Could Be Better Buys.",
   "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
   "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
   "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Audit Push",
-  "Opinion: GLP-1s Are “the More Transformative Technology,” per Scott Galloway. Their Sales Now Top OpenAI and Anthropic Combined, He Says",
-  "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway"
+  "Here’s What $100,000 in Each of 3 Restaurant Dividend Stocks Pays Retirees Every Year"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 48.0
+    "held_h": 48.5
    }
   ],
   "max_positions": 3,
