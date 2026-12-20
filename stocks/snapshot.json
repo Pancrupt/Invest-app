@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797741875,
- "generated_at_iso": "2026-12-20 04:44 UTC",
+ "generated_at": 1797753231,
+ "generated_at_iso": "2026-12-20 07:53 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 1.21,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.42,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.12,
+   "ret_1h_pct": -0.11,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.1,
+   "rsi14_1h": 71.0,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.57,
+   "vs_sma50h_pct": 14.56,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.74,
+   "vs_sma50h_pct": 8.73,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -248,6 +248,13 @@
   }
  },
  "news": [
+  "AI Boom Faces New Threats As Apollo’s Torsten Slok Warns Wall Street Is Too Optimistic About 2027",
+  "Microsoft and National Grid at odds over UK data centre rules",
+  "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+  "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+  "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
+  "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
+  "Vistra (VST) Tied To Plan For 12 Reactors And 20 Year Power Deal",
   "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
   "Microsoft has a $33 billion business investors may overlook",
   "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
@@ -258,16 +265,10 @@
   "Amazon Could Be the Catalyst Vistra Stock Needs",
   "Amazon loses NYC delivery fight, warns of potential $5 fee",
   "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
-  "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
-  "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
-  "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
-  "Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened",
-  "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
-  "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
-  "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
+  "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
   "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
-  "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
-  "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+  "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027",
+  "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
   "Armstrong recasts Coinbase as an ‘agentic finance company’ built for AI agents",
   "Novo's newest weapon could shake up its fight with Lilly",
   "Netflix Stock Has Fallen 45% and Trades Cheap, But Here’s Why Caution Is Warranted",
@@ -276,7 +277,6 @@
   "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
   "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
   "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
-  "The Top Stocks to Double Up on for 2027",
   "Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?"
  ],
  "portfolio": {
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 32.0
+    "held_h": 35.1
    }
   ],
   "max_positions": 3,
