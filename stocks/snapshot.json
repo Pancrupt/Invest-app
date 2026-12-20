@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797794053,
- "generated_at_iso": "2026-12-20 19:14 UTC",
+ "generated_at": 1797799388,
+ "generated_at_iso": "2026-12-20 20:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -249,24 +249,26 @@
  },
  "news": [
   "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+  "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
+  "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+  "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
   "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+  "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
   "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
   "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
   "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
-  "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
-  "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
+  "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
+  "“Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs",
+  "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
   "CrowdStrike leads a stock rally few saw coming",
   "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
   "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
   "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
-  "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027?",
-  "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
-  "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
   "A Retiree Who Puts $300,000 Into Three Preferred Stock Funds Gets Paid Before Common Shareholders. The Catch Is How Hard Rates Can Hit the Price",
   "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite",
   "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
   "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
-  "GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts",
+  "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
   "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
   "Palantir CEO has a blunt message for AI copycats",
   "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
@@ -275,9 +277,7 @@
   "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
   "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Audit Push",
   "Opinion: GLP-1s Are “the More Transformative Technology,” per Scott Galloway. Their Sales Now Top OpenAI and Anthropic Combined, He Says",
-  "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
-  "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway",
-  "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys"
+  "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 46.5
+    "held_h": 48.0
    }
   ],
   "max_positions": 3,
