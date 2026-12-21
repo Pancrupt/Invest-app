@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797813874,
- "generated_at_iso": "2026-12-21 00:44 UTC",
+ "generated_at": 1797828197,
+ "generated_at_iso": "2026-12-21 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.19,
+   "volume_24h_vs_avg": 1.21,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.4,
+   "volume_24h_vs_avg": 1.42,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.12,
+   "ret_1h_pct": -0.11,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.89,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.02,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.1,
+   "rsi14_1h": 71.0,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.57,
+   "vs_sma50h_pct": 14.56,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.74,
+   "vs_sma50h_pct": 8.73,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.13,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+  "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+  "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+  "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+  "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+  "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+  "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
+  "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
+  "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
   "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
   "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
-  "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
-  "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-  "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
-  "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
-  "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
-  "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
-  "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
-  "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-  "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
-  "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
-  "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
-  "“Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs",
-  "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
-  "CrowdStrike leads a stock rally few saw coming",
-  "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
-  "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
-  "A Retiree Who Puts $300,000 Into Three Preferred Stock Funds Gets Paid Before Common Shareholders. The Catch Is How Hard Rates Can Hit the Price",
+  "A Once-in-a-Decade Opportunity: 1 Dividend King Trading at Its Lowest Price Since 2013",
+  "Jim Cramer names 3 crushed stocks to buy amid market sell-off",
+  "Asian stocks start week on front foot to extend rebound",
+  "5 Blue-Chip Dividend Stocks I Think Are Worth Holding for 2027 and Beyond",
+  "Elon Musk sends strong warning to U.S. on China’s solar surge",
+  "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+  "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
+  "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
+  "JPMorgan Chase’s $32 Billion Cushion Against Bad Loans",
+  "Netflix ‘paywalled’ World Cup is no different than sports airing on cable",
   "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
   "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+  "Why Eli Lilly Stock Looks Risky and a Tough Competitor Seems to Be a Better Choice",
+  "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
   "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
   "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
   "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
   "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
   "Palantir CEO has a blunt message for AI copycats",
-  "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
-  "Walmart and Costco Dominate Vanguard's Consumer Staples ETF. These 2 Smaller Holdings Could Be Better Buys.",
-  "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday"
+  "Here’s What $100,000 in Each of 3 Restaurant Dividend Stocks Pays Retirees Every Year"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 52.0
+    "held_h": 56.0
    }
   ],
   "max_positions": 3,

@@ -1,23 +1,25 @@
 {
- "ts": 1797813874,
+ "ts": 1797828197,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797813874,
-     "equity": 996.25,
-     "bench_hold": 786.24,
-     "basket_hold": 907.11
+     "log": [
+      "UNI: вышел срок удержания (-1.29%)"
+     ],
+     "ts": 1797828197,
+     "equity": 996.07,
+     "bench_hold": 777.08,
+     "basket_hold": 905.67
     },
     "rules": {
      "log": [],
-     "ts": 1797813874,
+     "ts": 1797828197,
      "equity": 930.78,
-     "bench_hold": 786.24,
-     "basket_hold": 907.11
+     "bench_hold": 777.08,
+     "basket_hold": 905.67
     }
    }
   },
@@ -27,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797813874,
+     "ts": 1797828197,
      "equity": 1016.98,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797813874,
+     "ts": 1797828197,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
