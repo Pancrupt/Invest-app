@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797808861,
- "generated_at_iso": "2026-12-20 23:21 UTC",
+ "generated_at": 1797813792,
+ "generated_at_iso": "2026-12-21 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -249,7 +249,6 @@
  },
  "news": [
   "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-  "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
   "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
   "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
   "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
@@ -258,6 +257,7 @@
   "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
   "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
   "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+  "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
   "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
   "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
   "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 50.6
+    "held_h": 52.0
    }
   ],
   "max_positions": 3,

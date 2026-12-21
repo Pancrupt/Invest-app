@@ -1,5 +1,5 @@
 {
- "ts": 1797808861,
+ "ts": 1797813792,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797808861,
-     "equity": 996.49,
-     "bench_hold": 789.37,
-     "basket_hold": 911.71
+     "ts": 1797813792,
+     "equity": 996.21,
+     "bench_hold": 786.17,
+     "basket_hold": 907.2
     },
     "rules": {
-     "log": [
-      "закрыл XRP"
-     ],
-     "ts": 1797808861,
+     "log": [],
+     "ts": 1797813792,
      "equity": 930.78,
-     "bench_hold": 789.37,
-     "basket_hold": 911.71
+     "bench_hold": 786.17,
+     "basket_hold": 907.2
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797808861,
+     "ts": 1797813792,
      "equity": 1016.98,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
     },
     "rules": {
      "log": [],
-     "ts": 1797808861,
+     "ts": 1797813792,
      "equity": 1023.1,
      "bench_hold": 1010.97,
      "basket_hold": 1037.94
