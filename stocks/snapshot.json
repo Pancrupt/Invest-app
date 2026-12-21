@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797828293,
- "generated_at_iso": "2026-12-21 04:44 UTC",
+ "generated_at": 1797830083,
+ "generated_at_iso": "2026-12-21 05:14 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.51,
    "vs_sma50h_pct": 2.86,
    "vs_sma200h_pct": 0.14,
-   "volume_24h_vs_avg": 1.21,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 3.77
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.8,
    "vs_sma200h_pct": 3.42,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.98,
    "pct_below_7d_high": 0.56
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 1.07,
    "vs_sma200h_pct": -2.68,
-   "volume_24h_vs_avg": 1.42,
+   "volume_24h_vs_avg": 1.4,
    "pct_below_7d_high": 6.44
   },
   "MSFT": {
@@ -63,12 +63,12 @@
    "atr1h_pct": 1.66,
    "vs_sma50h_pct": 9.95,
    "vs_sma200h_pct": -3.39,
-   "volume_24h_vs_avg": 0.91,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 21.44
   },
   "AMZN": {
    "price": 264.380005,
-   "ret_1h_pct": -0.11,
+   "ret_1h_pct": -0.12,
    "ret_24h_pct": 4.21,
    "ret_7d_pct": -0.5,
    "rsi14_1h": 78.6,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.81,
    "vs_sma50h_pct": 4.01,
    "vs_sma200h_pct": 0.02,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 6.79
   },
   "META": {
@@ -99,15 +99,15 @@
    "atr1h_pct": 1.02,
    "vs_sma50h_pct": 4.77,
    "vs_sma200h_pct": 11.39,
-   "volume_24h_vs_avg": 0.89,
+   "volume_24h_vs_avg": 0.9,
    "pct_below_7d_high": 0.55
   },
   "TSLA": {
    "price": 393.329987,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 7.08,
    "ret_7d_pct": 0.4,
-   "rsi14_1h": 71.0,
+   "rsi14_1h": 71.1,
    "atr1h_pct": 1.23,
    "vs_sma50h_pct": 7.4,
    "vs_sma200h_pct": 2.97,
@@ -121,7 +121,7 @@
    "ret_7d_pct": -3.98,
    "rsi14_1h": 72.6,
    "atr1h_pct": 1.96,
-   "vs_sma50h_pct": 14.56,
+   "vs_sma50h_pct": 14.57,
    "vs_sma200h_pct": 9.98,
    "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 8.22
@@ -133,9 +133,9 @@
    "ret_7d_pct": 12.87,
    "rsi14_1h": 65.8,
    "atr1h_pct": 1.54,
-   "vs_sma50h_pct": 8.73,
+   "vs_sma50h_pct": 8.74,
    "vs_sma200h_pct": 16.38,
-   "volume_24h_vs_avg": 1.12,
+   "volume_24h_vs_avg": 1.13,
    "pct_below_7d_high": 1.01
   },
   "NFLX": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Nvidia stock faces an $80 billion question",
   "Amazon’s drone delivery bet raises a new dilemma for NYC",
   "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
   "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
@@ -256,7 +257,7 @@
   "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
   "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
   "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
-  "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+  "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
   "A Once-in-a-Decade Opportunity: 1 Dividend King Trading at Its Lowest Price Since 2013",
   "Jim Cramer names 3 crushed stocks to buy amid market sell-off",
   "Asian stocks start week on front foot to extend rebound",
@@ -266,6 +267,7 @@
   "Bernie Sanders Says 'Extraordinary Danger' to Humanity Demands AI Nationalization: Calls Out 'Irresponsible and Greedy Big Tech Oligarchs'",
   "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
   "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
+  "ARK Trimmed ‘Lower-Conviction’ Crypto Stocks During Quantum Rout — Cathie Wood Says It Should Have Sold More",
   "JPMorgan Chase’s $32 Billion Cushion Against Bad Loans",
   "Netflix ‘paywalled’ World Cup is no different than sports airing on cable",
   "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
@@ -275,9 +277,7 @@
   "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
   "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
   "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
-  "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
-  "Palantir CEO has a blunt message for AI copycats",
-  "Here’s What $100,000 in Each of 3 Restaurant Dividend Stocks Pays Retirees Every Year"
+  "Chip Stocks Are the Cheapest vs. the Market in 30 Years"
  ],
  "portfolio": {
   "cash": 935.73,
@@ -291,7 +291,7 @@
     "weight_pct": 8.0,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 56.0
+    "held_h": 56.5
    }
   ],
   "max_positions": 3,
