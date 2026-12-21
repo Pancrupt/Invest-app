@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797828197,
- "generated_at_iso": "2026-12-21 04:43 UTC",
+ "generated_at": 1797828293,
+ "generated_at_iso": "2026-12-21 04:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Amazon’s drone delivery bet raises a new dilemma for NYC",
   "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
   "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
   "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
@@ -256,14 +257,13 @@
   "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
   "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
   "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-  "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
-  "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
   "A Once-in-a-Decade Opportunity: 1 Dividend King Trading at Its Lowest Price Since 2013",
   "Jim Cramer names 3 crushed stocks to buy amid market sell-off",
   "Asian stocks start week on front foot to extend rebound",
   "5 Blue-Chip Dividend Stocks I Think Are Worth Holding for 2027 and Beyond",
   "Elon Musk sends strong warning to U.S. on China’s solar surge",
   "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+  "Bernie Sanders Says 'Extraordinary Danger' to Humanity Demands AI Nationalization: Calls Out 'Irresponsible and Greedy Big Tech Oligarchs'",
   "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
   "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
   "JPMorgan Chase’s $32 Billion Cushion Against Bad Loans",
