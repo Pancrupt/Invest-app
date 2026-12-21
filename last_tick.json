@@ -1,23 +1,25 @@
 {
- "ts": 1797871518,
+ "ts": 1797885806,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797871518,
-     "equity": 995.01,
-     "bench_hold": 771.33,
-     "basket_hold": 880.62
+     "log": [
+      "LINK: стоп-лосс (-3.49%)"
+     ],
+     "ts": 1797885806,
+     "equity": 994.58,
+     "bench_hold": 759.79,
+     "basket_hold": 870.45
     },
     "rules": {
      "log": [],
-     "ts": 1797871518,
+     "ts": 1797885806,
      "equity": 930.78,
-     "bench_hold": 771.33,
-     "basket_hold": 880.62
+     "bench_hold": 759.79,
+     "basket_hold": 870.45
     }
    }
   },
@@ -26,20 +28,22 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил GOOGL на $102"
-     ],
-     "ts": 1797871518,
-     "equity": 1017.09,
-     "bench_hold": 1013.86,
-     "basket_hold": 1042.77
+     "log": [],
+     "ts": 1797885806,
+     "equity": 1017.44,
+     "bench_hold": 1016.36,
+     "basket_hold": 1045.56
     },
     "rules": {
-     "log": [],
-     "ts": 1797871518,
-     "equity": 1024.38,
-     "bench_hold": 1013.86,
-     "basket_hold": 1042.77
+     "log": [
+      "AVGO: вышел срок удержания (+0.99%)",
+      "TSLA: вышел срок удержания (+1.05%)",
+      "купил PLTR на $308"
+     ],
+     "ts": 1797885806,
+     "equity": 1025.44,
+     "bench_hold": 1016.36,
+     "basket_hold": 1045.56
     }
    }
   }
