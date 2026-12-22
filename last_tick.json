@@ -1,5 +1,5 @@
 {
- "ts": 1797957780,
+ "ts": 1797957875,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797957780,
+     "ts": 1797957875,
      "equity": 994.58,
-     "bench_hold": 773.8,
-     "basket_hold": 867.62
+     "bench_hold": 773.93,
+     "basket_hold": 868.28
     },
     "rules": {
      "log": [],
-     "ts": 1797957780,
+     "ts": 1797957875,
      "equity": 930.78,
-     "bench_hold": 773.8,
-     "basket_hold": 867.62
+     "bench_hold": 773.93,
+     "basket_hold": 868.28
     }
    }
   },
@@ -27,19 +27,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1797957780,
-     "equity": 1013.12,
-     "bench_hold": 1010.19,
-     "basket_hold": 1034.51
+     "ts": 1797957875,
+     "equity": 1013.2,
+     "bench_hold": 1010.09,
+     "basket_hold": 1034.53
     },
     "rules": {
-     "log": [
-      "купил SPY на $306"
-     ],
-     "ts": 1797957780,
-     "equity": 1020.0,
-     "bench_hold": 1010.19,
-     "basket_hold": 1034.51
+     "log": [],
+     "ts": 1797957875,
+     "equity": 1020.05,
+     "bench_hold": 1010.09,
+     "basket_hold": 1034.53
     }
    }
   }
