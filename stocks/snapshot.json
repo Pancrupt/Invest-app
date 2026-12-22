@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797938371,
- "generated_at_iso": "2026-12-22 11:19 UTC",
+ "generated_at": 1797943399,
+ "generated_at_iso": "2026-12-22 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "AI backlash is going mainstream — and things are actually getting done",
-  "Tesla: 3 wild events that defined an eventful 2026",
-  "Big Tech's AI spending kept growing this year: Chart",
-  "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
-  "This Is Amazon's Secret Weapon for 2027",
-  "CrowdStrike Jumped 6% After Doubling In A Year",
-  "We need to think about an economy without car-making",
-  "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus",
-  "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
-  "The 1 Warren Buffett-Approved Investment to Buy Before 2027. (It Could Turn $1,000 Now into $1 Million Down the Road.)",
-  "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
-  "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
-  "Market Chatter: Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
-  "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
-  "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
-  "MP Materials Jumps On China’s Mineral Curbs, Then Fades",
-  "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
-  "Intel lands China AI chip commitments potentially worth over $20 billion - report",
-  "European stocks extend gains but Asia struggles",
-  "LG Electronics broadens Google automotive software partnership",
-  "ASML Says MATCH Act Could Disrupt Chip Supply Chains As Shares Fall After House Vote",
-  "Wedbush sees Coinbase exchange restructuring as positive, maintains $127 target",
-  "European stocks tick higher with gains broad-based despite ASML slide",
-  "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?",
-  "What Could Metrology Growth Mean For ASML Holding (ENXTAM:ASML)?",
-  "Better Buy for 2027: Amazon vs Costco",
-  "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
-  "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
-  "Kakao Pay and Coinbase to explore won-backed stablecoin",
-  "JP Morgan picks seven European internet stocks for 2027"
+  "Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know",
+  "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
+  "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now",
+  "Broadcom Soars 15% in a Week as Chips Rebound. It’s Levered to Anthropic, and “Anthropic Eats the World,” per CNBC",
+  "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+  "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 7.",
+  "Jensen Huang Told Congress That Nvidia May Rent Chips to Some Customers Instead of Selling Them. Here's the Risk for Shareholders.",
+  "How Jensen Huang’s Apology to Employees Changes the Nvidia Story",
+  "What the Partial Collapse of a $45 Billion Anthropic Data Center Signals for the AI Buildout",
+  "Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming",
+  "Uber Keeps Sliding: Why Rosenblatt Still Sees 57% Upside",
+  "Is AMD a Buy for 2027? Here's What I'll Be Watching (Hint: It's Not AI Chip Sales).",
+  "Do new U.S. chip export controls create a buy setup or more risk?",
+  "Intel Stock Dips Even as China AI Chip Pledges Top 2 Million",
+  "Oracle Is Up 28% in About a Week. Can It Get Back to $170?",
+  "Fund Managers’ No. 2 Tail Risk Is an “AI Hyperscaler Credit Event,” per BofA. That’s a Big Risk for Oracle",
+  "Kevin Warsh May Kill the Fed’s Dot Plot. It Was Badly Wrong in 6 of 14 Years",
+  "Alphabet's Search Still Pays For Its AI Build-Out",
+  "Anthropic blocks AI research on Claude, but not for itself",
+  "Could Dell Stock Fall 40% Again?",
+  "US holiday retail spending rose 5% as online sales picked up, Visa says",
+  "HCLTech launches AMD AI Factory Hub",
+  "Everest Medicines to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "What's in the World's Shopping Cart? Visa Finds U.S. Holiday Spending Grew 5.0%",
+  "Uber Stock Fell 24% As Robotaxis Circle Its Rides",
+  "Von der Leyen Pushes Back as Match Act Sends ASML Stock Down 4.5%",
+  "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
+  "ASML Sticks With 30% Expansion Plan Despite China Sales Risks",
+  "Morgan Stanley Sees a $15.7 Billion Catalyst for Broadcom Stock",
+  "DRI Q2 Earnings Call Highlights Uber Deal and Sales Momentum"
  ],
  "portfolio": {
   "cash": 752.61,
@@ -291,7 +291,7 @@
     "weight_pct": 8.2,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 86.6
+    "held_h": 88.0
    },
    {
     "symbol": "GOOGL",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 18.6
+    "held_h": 20.0
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 14.6
+    "held_h": 16.0
    }
   ],
   "max_positions": 3,
