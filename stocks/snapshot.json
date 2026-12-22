@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797914575,
- "generated_at_iso": "2026-12-22 04:42 UTC",
+ "generated_at": 1797914658,
+ "generated_at_iso": "2026-12-22 04:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.44,
    "vs_sma50h_pct": 2.97,
    "vs_sma200h_pct": 0.81,
-   "volume_24h_vs_avg": 1.06,
+   "volume_24h_vs_avg": 1.07,
    "pct_below_7d_high": 1.35
   },
   "QQQ": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": 2.44,
    "vs_sma200h_pct": -1.37,
-   "volume_24h_vs_avg": 1.33,
+   "volume_24h_vs_avg": 1.34,
    "pct_below_7d_high": 5.11
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": -2.43,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 21.25
   },
   "AMZN": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.05,
    "ret_24h_pct": 7.8,
    "ret_7d_pct": 4.52,
-   "rsi14_1h": 74.6,
+   "rsi14_1h": 74.4,
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": 4.66,
    "vs_sma200h_pct": 4.41,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.9,
    "vs_sma50h_pct": 4.57,
    "vs_sma200h_pct": 12.44,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 0.92,
    "pct_below_7d_high": 1.85
   },
   "TSLA": {
@@ -122,20 +122,20 @@
    "rsi14_1h": 57.7,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 9.96,
-   "vs_sma200h_pct": 8.38,
+   "vs_sma200h_pct": 8.37,
    "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 9.92
   },
   "AVGO": {
    "price": 399.790009,
-   "ret_1h_pct": -0.03,
+   "ret_1h_pct": -0.05,
    "ret_24h_pct": 10.28,
    "ret_7d_pct": 19.81,
-   "rsi14_1h": 77.0,
+   "rsi14_1h": 76.8,
    "atr1h_pct": 1.32,
    "vs_sma50h_pct": 8.23,
    "vs_sma200h_pct": 18.06,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 1.08,
    "pct_below_7d_high": 0.8
   },
   "NFLX": {
@@ -236,7 +236,7 @@
   },
   "ASML": {
    "price": 1408.560059,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": -0.01,
    "ret_24h_pct": 6.06,
    "ret_7d_pct": -0.95,
    "rsi14_1h": 55.9,
@@ -267,7 +267,7 @@
   "Asian shares mostly fall after US approves chip exports controls on China",
   "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
   "Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92%",
-  "Binance Irish holding company reports €2.8 billion pre-tax profit",
+  "Binance Irish holding company reports €2.8 billion pre-tax profit in 2025",
   "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
   "Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific",
   "How World Cup Rights Will Impact Netflix (NFLX) Investors",
