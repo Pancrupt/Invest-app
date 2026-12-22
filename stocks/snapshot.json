@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797914658,
- "generated_at_iso": "2026-12-22 04:44 UTC",
+ "generated_at": 1797928981,
+ "generated_at_iso": "2026-12-22 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Howard Lutnick gives Nvidia stock investors a reason to cheer",
-  "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
-  "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-  "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
-  "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
-  "Here's What I'm Doing to Prepare for the Next Bear Market",
-  "Nvidia faces uncertain future as Senate targets AI exports",
-  "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-  "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
-  "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal",
-  "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
-  "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
-  "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-  "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-  "Why Beyond Meat Stock Skyrocketed by Almost 10% Today",
-  "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
-  "Asian shares mostly fall after US approves chip exports controls on China",
-  "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+  "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
+  "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
+  "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
+  "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
+  "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
+  "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+  "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
+  "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+  "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
+  "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
+  "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
+  "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+  "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
+  "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup",
+  "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+  "Asian stocks take a pause as global rebound runs out of steam",
+  "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic",
+  "Is Broadcom a Millionaire-Maker Stock?",
+  "JP Morgan picks seven European internet stocks for 2027",
   "Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92%",
+  "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
   "Binance Irish holding company reports €2.8 billion pre-tax profit in 2025",
+  "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
   "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+  "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
   "Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific",
+  "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
   "How World Cup Rights Will Impact Netflix (NFLX) Investors",
   "Coinbase swaps ID verification vendor after another data breach",
-  "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
-  "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-  "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
-  "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
-  "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-  "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation"
+  "MoonPay rolls out stablecoin-powered Visa card service"
  ],
  "portfolio": {
   "cash": 752.61,
@@ -291,7 +291,7 @@
     "weight_pct": 8.2,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 80.0
+    "held_h": 84.0
    },
    {
     "symbol": "GOOGL",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 12.0
+    "held_h": 16.0
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 8.0
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
