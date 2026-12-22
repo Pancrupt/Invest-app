@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797911283,
- "generated_at_iso": "2026-12-22 03:48 UTC",
+ "generated_at": 1797914575,
+ "generated_at_iso": "2026-12-22 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.44,
    "vs_sma50h_pct": 2.97,
    "vs_sma200h_pct": 0.81,
-   "volume_24h_vs_avg": 1.07,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 1.35
   },
   "QQQ": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": 2.44,
    "vs_sma200h_pct": -1.37,
-   "volume_24h_vs_avg": 1.34,
+   "volume_24h_vs_avg": 1.33,
    "pct_below_7d_high": 5.11
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": -2.43,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 21.25
   },
   "AMZN": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.05,
    "ret_24h_pct": 7.8,
    "ret_7d_pct": 4.52,
-   "rsi14_1h": 74.4,
+   "rsi14_1h": 74.6,
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": 4.66,
    "vs_sma200h_pct": 4.41,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.9,
    "vs_sma50h_pct": 4.57,
    "vs_sma200h_pct": 12.44,
-   "volume_24h_vs_avg": 0.92,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 1.85
   },
   "TSLA": {
@@ -122,20 +122,20 @@
    "rsi14_1h": 57.7,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 9.96,
-   "vs_sma200h_pct": 8.37,
+   "vs_sma200h_pct": 8.38,
    "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 9.92
   },
   "AVGO": {
    "price": 399.790009,
-   "ret_1h_pct": -0.05,
+   "ret_1h_pct": -0.03,
    "ret_24h_pct": 10.28,
    "ret_7d_pct": 19.81,
-   "rsi14_1h": 76.8,
+   "rsi14_1h": 77.0,
    "atr1h_pct": 1.32,
    "vs_sma50h_pct": 8.23,
    "vs_sma200h_pct": 18.06,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 1.09,
    "pct_below_7d_high": 0.8
   },
   "NFLX": {
@@ -236,7 +236,7 @@
   },
   "ASML": {
    "price": 1408.560059,
-   "ret_1h_pct": -0.01,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 6.06,
    "ret_7d_pct": -0.95,
    "rsi14_1h": 55.9,
@@ -248,6 +248,8 @@
   }
  },
  "news": [
+  "Howard Lutnick gives Nvidia stock investors a reason to cheer",
+  "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
   "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
   "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
   "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
@@ -255,27 +257,25 @@
   "Nvidia faces uncertain future as Senate targets AI exports",
   "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
   "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
-  "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
-  "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-  "The detail missing from data-center builder's $45B pause",
-  "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-  "3 Nuclear Energy Stocks for AI Data Center Power",
+  "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal",
+  "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
   "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
   "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
   "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
   "Why Beyond Meat Stock Skyrocketed by Almost 10% Today",
-  "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031",
   "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
-  "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+  "Asian shares mostly fall after US approves chip exports controls on China",
+  "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+  "Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92%",
   "Binance Irish holding company reports €2.8 billion pre-tax profit",
   "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
   "Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific",
   "How World Cup Rights Will Impact Netflix (NFLX) Investors",
   "Coinbase swaps ID verification vendor after another data breach",
   "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
+  "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
   "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
   "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
-  "Congress Passes Bills to Curb China's Access to AI Chips",
   "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
   "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation"
  ],
@@ -291,7 +291,7 @@
     "weight_pct": 8.2,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 79.1
+    "held_h": 80.0
    },
    {
     "symbol": "GOOGL",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 11.0
+    "held_h": 12.0
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 7.1
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,
