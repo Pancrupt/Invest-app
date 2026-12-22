@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16",
-  "notes": "Bot może startować sam po włączeniu komputera, także gdy nikt nie zaloguje się do Windows (np. po aktualizacji Windows albo zaniku prądu). Komenda /autostart (kierownik lub właściciel): przycisk «⚙️ Ustaw autostart», na komputerze bota trzeba raz nacisnąć «Tak» w oknie Windows. Przy okazji komputer przestaje się usypiać przy zasilaniu z sieci. Wyłączenie: /autostart off. Zawiera wszystkie wcześniejsze zmiany.",
-  "zip": "aktualizacja-20261216.zip",
-  "sha256": "506aa9123d017712717a20424dc0fe477a34fac5847f837e0229f90434a77e26"
+  "version": "2026-12-22",
+  "notes": "W tabeli dyspozycji jest nowy przycisk «🌴 Urlop — wyślij wniosek»: pracownik podaje daty, a wniosek trafia do kierownika do zatwierdzenia, tak jak dotąd. Zawiera wszystkie wcześniejsze zmiany.",
+  "zip": "aktualizacja-20261222.zip",
+  "sha256": "fce06b2bddeccc3f94e14a4d873582a828594100127d4742a74d1e68c0ef939b"
 }
