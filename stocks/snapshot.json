@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797929078,
- "generated_at_iso": "2026-12-22 08:44 UTC",
+ "generated_at": 1797938371,
+ "generated_at_iso": "2026-12-22 11:19 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
-  "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
-  "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
-  "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
-  "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
-  "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-  "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
-  "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
-  "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
-  "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
-  "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
-  "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
-  "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
-  "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup",
-  "Asian stocks take a pause as global rebound runs out of steam",
-  "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic",
-  "Is Broadcom a Millionaire-Maker Stock?",
-  "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
-  "JP Morgan picks seven European internet stocks for 2027",
-  "Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92%",
-  "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
-  "Binance Irish holding company reports €2.8 billion pre-tax profit in 2025",
-  "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
-  "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
-  "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-  "Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific",
-  "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-  "How World Cup Rights Will Impact Netflix (NFLX) Investors",
-  "Coinbase swaps ID verification vendor after another data breach",
-  "MoonPay rolls out stablecoin-powered Visa card service"
+  "AI backlash is going mainstream — and things are actually getting done",
+  "Tesla: 3 wild events that defined an eventful 2026",
+  "Big Tech's AI spending kept growing this year: Chart",
+  "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+  "This Is Amazon's Secret Weapon for 2027",
+  "CrowdStrike Jumped 6% After Doubling In A Year",
+  "We need to think about an economy without car-making",
+  "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus",
+  "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
+  "The 1 Warren Buffett-Approved Investment to Buy Before 2027. (It Could Turn $1,000 Now into $1 Million Down the Road.)",
+  "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
+  "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+  "Market Chatter: Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
+  "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
+  "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
+  "MP Materials Jumps On China’s Mineral Curbs, Then Fades",
+  "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
+  "Intel lands China AI chip commitments potentially worth over $20 billion - report",
+  "European stocks extend gains but Asia struggles",
+  "LG Electronics broadens Google automotive software partnership",
+  "ASML Says MATCH Act Could Disrupt Chip Supply Chains As Shares Fall After House Vote",
+  "Wedbush sees Coinbase exchange restructuring as positive, maintains $127 target",
+  "European stocks tick higher with gains broad-based despite ASML slide",
+  "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?",
+  "What Could Metrology Growth Mean For ASML Holding (ENXTAM:ASML)?",
+  "Better Buy for 2027: Amazon vs Costco",
+  "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
+  "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
+  "Kakao Pay and Coinbase to explore won-backed stablecoin",
+  "JP Morgan picks seven European internet stocks for 2027"
  ],
  "portfolio": {
   "cash": 752.61,
@@ -291,7 +291,7 @@
     "weight_pct": 8.2,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 84.0
+    "held_h": 86.6
    },
    {
     "symbol": "GOOGL",
@@ -301,7 +301,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 16.0
+    "held_h": 18.6
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 12.0
+    "held_h": 14.6
    }
   ],
   "max_positions": 3,
