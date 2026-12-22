@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797892160,
- "generated_at_iso": "2026-12-21 22:29 UTC",
+ "generated_at": 1797900225,
+ "generated_at_iso": "2026-12-22 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.44,
    "vs_sma50h_pct": 2.97,
    "vs_sma200h_pct": 0.81,
-   "volume_24h_vs_avg": 1.46,
+   "volume_24h_vs_avg": 1.31,
    "pct_below_7d_high": 1.35
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.58,
    "vs_sma50h_pct": 3.96,
    "vs_sma200h_pct": 3.44,
-   "volume_24h_vs_avg": 1.23,
+   "volume_24h_vs_avg": 1.18,
    "pct_below_7d_high": 0.53
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": 2.44,
    "vs_sma200h_pct": -1.37,
-   "volume_24h_vs_avg": 1.64,
+   "volume_24h_vs_avg": 1.62,
    "pct_below_7d_high": 5.11
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.85,
    "vs_sma50h_pct": 4.42,
    "vs_sma200h_pct": -3.94,
-   "volume_24h_vs_avg": 1.27,
+   "volume_24h_vs_avg": 1.62,
    "pct_below_7d_high": 14.76
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.6,
    "vs_sma50h_pct": 8.36,
    "vs_sma200h_pct": -2.43,
-   "volume_24h_vs_avg": 1.25,
+   "volume_24h_vs_avg": 1.21,
    "pct_below_7d_high": 21.25
   },
   "AMZN": {
@@ -71,11 +71,11 @@
    "ret_1h_pct": 0.05,
    "ret_24h_pct": 7.8,
    "ret_7d_pct": 4.52,
-   "rsi14_1h": 74.4,
+   "rsi14_1h": 74.6,
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": 4.66,
    "vs_sma200h_pct": 4.41,
-   "volume_24h_vs_avg": 1.22,
+   "volume_24h_vs_avg": 0.99,
    "pct_below_7d_high": 1.62
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.94,
    "vs_sma50h_pct": 5.82,
    "vs_sma200h_pct": 2.71,
-   "volume_24h_vs_avg": 0.97,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 3.97
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.9,
    "vs_sma50h_pct": 4.57,
    "vs_sma200h_pct": 12.44,
-   "volume_24h_vs_avg": 0.92,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 1.85
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.21,
    "vs_sma50h_pct": 5.13,
    "vs_sma200h_pct": 2.35,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 9.95
   },
   "AMD": {
@@ -122,20 +122,20 @@
    "rsi14_1h": 57.7,
    "atr1h_pct": 1.68,
    "vs_sma50h_pct": 9.96,
-   "vs_sma200h_pct": 8.37,
-   "volume_24h_vs_avg": 0.75,
+   "vs_sma200h_pct": 8.38,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 9.92
   },
   "AVGO": {
    "price": 399.790009,
-   "ret_1h_pct": -0.05,
+   "ret_1h_pct": -0.03,
    "ret_24h_pct": 10.28,
    "ret_7d_pct": 19.81,
-   "rsi14_1h": 76.8,
+   "rsi14_1h": 77.0,
    "atr1h_pct": 1.32,
    "vs_sma50h_pct": 8.23,
    "vs_sma200h_pct": 18.06,
-   "volume_24h_vs_avg": 1.14,
+   "volume_24h_vs_avg": 1.28,
    "pct_below_7d_high": 0.8
   },
   "NFLX": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.52,
    "vs_sma50h_pct": -0.03,
    "vs_sma200h_pct": -4.37,
-   "volume_24h_vs_avg": 0.85,
+   "volume_24h_vs_avg": 0.92,
    "pct_below_7d_high": 9.03
   },
   "LLY": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.74,
    "vs_sma50h_pct": -1.75,
    "vs_sma200h_pct": -5.33,
-   "volume_24h_vs_avg": 1.37,
+   "volume_24h_vs_avg": 1.28,
    "pct_below_7d_high": 10.41
   },
   "PLTR": {
@@ -236,7 +236,7 @@
   },
   "ASML": {
    "price": 1408.560059,
-   "ret_1h_pct": -0.01,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 6.06,
    "ret_7d_pct": -0.95,
    "rsi14_1h": 55.9,
@@ -248,36 +248,35 @@
   }
  },
  "news": [
-  "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-  "Stocks close higher to start the holiday week",
-  "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
-  "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
-  "Cybersecurity firm warns iPhone users to act now to avoid hacks",
-  "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
-  "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
-  "Bill Ackman Just Called Stocks 'Stupid Cheap.' Here Are the Billionaire's 3 Biggest Bets",
-  "Nvidia’s AI chips could soon face new requirement",
-  "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
-  "Stock markets rise on AI bounceback as US mulls export controls",
+  "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+  "3 Nuclear Energy Stocks for AI Data Center Power",
+  "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+  "See The Metropolitan, the redevelopment of Metrocenter",
+  "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
+  "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
+  "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+  "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+  "Congress Passes Bills to Curb China's Access to AI Chips",
+  "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+  "Why Mineralys Therapeutics Zoomed More Than 8% Higher Today",
+  "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
   "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
-  "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
-  "SpaceX launches Starship 16 following fuel leak delay",
-  "Anthropic vs. Palantir: Which Valuation Is Harder to Justify?",
+  "Data Centers Are “Not Building Fast Enough” for Micron, and an 87% Margin Can’t Fix It",
+  "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
   "He’s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires",
-  "Why Sandisk Stock Is Still Going Down",
-  "Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth",
-  "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-  "Why Berkshire is betting on Delta’s premium-airline model",
-  "Coinbase CEO believes speculative phase for crypto, bitcoin, DeFi is finally over",
-  "Uber will match government's $1,000 Trump Account contributions for drivers' children",
+  "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+  "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+  "Coinbase swaps ID verification vendor after another data breach",
+  "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
+  "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+  "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
   "Give the Gift of Dining Out with the New OpenTable Visa Gift Card",
   "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
+  "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
   "Costco gets $489M in tariff refunds. Here's what's cheaper",
   "GMR Solutions Inc. to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
-  "Is Coinbase Giving Up on Altcoins? CEO Hints at Major Business Shift",
-  "Visa (V) Remains Sole Card Network In Nine Regional Markets"
+  "Buy Disney (DIS) Stock for Higher Highs?",
+  "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?"
  ],
  "portfolio": {
   "cash": 752.61,
@@ -291,7 +290,7 @@
     "weight_pct": 8.2,
     "stop": 373.47184999999996,
     "tp": 420.40024999999997,
-    "held_h": 73.7
+    "held_h": 76.0
    },
    {
     "symbol": "GOOGL",
@@ -301,7 +300,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 5.7
+    "held_h": 8.0
    },
    {
     "symbol": "PLTR",
@@ -311,7 +310,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 1.7
+    "held_h": 4.0
    }
   ],
   "max_positions": 3,
