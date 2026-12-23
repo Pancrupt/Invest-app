@@ -1,5 +1,5 @@
 {
- "ts": 1798058011,
+ "ts": 1798058589,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,19 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798058011,
-     "equity": 994.02,
-     "bench_hold": 803.98,
-     "basket_hold": 897.95
+     "ts": 1798058589,
+     "equity": 994.67,
+     "bench_hold": 805.56,
+     "basket_hold": 901.12
     },
     "rules": {
      "log": [
-      "купил XRP на $274"
+      "купил BTC на $274"
      ],
-     "ts": 1798058011,
-     "equity": 911.85,
-     "bench_hold": 803.98,
-     "basket_hold": 897.95
+     "ts": 1798058589,
+     "equity": 913.26,
+     "bench_hold": 805.56,
+     "basket_hold": 901.12
     }
    }
   },
@@ -29,17 +29,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798058011,
-     "equity": 1015.78,
-     "bench_hold": 1018.72,
-     "basket_hold": 1047.13
+     "ts": 1798058589,
+     "equity": 1015.99,
+     "bench_hold": 1018.74,
+     "basket_hold": 1047.52
     },
     "rules": {
      "log": [],
-     "ts": 1798058011,
-     "equity": 1026.88,
-     "bench_hold": 1018.72,
-     "basket_hold": 1047.13
+     "ts": 1798058589,
+     "equity": 1026.84,
+     "bench_hold": 1018.74,
+     "basket_hold": 1047.52
     }
    }
   }
