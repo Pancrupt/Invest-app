@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798029800,
- "generated_at_iso": "2026-12-23 12:43 UTC",
+ "generated_at": 1798029884,
+ "generated_at_iso": "2026-12-23 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2.",
   "Microsoft CEO warns AI’s advances risk a ‘permanent tax’ on businesses as they try to keep up with cybersecurity threats",
   "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan",
   "Breakfast News: Did Our 2026 Forecast Hold Up?",
@@ -266,7 +267,6 @@
   "Trane Targets $6.75 Billion Acquisition For Data Center Cooling",
   "Wild new AI tricks, and why labs lock the best models away",
   "How Much Tax Does a 65-Year-Old Couple Owe Converting $250,000 of Microsoft Shares to a Roth Before December 31? About $37,300, and Only the Last $3,200 Is Taxed at 24%",
-  "This Week In AI Chips - Diamond Tech Revolutionizes AI Chip Cooling Solutions",
   "Wall Street banks' bumper year is ending on a sober note",
   "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
   "Canadian Holiday Spending Rises 3.5% as Online Shopping Surges 10.7%",
