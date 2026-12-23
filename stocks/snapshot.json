@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798000985,
- "generated_at_iso": "2026-12-23 04:43 UTC",
+ "generated_at": 1798001073,
+ "generated_at_iso": "2026-12-23 04:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.37,
    "vs_sma50h_pct": 2.19,
    "vs_sma200h_pct": 0.53,
-   "volume_24h_vs_avg": 0.93,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 1.73
   },
   "QQQ": {
@@ -32,14 +32,14 @@
   },
   "AAPL": {
    "price": 341.540009,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": -0.0,
    "ret_24h_pct": 3.9,
    "ret_7d_pct": -2.55,
    "rsi14_1h": 53.1,
    "atr1h_pct": 0.61,
    "vs_sma50h_pct": 2.22,
    "vs_sma200h_pct": -1.44,
-   "volume_24h_vs_avg": 1.18,
+   "volume_24h_vs_avg": 1.19,
    "pct_below_7d_high": 5.26
   },
   "MSFT": {
@@ -68,11 +68,11 @@
   },
   "AMZN": {
    "price": 272.829987,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": -0.01,
    "ret_24h_pct": 5.35,
    "ret_7d_pct": 6.3,
-   "rsi14_1h": 73.4,
-   "atr1h_pct": 0.6,
+   "rsi14_1h": 73.3,
+   "atr1h_pct": 0.61,
    "vs_sma50h_pct": 4.81,
    "vs_sma200h_pct": 5.61,
    "volume_24h_vs_avg": 0.9,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.82,
    "vs_sma50h_pct": 4.59,
    "vs_sma200h_pct": 2.6,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 4.06
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.87,
    "vs_sma200h_pct": 13.35,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 0.52
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.21,
    "vs_sma50h_pct": 3.81,
    "vs_sma200h_pct": 14.25,
-   "volume_24h_vs_avg": 0.93,
+   "volume_24h_vs_avg": 0.92,
    "pct_below_7d_high": 3.61
   },
   "NFLX": {
@@ -239,8 +239,8 @@
    "ret_1h_pct": 0.0,
    "ret_24h_pct": -2.69,
    "ret_7d_pct": -0.77,
-   "rsi14_1h": 31.9,
-   "atr1h_pct": 1.09,
+   "rsi14_1h": 32.0,
+   "atr1h_pct": 1.1,
    "vs_sma50h_pct": -0.06,
    "vs_sma200h_pct": -0.48,
    "volume_24h_vs_avg": 0.87,
