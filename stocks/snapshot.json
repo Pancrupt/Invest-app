@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1797985203,
- "generated_at_iso": "2026-12-23 00:20 UTC",
+ "generated_at": 1797986605,
+ "generated_at_iso": "2026-12-23 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.37,
    "vs_sma50h_pct": 2.19,
    "vs_sma200h_pct": 0.53,
-   "volume_24h_vs_avg": 1.29,
+   "volume_24h_vs_avg": 1.28,
    "pct_below_7d_high": 1.73
   },
   "QQQ": {
@@ -27,19 +27,19 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": 2.06,
    "vs_sma200h_pct": 2.14,
-   "volume_24h_vs_avg": 1.36,
+   "volume_24h_vs_avg": 1.2,
    "pct_below_7d_high": 1.86
   },
   "AAPL": {
    "price": 341.540009,
-   "ret_1h_pct": -0.02,
+   "ret_1h_pct": -0.0,
    "ret_24h_pct": 3.9,
    "ret_7d_pct": -2.55,
    "rsi14_1h": 53.1,
    "atr1h_pct": 0.61,
    "vs_sma50h_pct": 2.22,
    "vs_sma200h_pct": -1.44,
-   "volume_24h_vs_avg": 1.34,
+   "volume_24h_vs_avg": 1.27,
    "pct_below_7d_high": 5.26
   },
   "MSFT": {
@@ -63,16 +63,16 @@
    "atr1h_pct": 1.34,
    "vs_sma50h_pct": 2.6,
    "vs_sma200h_pct": -6.13,
-   "volume_24h_vs_avg": 1.16,
+   "volume_24h_vs_avg": 1.03,
    "pct_below_7d_high": 27.1
   },
   "AMZN": {
    "price": 272.829987,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": -0.01,
    "ret_24h_pct": 5.35,
    "ret_7d_pct": 6.3,
-   "rsi14_1h": 73.4,
-   "atr1h_pct": 0.6,
+   "rsi14_1h": 73.3,
+   "atr1h_pct": 0.61,
    "vs_sma50h_pct": 4.81,
    "vs_sma200h_pct": 5.61,
    "volume_24h_vs_avg": 0.9,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.82,
    "vs_sma50h_pct": 4.59,
    "vs_sma200h_pct": 2.6,
-   "volume_24h_vs_avg": 0.97,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 4.06
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 4.87,
    "vs_sma200h_pct": 13.35,
-   "volume_24h_vs_avg": 1.2,
+   "volume_24h_vs_avg": 1.17,
    "pct_below_7d_high": 0.52
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 1.08,
    "vs_sma50h_pct": 3.62,
    "vs_sma200h_pct": 2.41,
-   "volume_24h_vs_avg": 0.85,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 9.78
   },
   "AMD": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.21,
    "vs_sma50h_pct": 3.81,
    "vs_sma200h_pct": 14.25,
-   "volume_24h_vs_avg": 1.08,
+   "volume_24h_vs_avg": 0.92,
    "pct_below_7d_high": 3.61
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": 3.96,
    "vs_sma200h_pct": 4.82,
-   "volume_24h_vs_avg": 0.9,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 1.65
   },
   "JPM": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.44,
    "vs_sma50h_pct": 2.59,
    "vs_sma200h_pct": 3.13,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.85,
    "pct_below_7d_high": 0.63
   },
   "COST": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": -0.63,
    "vs_sma200h_pct": -4.56,
-   "volume_24h_vs_avg": 1.18,
+   "volume_24h_vs_avg": 1.2,
    "pct_below_7d_high": 9.8
   },
   "PLTR": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.72,
    "vs_sma50h_pct": 2.39,
    "vs_sma200h_pct": -5.1,
-   "volume_24h_vs_avg": 1.0,
+   "volume_24h_vs_avg": 0.84,
    "pct_below_7d_high": 15.09
   },
   "ASML": {
@@ -239,33 +239,45 @@
    "ret_1h_pct": 0.0,
    "ret_24h_pct": -2.69,
    "ret_7d_pct": -0.77,
-   "rsi14_1h": 31.9,
-   "atr1h_pct": 1.09,
+   "rsi14_1h": 32.0,
+   "atr1h_pct": 1.1,
    "vs_sma50h_pct": -0.06,
    "vs_sma200h_pct": -0.48,
-   "volume_24h_vs_avg": 0.87,
+   "volume_24h_vs_avg": 0.96,
    "pct_below_7d_high": 6.94
   }
  },
  "news": [
+  "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+  "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
+  "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
+  "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
+  "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return",
+  "Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario",
+  "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
+  "What Makes Meta Platforms (META) One of the World’s 10 Most Valuable Companies?",
+  "Trump signals skepticism on chip export bill in WSJ interview",
+  "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+  "AI Shopping Agents “Pose a Huge Threat” to Amazon’s Ad Windfall, per Gary Vaynerchuk. Its Instinct Deal Is the Answer",
+  "Coherent Stock Is Down 12.6% Has The Bull Case Changed?",
+  "Why Sandisk Stock Plunged Today",
+  "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
+  "How AI supercharged Cyber Monday",
+  "5 Stocks That Now Pay Over $1,000 a Year in Dividends on $10,000 Invested a Decade Ago",
+  "5 Most Valuable Companies in the World Right Now",
+  "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
   "How Eli Lilly (LLY) Grew Revenue 39% as Drug Prices Fell 15%",
   "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World?",
-  "Trump signals skepticism on chip export bill in WSJ interview",
   "Here's Why ASML (ASML) Fell More Than Broader Market",
   "Visa (V) Advances While Market Declines: Some Information for Investors",
   "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
   "3 Reasons Netflix Could Bounce Back in 2027",
-  "First Tracks Biotherapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
-  "ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk",
   "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
   "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
+  "AOR ETF: Smaller Falls, but What Did It Cost?",
+  "5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years",
   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
-  "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-  "Has IWD Kept Pace With The S&P 500?",
-  "Wall Street weighs the fallout from new AI chip restrictions",
-  "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
-  "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today"
+  "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors"
  ],
  "portfolio": {
   "cash": 833.31,
@@ -279,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 31.6
+    "held_h": 32.0
    },
    {
     "symbol": "PLTR",
@@ -289,7 +301,7 @@
     "weight_pct": 7.9,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 27.6
+    "held_h": 28.0
    }
   ],
   "max_positions": 3,
