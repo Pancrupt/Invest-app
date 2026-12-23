@@ -1,45 +1,48 @@
 {
- "ts": 1797972269,
+ "ts": 1797985203,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил ETH на $149"
-     ],
-     "ts": 1797972269,
-     "equity": 994.35,
-     "bench_hold": 796.25,
-     "basket_hold": 896.43
+     "log": [],
+     "ts": 1797985203,
+     "equity": 996.28,
+     "bench_hold": 813.25,
+     "basket_hold": 905.46
     },
     "rules": {
-     "log": [],
-     "ts": 1797972269,
-     "equity": 930.46,
-     "bench_hold": 796.25,
-     "basket_hold": 896.43
+     "log": [
+      "купил DOGE на $280",
+      "купил LINK на $280"
+     ],
+     "ts": 1797985203,
+     "equity": 932.21,
+     "bench_hold": 813.25,
+     "basket_hold": 905.46
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1797972269,
-     "equity": 1014.73,
-     "bench_hold": 1011.81,
-     "basket_hold": 1037.97
+     "log": [
+      "AVGO: вышел срок удержания (-0.84%)"
+     ],
+     "ts": 1797985203,
+     "equity": 1014.89,
+     "bench_hold": 1012.79,
+     "basket_hold": 1039.75
     },
     "rules": {
      "log": [],
-     "ts": 1797972269,
-     "equity": 1021.36,
-     "bench_hold": 1011.81,
-     "basket_hold": 1037.97
+     "ts": 1797985203,
+     "equity": 1022.34,
+     "bench_hold": 1012.79,
+     "basket_hold": 1039.75
     }
    }
   }
