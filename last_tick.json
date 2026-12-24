@@ -1,43 +1,47 @@
 {
- "ts": 1798130665,
+ "ts": 1798144979,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798130665,
-     "equity": 1004.69,
-     "bench_hold": 848.01,
-     "basket_hold": 929.43
+     "log": [
+      "UNI: стоп-лосс (-3.29%)"
+     ],
+     "ts": 1798144979,
+     "equity": 996.77,
+     "bench_hold": 825.09,
+     "basket_hold": 905.56
     },
     "rules": {
      "log": [],
-     "ts": 1798130665,
-     "equity": 945.68,
-     "bench_hold": 848.01,
-     "basket_hold": 929.43
+     "ts": 1798144979,
+     "equity": 934.57,
+     "bench_hold": 825.09,
+     "basket_hold": 905.56
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798130665,
-     "equity": 1019.23,
-     "bench_hold": 1027.8,
-     "basket_hold": 1057.66
+     "log": [
+      "GOOGL: вышел срок удержания (-0.10%)"
+     ],
+     "ts": 1798144979,
+     "equity": 1018.55,
+     "bench_hold": 1027.98,
+     "basket_hold": 1054.75
     },
     "rules": {
      "log": [],
-     "ts": 1798130665,
-     "equity": 1030.32,
-     "bench_hold": 1027.8,
-     "basket_hold": 1057.66
+     "ts": 1798144979,
+     "equity": 1029.08,
+     "bench_hold": 1027.98,
+     "basket_hold": 1054.75
     }
    }
   }
