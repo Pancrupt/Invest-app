@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798116180,
- "generated_at_iso": "2026-12-24 12:43 UTC",
+ "generated_at": 1798116266,
+ "generated_at_iso": "2026-12-24 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -249,12 +249,13 @@
  },
  "news": [
   "The 10 biggest AI moments of 2026, ranked",
+  "META near-term technical setup: bullish trend, crowded oscillators",
+  "Mark Zuckerberg cut Eduardo Saverin's Facebook stake to 10% — that shrunk holding is now worth $40.4 billion",
   "These Companies Cut Thousands Of Jobs In 2026. What Happened To Their Share Prices?",
   "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
   "Meta Faces $10.7 Million Penalty Risk Over Smart Glasses",
   "Prediction: Tesla Stock Finishes 2027 Near This Level",
   "‘I bought a £1,000 MacBook from Amazon but all I got was an A4 notepad’",
-  "Apple tipped to become first $6 trillion company by late August",
   "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
   "Stifel Raises SpaceX Stock Target to $225 After Starship Success",
   "Here's What a $5,000 Investment in SpaceX Could Be Worth by 2030",
@@ -267,7 +268,6 @@
   "What Is Driving Dell Stock's Wild Year?",
   "Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation",
   "Will Google Cloud AI Partnership Change Arrow Electronics' (ARW) Narrative",
-  "Netflix, Disney+, and HBO Max are chasing TikTok — but YouTube remains the real threat",
   "Former CFTC Chair: Nothing you do with money is private anymore",
   "Michael Burry Bets on Broadcom After Exiting Nvidia",
   "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 21.9
+    "held_h": 22.0
    }
   ],
   "max_positions": 3,
