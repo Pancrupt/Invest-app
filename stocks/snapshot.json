@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798101780,
- "generated_at_iso": "2026-12-24 08:43 UTC",
+ "generated_at": 1798101874,
+ "generated_at_iso": "2026-12-24 08:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -269,6 +269,7 @@
   "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
   "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
   "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
+  "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
   "4 Reasons Netflix Could Be a Big Winner in 2027",
   "Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?",
   "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
@@ -276,8 +277,7 @@
   "US-China Trade Truce Faces Chip Export Control Pushback",
   "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
   "UBS names top large-cap pharma and biotech stocks to watch in 2027",
-  "Is AbbVie the Next Big Weight Loss Stock?",
-  "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names"
+  "Is AbbVie the Next Big Weight Loss Stock?"
  ],
  "portfolio": {
   "cash": 731.83,
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 17.9
+    "held_h": 18.0
    }
   ],
   "max_positions": 3,
