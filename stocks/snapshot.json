@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798145066,
- "generated_at_iso": "2026-12-24 20:44 UTC",
+ "generated_at": 1798149335,
+ "generated_at_iso": "2026-12-24 21:55 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,9 +248,10 @@
   }
  },
  "news": [
-  "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-  "Will Nvidia be able to hold on to its growth narrative in 2027?",
-  "Trump says he'll sign sweeping AI chips export bill: Report",
+  "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+  "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+  "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+  "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
   "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
   "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
   "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
@@ -258,41 +259,30 @@
   "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
   "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
   "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
-  "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
-  "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+  "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
+  "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
+  "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
   "Should You Buy Main Street Capital Stock Nearly 14% Below Its Record High After Its Latest Dividend Raise?",
-  "5 Reasons Why Energy Transfer Is My Favorite High-Yield Dividend Stock for 2027",
   "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
-  "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
   "Beloved toy retailer's comeback draws cheers from billionaire twins",
   "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
   "Palantir Stock Hinges On Contracts, Not Sales Growth",
+  "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
+  "Uber’s driverless push comes with a catch for passengers",
   "Is Netflix Stock Cheap Right Now?",
   "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
   "Costco gives members a whole new way to shop",
   "Coinbase, Circle and Block compared amid crypto equity rebound",
   "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
   "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
-  "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-  "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
-  "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
-  "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China",
-  "The cryptocurrency that wasn't supposed to go up — but did in 2026"
+  "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+  "Rivian Stock’s (RIVN) 2027 Upside Could Be Limited by Further Dilution",
+  "Will Nvidia be able to hold on to its growth narrative in 2027?"
  ],
  "portfolio": {
-  "cash": 833.45,
-  "equity": 1018.55,
+  "cash": 914.33,
+  "equity": 1018.43,
   "positions": [
-   {
-    "symbol": "PLTR",
-    "entry": 207.9849405,
-    "now": 207.1999969482422,
-    "pnl_pct": -0.38,
-    "weight_pct": 8.0,
-    "stop": 200.605165,
-    "tp": 220.35386,
-    "held_h": 72.0
-   },
    {
     "symbol": "NFLX",
     "entry": 63.87192,
@@ -301,26 +291,13 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 30.0
+    "held_h": 31.2
    }
   ],
   "max_positions": 3,
   "max_position_pct": 30.0
  },
  "recent_trades": [
-  {
-   "ts": 1797525772,
-   "side": "sell",
-   "symbol": "AVGO",
-   "price": 379.242,
-   "qty": 0.2859637761620752,
-   "usd": 108.44947439925772,
-   "fee": 0.10844947439925773,
-   "pnl": 7.77406988050177,
-   "pnl_pct": 7.730242878560745,
-   "reason": "тейк-профит",
-   "held_h": 68.0
-  },
   {
    "ts": 1797525772,
    "side": "buy",
@@ -422,6 +399,19 @@
    "pnl_pct": -0.10445771461715962,
    "reason": "вышел срок удержания",
    "held_h": 76.0
+  },
+  {
+   "ts": 1798149335,
+   "side": "sell",
+   "symbol": "PLTR",
+   "price": 207.09639694976806,
+   "qty": 0.3909426120942571,
+   "usd": 80.96280637885147,
+   "fee": 0.08096280637885148,
+   "pnl": -0.5097239103488533,
+   "pnl_pct": -0.6262613267110697,
+   "reason": "вышел срок удержания",
+   "held_h": 73.2
   }
  ],
  "rules": {
