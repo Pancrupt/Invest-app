@@ -1,5 +1,5 @@
 {
- "ts": 1798144979,
+ "ts": 1798145066,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,19 @@
    "books": {
     "ai": {
      "log": [
-      "UNI: стоп-лосс (-3.29%)"
+      "купил XRP на $100"
      ],
-     "ts": 1798144979,
-     "equity": 996.77,
-     "bench_hold": 825.09,
-     "basket_hold": 905.56
+     "ts": 1798145066,
+     "equity": 996.75,
+     "bench_hold": 825.48,
+     "basket_hold": 906.05
     },
     "rules": {
      "log": [],
-     "ts": 1798144979,
-     "equity": 934.57,
-     "bench_hold": 825.09,
-     "basket_hold": 905.56
+     "ts": 1798145066,
+     "equity": 934.81,
+     "bench_hold": 825.48,
+     "basket_hold": 906.05
     }
    }
   },
@@ -28,18 +28,18 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "GOOGL: вышел срок удержания (-0.10%)"
-     ],
-     "ts": 1798144979,
+     "log": [],
+     "ts": 1798145066,
      "equity": 1018.55,
      "bench_hold": 1027.98,
      "basket_hold": 1054.75
     },
     "rules": {
-     "log": [],
-     "ts": 1798144979,
-     "equity": 1029.08,
+     "log": [
+      "PLTR: вышел срок удержания (-0.72%)"
+     ],
+     "ts": 1798145066,
+     "equity": 1028.62,
      "bench_hold": 1027.98,
      "basket_hold": 1054.75
     }

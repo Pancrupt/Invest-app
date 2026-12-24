@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798144979,
- "generated_at_iso": "2026-12-24 20:42 UTC",
+ "generated_at": 1798145066,
+ "generated_at_iso": "2026-12-24 20:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -251,7 +251,6 @@
   "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
   "Will Nvidia be able to hold on to its growth narrative in 2027?",
   "Trump says he'll sign sweeping AI chips export bill: Report",
-  "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
   "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
   "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
   "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
@@ -266,6 +265,7 @@
   "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
   "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
   "Beloved toy retailer's comeback draws cheers from billionaire twins",
+  "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
   "Palantir Stock Hinges On Contracts, Not Sales Growth",
   "Is Netflix Stock Cheap Right Now?",
   "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
@@ -301,7 +301,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 29.9
+    "held_h": 30.0
    }
   ],
   "max_positions": 3,
