@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798101610,
- "generated_at_iso": "2026-12-24 08:40 UTC",
+ "generated_at": 1798101780,
+ "generated_at_iso": "2026-12-24 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 63.9
+    "held_h": 64.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 59.9
+    "held_h": 60.0
    },
    {
     "symbol": "NFLX",
