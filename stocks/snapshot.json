@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798101874,
- "generated_at_iso": "2026-12-24 08:44 UTC",
+ "generated_at": 1798116180,
+ "generated_at_iso": "2026-12-24 12:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.39,
    "vs_sma200h_pct": 1.46,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 0.94
   },
   "QQQ": {
@@ -92,14 +92,14 @@
   },
   "META": {
    "price": 730.219971,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 2.29,
    "ret_7d_pct": 18.72,
    "rsi14_1h": 46.1,
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 3.31,
    "vs_sma200h_pct": 12.5,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 0.93
   },
   "TSLA": {
@@ -110,7 +110,7 @@
    "rsi14_1h": 57.0,
    "atr1h_pct": 0.91,
    "vs_sma50h_pct": 3.02,
-   "vs_sma200h_pct": 2.9,
+   "vs_sma200h_pct": 2.89,
    "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 9.26
   },
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.09,
    "vs_sma50h_pct": 4.96,
    "vs_sma200h_pct": 16.84,
-   "volume_24h_vs_avg": 0.75,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 0.84
   },
   "NFLX": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
-  "Could Nvidia Stock Really Fall to $62 a Share?",
-  "Former Wall Street Analyst's ONYX Develops Software to Simplify Social Media Content Creation for Businesses",
-  "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
-  "'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands",
-  "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
-  "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
-  "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
-  "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
-  "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
-  "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know",
-  "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
-  "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
-  "ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women",
-  "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
-  "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
-  "Zacks Investment Ideas feature highlights: Lattice",
-  "Shares advance on US-China trade truce extension and a rally by US stocks",
-  "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
-  "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
-  "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
-  "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
-  "4 Reasons Netflix Could Be a Big Winner in 2027",
-  "Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?",
-  "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-  "What Palantir Technologies (PLTR) Doubters Overlooked",
-  "US-China Trade Truce Faces Chip Export Control Pushback",
-  "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-  "UBS names top large-cap pharma and biotech stocks to watch in 2027",
-  "Is AbbVie the Next Big Weight Loss Stock?"
+  "The 10 biggest AI moments of 2026, ranked",
+  "These Companies Cut Thousands Of Jobs In 2026. What Happened To Their Share Prices?",
+  "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+  "Meta Faces $10.7 Million Penalty Risk Over Smart Glasses",
+  "Prediction: Tesla Stock Finishes 2027 Near This Level",
+  "‘I bought a £1,000 MacBook from Amazon but all I got was an A4 notepad’",
+  "Apple tipped to become first $6 trillion company by late August",
+  "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
+  "Stifel Raises SpaceX Stock Target to $225 After Starship Success",
+  "Here's What a $5,000 Investment in SpaceX Could Be Worth by 2030",
+  "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
+  "CoreWeave Cratered 50% in 6 Months: This Citizens Analyst Predicts 220% Gains From Here",
+  "Circle Is Betting $300 Million on Moving Wall Street Onchain",
+  "The S&P 500’s Best Stock Rarely Repeats. Here’s What History Says About Moderna in 2027.",
+  "Market Timing Is Overrated: History Is Clear Why",
+  "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China",
+  "What Is Driving Dell Stock's Wild Year?",
+  "Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation",
+  "Will Google Cloud AI Partnership Change Arrow Electronics' (ARW) Narrative",
+  "Netflix, Disney+, and HBO Max are chasing TikTok — but YouTube remains the real threat",
+  "Former CFTC Chair: Nothing you do with money is private anymore",
+  "Michael Burry Bets on Broadcom After Exiting Nvidia",
+  "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
+  "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
+  "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
+  "Coinbase, Circle, Robinhood And Strategy All Sank In 2026 — Who Lost The Most?",
+  "Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
+  "Wall Street Wrap – Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+  "Should JPMorgan BetaBuilders U.S. Small Cap Equity ETF (BBSC) Be on Your Investing Radar?",
+  "Cybercabs Are “Quickly Becoming My Daily Driver,” Says Uber Co-Founder Travis Kalanick. That’s a Warning for Uber"
  ],
  "portfolio": {
   "cash": 731.83,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 64.0
+    "held_h": 68.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 60.0
+    "held_h": 64.0
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 18.0
+    "held_h": 21.9
    }
   ],
   "max_positions": 3,
