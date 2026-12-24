@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798072987,
- "generated_at_iso": "2026-12-24 00:43 UTC",
+ "generated_at": 1798073079,
+ "generated_at_iso": "2026-12-24 00:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.39,
    "vs_sma200h_pct": 1.46,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 0.94
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.46,
    "vs_sma50h_pct": 2.5,
    "vs_sma200h_pct": 3.47,
-   "volume_24h_vs_avg": 1.38,
+   "volume_24h_vs_avg": 1.12,
    "pct_below_7d_high": 0.64
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.47,
    "vs_sma50h_pct": 2.13,
    "vs_sma200h_pct": -1.05,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 1.06,
    "pct_below_7d_high": 4.98
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": 3.33,
    "vs_sma200h_pct": -2.65,
-   "volume_24h_vs_avg": 1.02,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 14.4
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.28,
    "vs_sma50h_pct": 5.63,
    "vs_sma200h_pct": -1.19,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.88,
    "pct_below_7d_high": 21.8
   },
   "AMZN": {
@@ -87,19 +87,19 @@
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": 3.41,
    "vs_sma200h_pct": 2.49,
-   "volume_24h_vs_avg": 0.95,
+   "volume_24h_vs_avg": 0.94,
    "pct_below_7d_high": 4.24
   },
   "META": {
    "price": 730.219971,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 2.29,
    "ret_7d_pct": 18.72,
    "rsi14_1h": 46.1,
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 3.31,
    "vs_sma200h_pct": 12.5,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.73,
    "pct_below_7d_high": 0.93
   },
   "TSLA": {
@@ -110,8 +110,8 @@
    "rsi14_1h": 57.0,
    "atr1h_pct": 0.91,
    "vs_sma50h_pct": 3.02,
-   "vs_sma200h_pct": 2.9,
-   "volume_24h_vs_avg": 0.99,
+   "vs_sma200h_pct": 2.89,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 9.26
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.52,
    "vs_sma50h_pct": 2.76,
    "vs_sma200h_pct": 5.68,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.91,
    "pct_below_7d_high": 13.82
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.09,
    "vs_sma50h_pct": 4.96,
    "vs_sma200h_pct": 16.84,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 1.11,
    "pct_below_7d_high": 0.84
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": 5.23,
    "vs_sma200h_pct": 7.34,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.86,
    "pct_below_7d_high": 0.25
   },
   "JPM": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.36,
    "vs_sma50h_pct": 2.56,
    "vs_sma200h_pct": -2.07,
-   "volume_24h_vs_avg": 0.75,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 6.77
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.37,
    "vs_sma50h_pct": 2.69,
    "vs_sma200h_pct": 3.46,
-   "volume_24h_vs_avg": 0.93,
+   "volume_24h_vs_avg": 0.85,
    "pct_below_7d_high": 0.23
   },
   "COST": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.47,
    "vs_sma50h_pct": 1.57,
    "vs_sma200h_pct": -2.7,
-   "volume_24h_vs_avg": 0.75,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 7.28
   },
   "LLY": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.69,
    "vs_sma50h_pct": 2.76,
    "vs_sma200h_pct": -4.15,
-   "volume_24h_vs_avg": 0.78,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 13.43
   },
   "ASML": {
@@ -243,12 +243,11 @@
    "atr1h_pct": 0.94,
    "vs_sma50h_pct": 0.4,
    "vs_sma200h_pct": 1.12,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.93,
    "pct_below_7d_high": 5.77
   }
  },
  "news": [
-  "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
   "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
   "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
   "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
@@ -262,10 +261,11 @@
   "ChatGPT faces backlash over a change to its $20 subscription",
   "Did Tesla Really Sell 75% of Its Bitcoin?",
   "Why Anthropic Stock Surged Today",
+  "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
   "Why Hub Group Stock Dived by Almost 12% Today",
   "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
-  "The 3 Best Comeback Stocks to Buy for 2027",
   "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
+  "The 3 Best Comeback Stocks to Buy for 2027",
   "Is AbbVie the Next Big Weight Loss Stock?",
   "Sell iShares Tech ETF (IGM) 15% Below Its High?",
   "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 9.9
+    "held_h": 10.0
    }
   ],
   "max_positions": 3,
