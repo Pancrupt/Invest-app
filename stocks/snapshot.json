@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798075190,
- "generated_at_iso": "2026-12-24 01:19 UTC",
+ "generated_at": 1798087400,
+ "generated_at_iso": "2026-12-24 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.39,
    "vs_sma200h_pct": 1.46,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 0.94
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.46,
    "vs_sma50h_pct": 2.5,
    "vs_sma200h_pct": 3.47,
-   "volume_24h_vs_avg": 1.38,
+   "volume_24h_vs_avg": 0.68,
    "pct_below_7d_high": 0.64
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.47,
    "vs_sma50h_pct": 2.13,
    "vs_sma200h_pct": -1.05,
-   "volume_24h_vs_avg": 0.86,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 4.98
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.62,
    "vs_sma50h_pct": 3.33,
    "vs_sma200h_pct": -2.65,
-   "volume_24h_vs_avg": 1.02,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 14.4
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.28,
    "vs_sma50h_pct": 5.63,
    "vs_sma200h_pct": -1.19,
-   "volume_24h_vs_avg": 1.05,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 21.8
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.75,
    "vs_sma50h_pct": 3.41,
    "vs_sma200h_pct": 2.49,
-   "volume_24h_vs_avg": 0.95,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 4.24
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": 3.31,
    "vs_sma200h_pct": 12.5,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.74,
    "pct_below_7d_high": 0.93
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 0.91,
    "vs_sma50h_pct": 3.02,
    "vs_sma200h_pct": 2.9,
-   "volume_24h_vs_avg": 0.99,
+   "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 9.26
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.52,
    "vs_sma50h_pct": 2.76,
    "vs_sma200h_pct": 5.68,
-   "volume_24h_vs_avg": 0.8,
+   "volume_24h_vs_avg": 0.57,
    "pct_below_7d_high": 13.82
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 1.09,
    "vs_sma50h_pct": 4.96,
    "vs_sma200h_pct": 16.84,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.75,
    "pct_below_7d_high": 0.84
   },
   "NFLX": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.37,
    "vs_sma50h_pct": 2.69,
    "vs_sma200h_pct": 3.46,
-   "volume_24h_vs_avg": 0.93,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 0.23
   },
   "COST": {
@@ -183,7 +183,7 @@
    "atr1h_pct": 0.47,
    "vs_sma50h_pct": 1.57,
    "vs_sma200h_pct": -2.7,
-   "volume_24h_vs_avg": 0.75,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 7.28
   },
   "LLY": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.6,
    "vs_sma50h_pct": 0.3,
    "vs_sma200h_pct": -3.78,
-   "volume_24h_vs_avg": 0.94,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 9.18
   },
   "PLTR": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.69,
    "vs_sma50h_pct": 2.76,
    "vs_sma200h_pct": -4.15,
-   "volume_24h_vs_avg": 0.78,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 13.43
   },
   "ASML": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Why Seabridge Gold Was a Golden Stock on Wednesday",
-  "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-  "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-  "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-  "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-  "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-  "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-  "Tesla buyers face surprising shift in year-end deals",
-  "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-  "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-  "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
-  "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-  "ChatGPT faces backlash over a change to its $20 subscription",
-  "Did Tesla Really Sell 75% of Its Bitcoin?",
-  "Why Hub Group Stock Dived by Almost 12% Today",
-  "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
-  "The 3 Best Comeback Stocks to Buy for 2027",
-  "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
-  "Is AbbVie the Next Big Weight Loss Stock?",
-  "Sell iShares Tech ETF (IGM) 15% Below Its High?",
+  "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know",
+  "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
+  "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
+  "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+  "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
+  "Nvidia stumbled in China; now Intel wants its spot",
+  "Here's Where Nvidia Will Be by 2030",
+  "Why United States Antimony Stock Wilted on Wedensday",
+  "Trump’s Deal With Xi Jinping Send Nvidia Stock Surging 4%? Jim Cramer Floats Another Theory Involving OpenAI",
+  "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+  "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+  "Is Sandisk Stock a Buy at About 70% Below Its June Peak?",
+  "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+  "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
+  "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
+  "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+  "U.S. stock futures steady after Wall St gains on trade truce extension",
+  "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
+  "What Palantir Technologies (PLTR) Doubters Overlooked",
   "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
   "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
   "Trump Warns Chip Export Bill Could Trigger Major Trade War",
   "At 93, She Took On JPMorgan Over Trades in Her $80 Million Account. Her Brokers Were Her Own Grandsons. Arbitrators Awarded Her About $19 Million",
-  "Sector Update: Tech Stocks Rise Late Afternoon",
-  "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-  "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+  "Is AbbVie the Next Big Weight Loss Stock?",
   "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
   "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
-  "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips"
+  "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips",
+  "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names",
+  "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs",
+  "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment"
  ],
  "portfolio": {
   "cash": 731.83,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 56.6
+    "held_h": 60.0
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 52.6
+    "held_h": 56.0
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 10.6
+    "held_h": 13.9
    }
   ],
   "max_positions": 3,
