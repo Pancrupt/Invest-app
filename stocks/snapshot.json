@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798087489,
- "generated_at_iso": "2026-12-24 04:44 UTC",
+ "generated_at": 1798101610,
+ "generated_at_iso": "2026-12-24 08:40 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
+  "Could Nvidia Stock Really Fall to $62 a Share?",
+  "Former Wall Street Analyst's ONYX Develops Software to Simplify Social Media Content Creation for Businesses",
+  "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
+  "'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands",
+  "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+  "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
+  "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+  "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+  "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
   "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know",
   "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
-  "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
-  "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
-  "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
-  "Nvidia stumbled in China; now Intel wants its spot",
-  "Here's Where Nvidia Will Be by 2030",
-  "Why United States Antimony Stock Wilted on Wedensday",
-  "Trump’s Deal With Xi Jinping Send Nvidia Stock Surging 4%? Jim Cramer Floats Another Theory Involving OpenAI",
-  "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
-  "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-  "Is Sandisk Stock a Buy at About 70% Below Its June Peak?",
-  "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+  "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
+  "ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women",
+  "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+  "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+  "Zacks Investment Ideas feature highlights: Lattice",
+  "Shares advance on US-China trade truce extension and a rally by US stocks",
   "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
-  "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
-  "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-  "U.S. stock futures steady after Wall St gains on trade truce extension",
-  "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
+  "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+  "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
+  "4 Reasons Netflix Could Be a Big Winner in 2027",
+  "Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?",
+  "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
   "What Palantir Technologies (PLTR) Doubters Overlooked",
+  "US-China Trade Truce Faces Chip Export Control Pushback",
   "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-  "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
-  "Trump Warns Chip Export Bill Could Trigger Major Trade War",
-  "At 93, She Took On JPMorgan Over Trades in Her $80 Million Account. Her Brokers Were Her Own Grandsons. Arbitrators Awarded Her About $19 Million",
+  "UBS names top large-cap pharma and biotech stocks to watch in 2027",
   "Is AbbVie the Next Big Weight Loss Stock?",
-  "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-  "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
-  "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips",
-  "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names",
-  "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs",
-  "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment"
+  "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names"
  ],
  "portfolio": {
   "cash": 731.83,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 282.4058,
     "tp": 305.697,
-    "held_h": 60.0
+    "held_h": 63.9
    },
    {
     "symbol": "PLTR",
@@ -301,7 +301,7 @@
     "weight_pct": 8.0,
     "stop": 200.605165,
     "tp": 220.35386,
-    "held_h": 56.0
+    "held_h": 59.9
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 10.1,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 14.0
+    "held_h": 17.9
    }
   ],
   "max_positions": 3,
