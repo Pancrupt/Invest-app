@@ -1,23 +1,25 @@
 {
- "ts": 1798216993,
+ "ts": 1798217076,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798216993,
-     "equity": 1002.8,
-     "bench_hold": 841.59,
-     "basket_hold": 917.12
+     "log": [
+      "купил SOL на $100"
+     ],
+     "ts": 1798217076,
+     "equity": 1002.63,
+     "bench_hold": 841.4,
+     "basket_hold": 917.33
     },
     "rules": {
      "log": [],
-     "ts": 1798216993,
-     "equity": 939.96,
-     "bench_hold": 841.59,
-     "basket_hold": 917.12
+     "ts": 1798217076,
+     "equity": 940.25,
+     "bench_hold": 841.4,
+     "basket_hold": 917.33
     }
    }
   },
@@ -27,16 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798216993,
+     "ts": 1798217076,
      "equity": 1018.38,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
-     "log": [
-      "SPY: вышел срок удержания (+1.36%)"
-     ],
-     "ts": 1798216993,
+     "log": [],
+     "ts": 1798217076,
      "equity": 1027.87,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
