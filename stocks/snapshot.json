@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798173874,
- "generated_at_iso": "2026-12-25 04:44 UTC",
+ "generated_at": 1798188203,
+ "generated_at_iso": "2026-12-25 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,10 @@
   }
  },
  "news": [
+  "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+  "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+  "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+  "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
   "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
   "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
   "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
@@ -256,28 +260,24 @@
   "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
   "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
   "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-  "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-  "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+  "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
   "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
-  "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-  "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
   "Asian markets mixed as US-China trade truce offsets chip tensions",
   "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
   "5 Stocks That Will Make You Rich Over the Next 5 Years",
   "‘I’ll Sign It’: Trump Says US Will ‘Guard’ Elite Chips, as China Vows ‘Resolute Countermeasures’ Against Export Control Bill",
-  "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
   "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
   "Why Alphabet Ranked Seventh Despite English Capital’s $12.1 Million Stake",
+  "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
   "Uber Technologies (UBER) Is Entering Germany With Autonomous Ride Hailing",
+  "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
   "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
   "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
   "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
-  "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
   "American Express Stock: Are Credit Card Delinquencies Rising?",
+  "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
   "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors",
-  "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
-  "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
-  "5 Best Long-Term Stocks To Buy According to English Capital Management"
+  "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge"
  ],
  "portfolio": {
   "cash": 914.33,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 38.0
+    "held_h": 41.9
    }
   ],
   "max_positions": 3,
