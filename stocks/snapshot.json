@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798149335,
- "generated_at_iso": "2026-12-24 21:55 UTC",
+ "generated_at": 1798159382,
+ "generated_at_iso": "2026-12-25 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.44,
    "vs_sma50h_pct": 2.22,
    "vs_sma200h_pct": 3.84,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.75,
    "pct_below_7d_high": 0.59
   },
   "AAPL": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 0.79,
    "vs_sma50h_pct": 2.2,
    "vs_sma200h_pct": 2.61,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.83,
    "pct_below_7d_high": 9.54
   },
   "AMD": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": 5.56,
    "vs_sma200h_pct": 8.66,
-   "volume_24h_vs_avg": 0.78,
+   "volume_24h_vs_avg": 0.79,
    "pct_below_7d_high": 0.24
   },
   "JPM": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 0.87,
    "vs_sma50h_pct": 3.99,
    "vs_sma200h_pct": 16.47,
-   "volume_24h_vs_avg": 0.74,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 1.82
   },
   "COIN": {
@@ -243,41 +243,41 @@
    "atr1h_pct": 0.87,
    "vs_sma50h_pct": -1.65,
    "vs_sma200h_pct": -0.35,
-   "volume_24h_vs_avg": 0.64,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 7.39
   }
  },
  "news": [
-  "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-  "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-  "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
-  "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-  "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
-  "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
-  "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
-  "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
-  "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
-  "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
-  "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
-  "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
-  "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
-  "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-  "Should You Buy Main Street Capital Stock Nearly 14% Below Its Record High After Its Latest Dividend Raise?",
-  "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
-  "Beloved toy retailer's comeback draws cheers from billionaire twins",
-  "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
-  "Palantir Stock Hinges On Contracts, Not Sales Growth",
-  "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
-  "Uber’s driverless push comes with a catch for passengers",
-  "Is Netflix Stock Cheap Right Now?",
-  "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
-  "Costco gives members a whole new way to shop",
-  "Coinbase, Circle and Block compared amid crypto equity rebound",
-  "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
-  "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+  "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+  "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+  "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+  "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+  "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+  "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+  "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+  "Why Microsoft (MSFT) Outpaced the Stock Market Today",
   "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+  "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
+  "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+  "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+  "The 1 Number I'm Watching to See if Enterprise Products Can Keep Raising Its Payout in 2027",
+  "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+  "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+  "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+  "Centrus Energy vs. Nano Nuclear: Which Nuclear Stock Has the Clearer Path in 2027?",
+  "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+  "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+  "Uber Technologies (UBER) Is Entering Germany With Autonomous Ride Hailing",
+  "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
+  "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
+  "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+  "Uber’s driverless push comes with a catch for passengers",
+  "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+  "Is Netflix Stock Cheap Right Now?",
+  "American Express Stock: Are Credit Card Delinquencies Rising?",
+  "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors",
   "Rivian Stock’s (RIVN) 2027 Upside Could Be Limited by Further Dilution",
-  "Will Nvidia be able to hold on to its growth narrative in 2027?"
+  "What HIMS Stock Needs to Rebound in 2027"
  ],
  "portfolio": {
   "cash": 914.33,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 31.2
+    "held_h": 33.9
    }
   ],
   "max_positions": 3,

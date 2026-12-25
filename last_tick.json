@@ -1,25 +1,23 @@
 {
- "ts": 1798149335,
+ "ts": 1798159382,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "ETH: вышел срок удержания (+1.75%)"
-     ],
-     "ts": 1798149335,
-     "equity": 997.48,
-     "bench_hold": 827.75,
-     "basket_hold": 909.72
+     "log": [],
+     "ts": 1798159382,
+     "equity": 1000.61,
+     "bench_hold": 840.47,
+     "basket_hold": 918.93
     },
     "rules": {
      "log": [],
-     "ts": 1798149335,
-     "equity": 937.21,
-     "bench_hold": 827.75,
-     "basket_hold": 909.72
+     "ts": 1798159382,
+     "equity": 941.29,
+     "bench_hold": 840.47,
+     "basket_hold": 918.93
     }
    }
   },
@@ -28,17 +26,15 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "PLTR: вышел срок удержания (-0.63%)"
-     ],
-     "ts": 1798149335,
+     "log": [],
+     "ts": 1798159382,
      "equity": 1018.43,
      "bench_hold": 1027.98,
      "basket_hold": 1054.75
     },
     "rules": {
      "log": [],
-     "ts": 1798149335,
+     "ts": 1798159382,
      "equity": 1028.62,
      "bench_hold": 1027.98,
      "basket_hold": 1054.75
