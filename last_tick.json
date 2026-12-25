@@ -1,25 +1,23 @@
 {
- "ts": 1798159470,
+ "ts": 1798165368,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил ETH на $100"
-     ],
-     "ts": 1798159470,
-     "equity": 1000.37,
-     "bench_hold": 840.05,
-     "basket_hold": 918.84
+     "log": [],
+     "ts": 1798165368,
+     "equity": 1002.01,
+     "bench_hold": 842.75,
+     "basket_hold": 923.3
     },
     "rules": {
      "log": [],
-     "ts": 1798159470,
-     "equity": 941.63,
-     "bench_hold": 840.05,
-     "basket_hold": 918.84
+     "ts": 1798165368,
+     "equity": 945.74,
+     "bench_hold": 842.75,
+     "basket_hold": 923.3
     }
    }
   },
@@ -29,17 +27,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798159470,
-     "equity": 1018.43,
-     "bench_hold": 1027.98,
-     "basket_hold": 1054.75
+     "ts": 1798165368,
+     "equity": 1018.38,
+     "bench_hold": 1027.05,
+     "basket_hold": 1054.22
     },
     "rules": {
      "log": [],
-     "ts": 1798159470,
-     "equity": 1028.62,
-     "bench_hold": 1027.98,
-     "basket_hold": 1054.75
+     "ts": 1798165368,
+     "equity": 1028.34,
+     "bench_hold": 1027.05,
+     "basket_hold": 1054.22
     }
    }
   }
