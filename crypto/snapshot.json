@@ -1,58 +1,58 @@
 {
  "market": "crypto",
  "title": "Крипта",
- "generated_at": 1798173792,
- "generated_at_iso": "2026-12-25 04:43 UTC",
+ "generated_at": 1798173874,
+ "generated_at_iso": "2026-12-25 04:44 UTC",
  "session_open": true,
  "benchmark": "BTC",
  "features": {
   "BTC": {
-   "price": 49326.82,
-   "ret_1h_pct": -0.03,
-   "ret_24h_pct": 4.63,
-   "ret_7d_pct": 10.4,
-   "rsi14_1h": 54.5,
+   "price": 49312.73,
+   "ret_1h_pct": -0.06,
+   "ret_24h_pct": 4.6,
+   "ret_7d_pct": 10.37,
+   "rsi14_1h": 54.2,
    "atr1h_pct": 0.97,
-   "vs_sma50h_pct": 3.1,
-   "vs_sma200h_pct": 6.53,
+   "vs_sma50h_pct": 3.07,
+   "vs_sma200h_pct": 6.5,
    "volume_24h_vs_avg": 1.41,
-   "pct_below_7d_high": 1.22
+   "pct_below_7d_high": 1.24
   },
   "ETH": {
-   "price": 1564.78,
-   "ret_1h_pct": 0.05,
-   "ret_24h_pct": 2.29,
-   "ret_7d_pct": 9.69,
-   "rsi14_1h": 45.8,
+   "price": 1564.38,
+   "ret_1h_pct": 0.03,
+   "ret_24h_pct": 2.27,
+   "ret_7d_pct": 9.66,
+   "rsi14_1h": 45.5,
    "atr1h_pct": 1.01,
-   "vs_sma50h_pct": 1.74,
-   "vs_sma200h_pct": 4.01,
+   "vs_sma50h_pct": 1.72,
+   "vs_sma200h_pct": 3.98,
    "volume_24h_vs_avg": 1.3,
-   "pct_below_7d_high": 2.41
+   "pct_below_7d_high": 2.43
   },
   "SOL": {
-   "price": 61.46,
-   "ret_1h_pct": 0.02,
-   "ret_24h_pct": 4.03,
-   "ret_7d_pct": 10.82,
-   "rsi14_1h": 55.6,
+   "price": 61.43,
+   "ret_1h_pct": -0.03,
+   "ret_24h_pct": 3.98,
+   "ret_7d_pct": 10.76,
+   "rsi14_1h": 55.3,
    "atr1h_pct": 0.97,
-   "vs_sma50h_pct": 2.91,
-   "vs_sma200h_pct": 5.17,
+   "vs_sma50h_pct": 2.87,
+   "vs_sma200h_pct": 5.12,
    "volume_24h_vs_avg": 1.27,
-   "pct_below_7d_high": 1.56
+   "pct_below_7d_high": 1.61
   },
   "XRP": {
-   "price": 0.8106,
-   "ret_1h_pct": 0.02,
-   "ret_24h_pct": 3.83,
-   "ret_7d_pct": 5.91,
-   "rsi14_1h": 49.8,
+   "price": 0.8108,
+   "ret_1h_pct": 0.05,
+   "ret_24h_pct": 3.86,
+   "ret_7d_pct": 5.93,
+   "rsi14_1h": 50.0,
    "atr1h_pct": 1.07,
-   "vs_sma50h_pct": 3.36,
-   "vs_sma200h_pct": 5.06,
+   "vs_sma50h_pct": 3.39,
+   "vs_sma200h_pct": 5.09,
    "volume_24h_vs_avg": 2.1,
-   "pct_below_7d_high": 1.74
+   "pct_below_7d_high": 1.71
   },
   "ADA": {
    "price": 0.13113,
@@ -91,16 +91,16 @@
    "pct_below_7d_high": 4.21
   },
   "LINK": {
-   "price": 7.909,
-   "ret_1h_pct": 0.03,
-   "ret_24h_pct": 2.3,
-   "ret_7d_pct": 5.01,
-   "rsi14_1h": 48.2,
+   "price": 7.906,
+   "ret_1h_pct": -0.01,
+   "ret_24h_pct": 2.26,
+   "ret_7d_pct": 4.97,
+   "rsi14_1h": 48.0,
    "atr1h_pct": 0.94,
-   "vs_sma50h_pct": 1.66,
-   "vs_sma200h_pct": 2.53,
+   "vs_sma50h_pct": 1.62,
+   "vs_sma200h_pct": 2.49,
    "volume_24h_vs_avg": 1.74,
-   "pct_below_7d_high": 2.53
+   "pct_below_7d_high": 2.57
   },
   "DOT": {
    "price": 0.5597,
@@ -115,16 +115,16 @@
    "pct_below_7d_high": 7.99
   },
   "LTC": {
-   "price": 42.377,
+   "price": 42.376,
    "ret_1h_pct": 0.26,
    "ret_24h_pct": 0.56,
    "ret_7d_pct": 3.67,
-   "rsi14_1h": 54.6,
+   "rsi14_1h": 54.5,
    "atr1h_pct": 0.94,
-   "vs_sma50h_pct": 0.61,
-   "vs_sma200h_pct": 0.88,
+   "vs_sma50h_pct": 0.6,
+   "vs_sma200h_pct": 0.87,
    "volume_24h_vs_avg": 1.16,
-   "pct_below_7d_high": 4.74
+   "pct_below_7d_high": 4.75
   },
   "BCH": {
    "price": 184.49,
@@ -139,16 +139,16 @@
    "pct_below_7d_high": 3.05
   },
   "UNI": {
-   "price": 4.5317,
-   "ret_1h_pct": 0.51,
-   "ret_24h_pct": 3.45,
-   "ret_7d_pct": 13.73,
-   "rsi14_1h": 62.0,
+   "price": 4.5284,
+   "ret_1h_pct": 0.44,
+   "ret_24h_pct": 3.37,
+   "ret_7d_pct": 13.64,
+   "rsi14_1h": 61.5,
    "atr1h_pct": 1.19,
-   "vs_sma50h_pct": 3.56,
-   "vs_sma200h_pct": 5.64,
+   "vs_sma50h_pct": 3.48,
+   "vs_sma200h_pct": 5.56,
    "volume_24h_vs_avg": 1.4,
-   "pct_below_7d_high": 1.82
+   "pct_below_7d_high": 1.89
   },
   "ATOM": {
    "price": 0.9603,
@@ -163,28 +163,28 @@
    "pct_below_7d_high": 4.28
   },
   "NEAR": {
-   "price": 2.2576,
-   "ret_1h_pct": -0.01,
-   "ret_24h_pct": 2.68,
-   "ret_7d_pct": 0.49,
-   "rsi14_1h": 52.1,
+   "price": 2.259,
+   "ret_1h_pct": 0.05,
+   "ret_24h_pct": 2.75,
+   "ret_7d_pct": 0.55,
+   "rsi14_1h": 52.5,
    "atr1h_pct": 1.34,
-   "vs_sma50h_pct": 2.33,
-   "vs_sma200h_pct": -0.35,
+   "vs_sma50h_pct": 2.39,
+   "vs_sma200h_pct": -0.28,
    "volume_24h_vs_avg": 0.98,
-   "pct_below_7d_high": 9.07
+   "pct_below_7d_high": 9.0
   },
   "AAVE": {
-   "price": 94.3,
-   "ret_1h_pct": -0.12,
-   "ret_24h_pct": 2.97,
-   "ret_7d_pct": 2.36,
-   "rsi14_1h": 45.4,
+   "price": 94.34,
+   "ret_1h_pct": -0.07,
+   "ret_24h_pct": 3.01,
+   "ret_7d_pct": 2.4,
+   "rsi14_1h": 45.6,
    "atr1h_pct": 1.08,
-   "vs_sma50h_pct": 1.93,
-   "vs_sma200h_pct": 1.32,
+   "vs_sma50h_pct": 1.97,
+   "vs_sma200h_pct": 1.36,
    "volume_24h_vs_avg": 1.3,
-   "pct_below_7d_high": 5.95
+   "pct_below_7d_high": 5.9
   }
  },
  "news": [
@@ -220,24 +220,14 @@
   "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data"
  ],
  "portfolio": {
-  "cash": 695.62,
-  "equity": 1000.95,
+  "cash": 799.16,
+  "equity": 1000.76,
   "positions": [
-   {
-    "symbol": "BTC",
-    "entry": 47279.74806,
-    "now": 49326.82,
-    "pnl_pct": 4.33,
-    "weight_pct": 10.4,
-    "stop": 45602.1558,
-    "tp": 50091.4872,
-    "held_h": 48.0
-   },
    {
     "symbol": "XRP",
     "entry": 0.7967981999999999,
-    "now": 0.8106,
-    "pnl_pct": 1.73,
+    "now": 0.8108,
+    "pnl_pct": 1.76,
     "weight_pct": 10.1,
     "stop": 0.77649,
     "tp": 0.8322379999999999,
@@ -246,8 +236,8 @@
    {
     "symbol": "ETH",
     "entry": 1559.6194199999998,
-    "now": 1564.78,
-    "pnl_pct": 0.33,
+    "now": 1564.38,
+    "pnl_pct": 0.31,
     "weight_pct": 10.0,
     "stop": 1512.0747999999999,
     "tp": 1636.782,
@@ -258,19 +248,6 @@
   "max_position_pct": 30.0
  },
  "recent_trades": [
-  {
-   "ts": 1797785100,
-   "side": "sell",
-   "symbol": "ETH",
-   "price": 1539.1100600000002,
-   "qty": 0.0658799655209062,
-   "usd": 101.3965176856799,
-   "fee": 0.1013965176856799,
-   "pnl": 1.9546736779634983,
-   "pnl_pct": 1.9676513719748032,
-   "reason": "вышел срок удержания",
-   "held_h": 48.0
-  },
   {
    "ts": 1797828197,
    "side": "sell",
@@ -372,6 +349,19 @@
    "usd": 100.05204514048093,
    "fee": 0.10005204514048092,
    "reason": "+8,6% за 7 дней, выше SMA50h (+1,6%) и SMA200h (+4,0%), объём 1,31×, RSI 1h остыл до 47 при 2,75% от недельного максимума — откат внутри тренда, а не погоня за пиком. Стоп ≈3 ATR, цель/стоп 1,67. Малый размер: третья ставка на тот же рынок, что BTC и XRP, и тонкая рождественская ликвидность."
+  },
+  {
+   "ts": 1798173874,
+   "side": "sell",
+   "symbol": "BTC",
+   "price": 49288.07363500001,
+   "qty": 0.002102841081813599,
+   "usd": 103.64498608313176,
+   "fee": 0.10364498608313176,
+   "pnl": 4.0200232208075874,
+   "pnl_pct": 4.039358909823377,
+   "reason": "вышел срок удержания",
+   "held_h": 48.0
   }
  ],
  "rules": {
