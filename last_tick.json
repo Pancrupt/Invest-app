@@ -1,5 +1,5 @@
 {
- "ts": 1798202665,
+ "ts": 1798216993,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798202665,
-     "equity": 1006.9,
-     "bench_hold": 857.48,
-     "basket_hold": 938.1
+     "ts": 1798216993,
+     "equity": 1002.8,
+     "bench_hold": 841.59,
+     "basket_hold": 917.12
     },
     "rules": {
      "log": [],
-     "ts": 1798202665,
-     "equity": 955.57,
-     "bench_hold": 857.48,
-     "basket_hold": 938.1
+     "ts": 1798216993,
+     "equity": 939.96,
+     "bench_hold": 841.59,
+     "basket_hold": 917.12
     }
    }
   },
@@ -27,15 +27,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798202665,
+     "ts": 1798216993,
      "equity": 1018.38,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
-     "log": [],
-     "ts": 1798202665,
-     "equity": 1028.34,
+     "log": [
+      "SPY: вышел срок удержания (+1.36%)"
+     ],
+     "ts": 1798216993,
+     "equity": 1027.87,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     }
