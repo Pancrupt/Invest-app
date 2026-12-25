@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798202574,
- "generated_at_iso": "2026-12-25 12:42 UTC",
+ "generated_at": 1798202665,
+ "generated_at_iso": "2026-12-25 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
   "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
   "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
@@ -264,11 +265,11 @@
   "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
   "X-Energy (XE) Catches the Santa Claus Rally Wave",
   "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027",
-  "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
   "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
   "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
   "SoundHound Went From $24 to $2.65 in Two Years. Is There Anything Left to Buy?",
   "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+  "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
   "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
   "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
   "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
@@ -276,8 +277,7 @@
   "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
   "Uber founder sends Elon Musk a rare message",
   "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
-  "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting",
-  "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power"
+  "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting"
  ],
  "portfolio": {
   "cash": 914.33,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 45.9
+    "held_h": 46.0
    }
   ],
   "max_positions": 3,
