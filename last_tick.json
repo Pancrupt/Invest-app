@@ -1,23 +1,25 @@
 {
- "ts": 1798193509,
+ "ts": 1798202574,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798193509,
-     "equity": 1005.71,
-     "bench_hold": 859.2,
-     "basket_hold": 936.54
+     "log": [
+      "XRP: тейк-профит (+4.24%)"
+     ],
+     "ts": 1798202574,
+     "equity": 1006.93,
+     "bench_hold": 857.74,
+     "basket_hold": 938.2
     },
     "rules": {
      "log": [],
-     "ts": 1798193509,
-     "equity": 956.78,
-     "bench_hold": 859.2,
-     "basket_hold": 936.54
+     "ts": 1798202574,
+     "equity": 955.48,
+     "bench_hold": 857.74,
+     "basket_hold": 938.2
     }
    }
   },
@@ -27,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798193509,
+     "ts": 1798202574,
      "equity": 1018.38,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
      "log": [],
-     "ts": 1798193509,
+     "ts": 1798202574,
      "equity": 1028.34,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
