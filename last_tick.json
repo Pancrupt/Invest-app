@@ -1,25 +1,23 @@
 {
- "ts": 1798217076,
+ "ts": 1798220206,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил SOL на $100"
-     ],
-     "ts": 1798217076,
-     "equity": 1002.63,
-     "bench_hold": 841.4,
-     "basket_hold": 917.33
+     "log": [],
+     "ts": 1798220206,
+     "equity": 1002.34,
+     "bench_hold": 841.96,
+     "basket_hold": 915.88
     },
     "rules": {
      "log": [],
-     "ts": 1798217076,
-     "equity": 940.25,
-     "bench_hold": 841.4,
-     "basket_hold": 917.33
+     "ts": 1798220206,
+     "equity": 939.48,
+     "bench_hold": 841.96,
+     "basket_hold": 915.88
     }
    }
   },
@@ -29,14 +27,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798217076,
+     "ts": 1798220206,
      "equity": 1018.38,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
      "log": [],
-     "ts": 1798217076,
+     "ts": 1798220206,
      "equity": 1027.87,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
