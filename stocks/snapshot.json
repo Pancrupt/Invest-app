@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798231381,
- "generated_at_iso": "2026-12-25 20:43 UTC",
+ "generated_at": 1798238599,
+ "generated_at_iso": "2026-12-25 22:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,31 @@
   }
  },
  "news": [
-  "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-  "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-  "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+  "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+  "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+  "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+  "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
   "1 Bold Prediction for GE Vernova in 2027",
   "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
   "Tesla's new $29,990 car comes with an expensive catch",
   "The 3 Best Stocks to Buy Before the New Year",
   "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
-  "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
-  "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-  "Nvidia’s biggest bull resets his stock price target for 2027",
-  "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-  "3 Reasons to Buy Coca-Cola Stock Before 2027",
   "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
   "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
   "Michael Burry is buying a chip supplier to Google",
-  "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-  "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
-  "Protecting Yourself From Financial Scams This Holiday Season",
-  "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-  "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
-  "Coinbase confirms exploit",
-  "Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple",
-  "Visa (V) Expanded Its Gaming Partnership Into Asia Pacific",
+  "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+  "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
   "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
   "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
   "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
   "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
   "PD or PLTR: Which Is the Better Value Stock Right Now?",
-  "HPE vs. AMD: Which Stock Is the Better Value Option?"
+  "HPE vs. AMD: Which Stock Is the Better Value Option?",
+  "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
+  "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+  "Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas",
+  "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+  "Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple"
  ],
  "portfolio": {
   "cash": 914.33,
@@ -291,7 +286,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 53.9
+    "held_h": 55.9
    }
   ],
   "max_positions": 3,

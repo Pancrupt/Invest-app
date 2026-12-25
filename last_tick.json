@@ -1,5 +1,5 @@
 {
- "ts": 1798231381,
+ "ts": 1798238599,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,19 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798231381,
-     "equity": 1002.77,
-     "bench_hold": 842.29,
-     "basket_hold": 915.41
+     "ts": 1798238599,
+     "equity": 1005.28,
+     "bench_hold": 849.6,
+     "basket_hold": 922.11
     },
     "rules": {
      "log": [
-      "закрыл LTC"
+      "BCH: вышел срок удержания (+2.84%)"
      ],
-     "ts": 1798231381,
-     "equity": 936.36,
-     "bench_hold": 842.29,
-     "basket_hold": 915.41
+     "ts": 1798238599,
+     "equity": 939.87,
+     "bench_hold": 849.6,
+     "basket_hold": 922.11
     }
    }
   },
@@ -29,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798231381,
+     "ts": 1798238599,
      "equity": 1018.38,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
      "log": [],
-     "ts": 1798231381,
+     "ts": 1798238599,
      "equity": 1027.87,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
