@@ -1,7 +1,7 @@
 {
- "version": "2026-12-22",
+ "version": "2026-12-22b",
  "channel": "beta",
- "notes": "W tabeli dyspozycji jest nowy przycisk «🌴 Urlop — wyślij wniosek»: pracownik podaje daty, a wniosek trafia do kierownika do zatwierdzenia, tak jak dotąd. Zawiera wszystkie wcześniejsze zmiany.",
- "zip": "aktualizacja-20261222.zip",
- "sha256": "fce06b2bddeccc3f94e14a4d873582a828594100127d4742a74d1e68c0ef939b"
+ "notes": "Można zamknąć tylko rano albo tylko popołudnie i ustawić, od której zaczyna się zmiana (np. 14:30), także dla kilku dni naraz: «Grafik» → kliknij dzień → «🕝 Pół dnia / inna godzina rozpoczęcia». Jeśli grafik jest już wysłany, bot sam napisze do osób, których to dotyczy. Zawiera wszystkie wcześniejsze zmiany.",
+ "zip": "aktualizacja-20261222b.zip",
+ "sha256": "b5164321e1df8706fca7dd136003a54f6cf1beccf6f3dc6924b10d1e85958c91"
 }
