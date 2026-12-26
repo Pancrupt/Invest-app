@@ -1,0 +1,35 @@
+# Бот второго бассейна online (бесплатный план Render). Токен вводится при создании, в репозитории его нет.
+services:
+  - type: web
+    name: basen2-bot
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: basen2-online
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ONLINE
+        value: "1"
+      - key: STATE_URL
+        value: https://qlfdnwwaugnponieljtb.supabase.co
+      - key: STATE_KEY   # публичный ключ: даёт доступ только к bot_load / bot_save, данные закрыты ключом из токена
+        value: sb_publishable_KC4fZmU3aXejC002ZlXkJg_G7N7CVHG
+      - key: POOL_CITY
+        value: Basen 2
+      - key: TIME_MORNING
+        value: 06:00-14:00
+      - key: TIME_EVENING
+        value: 14:00-22:00
+      - key: TIME_FULL
+        value: 06:00-22:00
+      - key: NEED_MORNING
+        value: "3"
+      - key: NEED_EVENING
+        value: "3"
+      - key: MAX_PER_SHIFT
+        value: "4"
+      - key: EXTRA_FROM
+        value: 2027-01

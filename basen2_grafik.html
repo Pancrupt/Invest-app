@@ -1,0 +1,1767 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Grafik</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{--bg:var(--tg-theme-secondary-bg-color,#f2f4f7);--card:var(--tg-theme-bg-color,#fff);--text:var(--tg-theme-text-color,#1d2329);
+--muted:var(--tg-theme-hint-color,#6b7480);--accent:var(--tg-theme-button-color,#1f4e79);--accent-text:var(--tg-theme-button-text-color,#fff);
+--line:rgba(127,127,127,.25);--ink:#1d2329;
+--r1:#bdd7ee;--r2:#c6e0b4;--r3:#f4b183;--short:#f8cbad;--over:#ffe699;--ok:#e2efda;--can:#e6f4df;--need:#a9dc93;--out:#f4cccc;--urlop:#d9c6f2}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font:14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;
+padding-top:calc(10px + var(--tg-safe-area-inset-top, 0px) + var(--tg-content-safe-area-inset-top, 0px))}
+.dc .nm{display:none}
+@media (min-width:900px){
+  main{max-width:1500px;margin:0 auto}
+  .calwrap{display:flex;gap:16px;align-items:flex-start}
+  .calwrap .calcol{flex:1 1 auto;min-width:0}
+  .calwrap .side{flex:0 0 380px;position:sticky;top:90px;max-height:calc(100vh - 110px);overflow:auto}
+  .calwrap .side .sum{margin-top:0}
+  .dc{min-height:96px;align-items:stretch}
+  .dc .n{font-size:13px}
+  .dc .nm{display:block;font-size:10px;line-height:1.25;text-align:left;color:var(--ink);margin-top:2px}
+  .dc .nm b{font-weight:700}
+}
+header h1{font-size:16px;margin:0;font-weight:600}
+header .stat{font-size:12px;color:var(--muted);width:100%;order:3}
+header .sp{flex:1}
+.badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--over);color:var(--ink)}
+[hidden]{display:none!important}
+button{font:inherit;color:var(--text);cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 10px}
+button:disabled{opacity:.45;cursor:default}
+button.pri{background:var(--accent);color:var(--accent-text);border-color:transparent}
+#banner{display:none;order:4;width:calc(100% + 24px);margin:2px -12px -10px;padding:8px 12px;background:#fff3c4;color:var(--ink);border-top:1px solid #e6d58a;font-size:13px}
+#banner.on{display:flex;gap:10px;align-items:center}
+#banner span{flex:1}
+main{padding:10px 12px 90px}
+.empty{padding:40px 10px;text-align:center;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--muted);margin:10px 0}
+.legend span{display:inline-flex;align-items:center;gap:4px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px}
+.chip{display:inline-block;min-width:24px;padding:1px 4px;border-radius:4px;font-weight:700;font-size:11px;color:var(--ink);text-align:center}
+.chip.R1{background:var(--r1)}.chip.R2{background:var(--r2)}.xo{color:#1e8e3e !important;font-weight:700}.xr{color:#d11f1f !important;font-weight:700}.xn{display:block;font-size:10px;font-weight:700}
+.chip.R3{background:var(--r3)}.chip.R4{background:#d9c3f0;color:#2b1a40}
+.warn{color:#c0392b;font-weight:600}
+
+/* ---- widok pracownika (kalendarz) ---- */
+.echips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin:0 -12px;padding-left:12px;padding-right:12px;scrollbar-width:none}
+.echips::-webkit-scrollbar{display:none}
+.echip{flex:0 0 auto;padding:6px 10px;border-radius:16px;font-size:13px;white-space:nowrap}
+.echip small{display:block;font-size:10px;color:var(--muted)}
+.echip.on{background:var(--accent);color:var(--accent-text);border-color:transparent}
+.echip.on small{color:var(--accent-text);opacity:.8}
+.echip.under small{color:#c0392b}
+.echip.on.under small{color:var(--accent-text)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}
+.cal .wd{font-size:11px;text-align:center;color:var(--muted);padding:2px 0}
+.cal .wd.we{color:#c0392b}
+.dc{position:relative;min-height:58px;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:3px 3px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;color:var(--text)}
+.dc .n{font-size:12px;font-weight:600;align-self:flex-start;padding-left:2px}
+.dc.off .n{color:#c0392b}
+.cv.shut,td.cov.shut{background:#c9c9c9;color:#333}.late{font-size:10px;font-weight:600;color:#b45309;white-space:nowrap}
+.dc.closed{background:#c9c9c9 !important;color:#333;opacity:.8}.dc .lock{font-size:15px;line-height:1.2}
+td.cell.closed{background:#c9c9c9 !important}th.day.closed{background:#9a9a9a !important;color:#fff}
+.dc .av{font-size:9px;color:#2f6b1f;font-weight:600;text-align:center;line-height:1.1}
+.dc .cv{font-size:10px;line-height:1.15;text-align:center;width:100%;border-radius:4px;padding:1px 0;color:var(--ink)}
+.dc .cv.short{background:var(--short)}.dc .cv.over{background:var(--over)}.dc .cv.ok{background:var(--ok)}
+.dc .cv.cap,td.cov.cap{background:#f4b183;font-weight:700}
+.dc.can{background:var(--can);color:var(--ink)}
+.dc.need{background:var(--need);color:var(--ink);border-color:#5aa83d}
+.dc.work{background:#eef4fb;color:var(--ink)}
+.dc.outside{background:var(--out);color:var(--ink)}
+.dc.outside .chip{box-shadow:0 0 0 2px #c00}
+.dc.no{opacity:.55}
+.dc.urlop,td.cell.urlop{background:var(--urlop) !important;color:var(--ink)}.dc.urlop .av,td.cell.urlop small{font-weight:700}
+.vacrow{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;margin:4px 0}
+.vacform label{display:block;font-size:13px;margin:8px 0 2px}.vacform input{font:inherit;padding:8px;border:1px solid #bbb;border-radius:8px;width:100%;box-sizing:border-box}
+.dc .dot{position:absolute;top:4px;right:4px;width:7px;height:7px;border-radius:50%;background:#e74c3c}
+.dc.target{outline:3px solid #2e8b2e;outline-offset:-1px;animation:pulse 1.2s infinite}
+.dc.target.need{outline-color:#1b5e20}
+.dc.moving{outline:3px solid #c97a00;outline-offset:-1px}
+@keyframes pulse{50%{outline-color:transparent}}
+.sum{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.sum h2{margin:0 0 2px;font-size:15px}
+.sum p{margin:0 0 8px;color:var(--muted);font-size:13px}
+.sum h3{font-size:11px;margin:10px 0 6px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.3px}
+.cards{display:flex;flex-wrap:wrap;gap:6px}
+.dcard{text-align:left;padding:6px 8px;min-width:104px;background:var(--can);border-color:#cfe5c4;color:var(--ink)}
+.dcard.need{background:var(--need);border-color:#5aa83d}
+.dcard.work{background:#eef4fb;border-color:#c5d8ec}
+.dcard b{display:block;font-size:13px}
+.dcard small{display:block;color:#59626c;font-size:11px}
+
+/* ---- tabela (komputer) ---- */
+.wrap{overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;max-height:calc(100vh - 200px)}
+table{border-collapse:separate;border-spacing:0;font-size:12px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:0;height:30px;min-width:36px}
+thead th{position:sticky;background:var(--card);z-index:5}
+thead tr:nth-child(1) th{top:0;height:38px}
+thead tr:nth-child(2) th{top:38px}
+thead tr:nth-child(3) th{top:68px}
+th.name{position:sticky;left:0;z-index:6;background:var(--card);text-align:left;padding:2px 8px;min-width:180px;max-width:220px;font-weight:500}
+thead th.name{z-index:7}
+th.name small{display:block;color:var(--muted);font-weight:400;font-size:11px}
+tbody th.name{cursor:pointer}
+th.day div{font-size:13px;font-weight:600}
+th.day small{color:var(--muted)}
+th.day.off div{color:#c0392b}
+th.day.col-can{background:var(--can);color:var(--ink)}
+th.day.col-need{background:var(--need);color:var(--ink)}
+th.day.col-work{background:var(--r1);color:var(--ink)}
+td.cov{font-weight:600;color:var(--ink)}
+td.cov.short{background:var(--short)}td.cov.over{background:var(--over)}td.cov.ok{background:var(--ok)}
+td.cell{cursor:pointer}
+td.cell.can{background:var(--can)}
+td.cell.can.need{background:var(--need)}
+td.cell .av{font-size:10px;color:#2f6b1f}
+td.cell.need .av{font-weight:700}
+td.cell:hover{outline:2px solid #2f6ea8;outline-offset:-2px}
+td.cell.outside{background:var(--out)}
+td.cell.outside .chip{box-shadow:0 0 0 2px #c00}
+td.cell.target{background:#7fcf63 !important;outline:2px dashed #1b5e20;outline-offset:-3px}
+td.cell.moving{outline:2px solid #c97a00;outline-offset:-2px}
+tr.sel th.name{background:#fff7d6;color:var(--ink)}
+td .chip{cursor:grab}
+td.hrs{min-width:74px;padding:0 6px;font-weight:600}
+td.hrs.under{background:var(--short);color:var(--ink)}td.hrs.overh{background:var(--over);color:var(--ink)}
+
+/* ---- arkusz akcji ---- */
+#shade{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:40;display:none}
+#sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:480px;background:var(--card);color:var(--text);z-index:41;border-radius:14px 14px 0 0;
+padding:12px 14px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(0,0,0,.2);transform:translateY(105%);transition:transform .18s ease;max-height:80vh;overflow:auto}
+#sheet.on{transform:none}
+#shade.on{display:block}
+#sheet .h{font-weight:600;font-size:15px}
+#sheet .c{font-size:12px;color:var(--muted);margin:2px 0 8px}
+#sheet .btn{display:flex;align-items:center;gap:8px;width:100%;text-align:left;margin:5px 0;padding:10px}
+#sheet .btn.cur{background:#eef4fb;color:var(--ink)}
+#sheet .btn i{margin-left:auto;font-style:normal;font-size:11px;color:#c0392b}
+#sheet .who{font-size:12px;margin:6px 0;color:var(--text)}
+#sheet .row{display:flex;align-items:center;gap:6px;margin:4px 0;font-size:13px}
+#sheet .row .nm{flex:1;cursor:pointer;text-decoration:underline dotted}
+#sheet .row button{padding:4px 8px}
+.brak{font-size:9px;font-weight:700;color:#fff;background:#c0392b;border-radius:3px;padding:0 3px;line-height:1.4}
+.nadw{font-size:9px;font-weight:700;color:#5c4400;background:var(--over);border-radius:3px;padding:0 3px;line-height:1.4}
+.cand{font-size:10px;font-weight:700;color:#1b5e20}
+.cand.none{color:#c0392b}
+.alert{background:var(--short);color:var(--ink);border-radius:6px;padding:6px 8px;font-size:13px;margin:4px 0 8px;font-weight:600}
+.okmsg{background:var(--ok);color:var(--ink);border-radius:6px;padding:6px 8px;font-size:13px;margin:4px 0 8px}
+#sheet .sec{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.3px;margin:12px 0 4px}
+#sheet .row{flex-wrap:wrap;padding:6px 0;border-bottom:1px solid var(--line)}
+#sheet .row button.fill{background:var(--need);border-color:#2e8b2e;color:var(--ink)}
+#sheet .row button.mv{font-size:12px}
+#sheet .tag{font-size:10px;font-weight:700;background:var(--need);color:var(--ink);border-radius:3px;padding:1px 5px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2329;color:#fff;padding:8px 14px;border-radius:8px;display:none;z-index:60;max-width:90vw;font-size:13px}
+</style></head>
+<body>
+<header><h1 id="title">Grafik</h1><span id="modebadge" class="badge" hidden></span><span class="sp"></span>
+<button id="fs" title="Pełny ekran" style="display:none">⛶ Pełny ekran</button><button id="ext" title="Otwórz w przeglądarce" style="display:none">🖥 W przeglądarce</button>
+<button id="mode">Kadry</button><button id="hist">Historia</button><button id="asemp" title="Podgląd jako pracownik">👁 Jako pracownik</button><button id="launch" class="pri" hidden>🚀 Uruchom bota</button><button id="upd" class="pri" hidden title="Jest nowa wersja bota">🔄 Aktualizuj</button><button id="help" title="Zgłoś problem">🆘</button><button id="undo" title="Cofnij (Ctrl+Z)" disabled>↩️ Cofnij</button><button id="redo" title="Ponów (Ctrl+Y)" disabled>↪️</button><button id="view">Tabela</button><button id="build">Ułóż od nowa</button>
+<span class="stat" id="stat"></span>
+<div id="banner"><span id="btext"></span><button id="bcancel">Anuluj</button></div></header>
+<main id="main"><p class="empty">Ładuję…</p></main>
+<div id="shade"></div><div id="sheet"></div><div id="toast"></div>
+<script>
+const tg = window.Telegram && window.Telegram.WebApp;
+if (tg) { tg.ready(); tg.expand(); }
+const INIT = (tg && tg.initData) || '';
+// Wejście z przeglądarki: bot daje token w linku (#t=…), chowamy go z adresu i trzymamy na czas sesji.
+let TOKEN = '';
+try { TOKEN = sessionStorage.getItem('pool_t') || ''; } catch (e) {}
+{
+  const m = location.hash.match(/t=([0-9a-f]{32})/);
+  if (m) {
+    TOKEN = m[1];
+    try { sessionStorage.setItem('pool_t', TOKEN); } catch (e) {}
+    history.replaceState(null, '', location.pathname);
+  }
+}
+const authHeaders = () => ({'X-Init-Data': INIT, 'X-Token': TOKEN});
+const WD = ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'Sb', 'Nd'];
+const S = {data: null, raw: null, mode: 'disp', hist: null, histKind: 'kadry', sel: null, move: null, dragging: false, view: innerWidth < 760 ? 'cal' : 'table'};
+const K = () => S.mode === 'kadry';
+const V = () => !!(S.raw && S.raw.role === 'emp');   // pracownik: tylko podgląd
+const H = () => S.mode === 'hist';
+
+// Historia: grafik z archiwum (tylko do podglądu) w tym samym formacie co bieżący.
+function histData() {
+  const h = S.hist, kind = S.histKind;
+  if (!h) return {...S.raw, month: null};
+  return {
+    month: {ym: h.ym, title: h.title, built: true, published: true}, shifts: {...S.raw.shifts, ...(h.shifts || {})},
+    days: h.days.map(d => ({...d, cov: d['cov_' + kind], ...(kind === 'kadry' ? {times: {}, start: []} : {})})),
+    emps: h.emps.map(e => ({uid: e.uid, name: e.name, etat: e.etat, target: e.target, sched: e[kind], avail: {},
+      hours: e['hours_' + kind], answered: true, auto: false, cap: null, asked: null, kviol: [], kprev: []})),
+  };
+}
+
+async function loadHistory(ym) {
+  try {
+    const r = await fetch('/api/history?ym=' + encodeURIComponent(ym), {headers: authHeaders()});
+    const j = await r.json();
+    if (j.error) { toast(j.error); return; }
+    S.hist = j.history;
+    if (!S.hist.emps.some(e => Object.keys(e[S.histKind]).length)) S.histKind = S.histKind === 'kadry' ? 'emp' : 'kadry';
+    S.sel = null; S.data = histData(); render();
+  } catch (e) { toast('Brak połączenia z botem.'); }
+}
+
+function histBar() {
+  const list = S.raw.history || [], h = S.hist;
+  let x = '<div class="sum" style="margin:0 0 10px">';
+  x += '<div class="echips">' + list.map(m => `<button class="echip hmonth ${h && h.ym === m.ym ? 'on' : ''}" data-ym="${m.ym}">${esc(m.title)}<small>${m.source === 'test' ? 'test' : m.source === 'import' ? 'import' : 'bot'}</small></button>`).join('') + '</div>';
+  if (h) {
+    x += ['emp', 'kadry'].filter(k => h.at[k]).map(k => `<button class="hkind" data-k="${k}" style="margin:2px;${S.histKind === k ? 'background:var(--accent);color:var(--accent-text)' : ''}">${k === 'emp' ? 'Dla pracowników' : 'Dla kadr'}</button>`).join('');
+    x += `<p>Zapis: ${esc(h.at[S.histKind] || '—')}${h.source[S.histKind] === 'import' ? ' (import z Excela)' : h.source[S.histKind] === 'test' ? ' (dane testowe)' : ''}. Tylko do podglądu. Bot bierze ten miesiąc pod uwagę przy następnym grafiku (niedziele, przerwy na przełomie miesięcy).</p>`;
+    x += '<button class="btn pri hexcel" style="width:100%;margin:0 0 6px">📄 Excel tego miesiąca do Telegramu</button>';
+  }
+  const L = S.raw.links;
+  if (L && L.unlinked.length) x += `<div class="sec">Z historii, bez powiązania (${L.unlinked.length})</div><p style="margin:2px 0 6px">Kliknij, aby wskazać pracownika. Kto się zarejestruje pod tym samym imieniem, zostanie powiązany sam.</p>` + L.unlinked.map(u => `<button class="hunl" data-key="${esc(u.key)}" style="margin:2px">${esc(u.name)}</button>`).join('');
+  x += '<button class="btn htpl" style="width:100%;margin-top:8px">📥 Wzór do importu (Excel)</button>';
+  x += '<p>Grafik z innego miesiąca (np. sprzed bota) wyślij botowi jako plik Excel w formacie wzoru albo «Grafik dla kadr». Bot rozpozna osoby i zapyta, czy zapisać w historii.</p></div>';
+  return x;
+}
+
+// W trybie «Kadry» podmieniamy dane: grafik dla kadr zamiast grafiku z dyspozycji, a «dyspozycja»
+// to zmiany dozwolone przez przepisy. Dzięki temu kalendarz, tabela i przenoszenie działają tak samo.
+function derive(raw) {
+  if (!raw.month || S.mode !== 'kadry') return raw;
+  const shifts = {R1: raw.shifts.R1, R2: raw.shifts.R2, ...(raw.kadry.shifts || {})};
+  const days = raw.days.map(d => ({...d, cov: d.kcov || [0, 0]}));
+  const emps = raw.emps.filter(e => !e.unreg).map(e => {
+    const avail = {};
+    raw.days.forEach(d => {
+      const c = e.ksched[d.d];
+      if (c) { avail[d.d] = [c]; return; }
+      const a = e.kallow[d.d] || {};
+      const ok = Object.keys(a).filter(x => !a[x]);
+      if (ok.length) avail[d.d] = ok;
+    });
+    return {...e, sched: e.ksched, avail, hours: e.khours, target: e.ktarget, answered: true, auto: false, cap: null, asked: null};
+  });
+  return {...raw, shifts, days, emps, month: {...raw.month, built: raw.kadry.built}};
+}
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+// «R4@10:00-14:00» — смена с произвольным временем: на чипе код и часы, подробности в подсказке
+const chipLabel = c => {
+  if (!String(c).includes('@')) return c;
+  const [l, t] = c.split('@');
+  const [a, b] = t.split('-').map(x => +x.slice(0, 2) + +x.slice(3) / 60);
+  return l === 'R4' || (b - a < 8 && l !== 'R3') ? `${l}·${fmtH(b - a)}h` : l;
+};
+const offLabel = c => c === 'KRW' ? '🩸' : c === 'U' ? '🌴 U' : esc(c);
+const chip = (c, attrs = '') => `<span class="chip ${String(c).split('@')[0]}" ${String(c).includes('@') ? `title="${esc(c.split('@')[1])}"` : ''} ${attrs}>${esc(chipLabel(c))}</span>`;
+const fmtH = h => String(Math.round(h * 10) / 10);
+const emp = uid => S.data.emps.find(e => e.uid === uid);
+const dayOf = d => S.data.days[d - 1];
+const mm = () => S.data.month.ym.slice(5);
+const dlabel = d => `${dayOf(d).wd} ${pad(d)}.${mm()}`;
+const short = name => name.replace(/\s*\(test\)$/, '');
+
+function toast(t) { const el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', 3500); }
+function haptic() { try { tg && tg.HapticFeedback && tg.HapticFeedback.impactOccurred('light'); } catch (e) {} }
+const askYes = m => ask(m);   // w obsłudze kliknięć «ask» jest przesłonięte zmienną
+function ask(msg) {
+  return new Promise(res => {
+    if (tg && INIT && tg.showConfirm) tg.showConfirm(msg, ok => res(!!ok)); else res(confirm(msg));
+  });
+}
+
+async function api(path, body) {
+  try {
+    const headers = authHeaders();
+    const opt = {headers};
+    if (body !== undefined) { opt.method = 'POST'; headers['Content-Type'] = 'application/json'; headers['X-Pool'] = '1'; opt.body = JSON.stringify(body); }
+    if (K() && (path === '/api/set' || path === '/api/move')) path = path.replace('/api/', '/api/kadry/');
+    if (path === '/api/state' && S.previewUid) path += '?as=' + encodeURIComponent(S.previewUid);
+    const r = await fetch(path, opt);
+    if (r.status === 403) { $('main').innerHTML = '<p class="empty">Brak dostępu. Otwórz edytor z czatu z botem w Telegramie (przycisk «Grafik» obok pola wiadomości). Edytor jest tylko dla kierownika.</p>'; return; }
+    const j = await r.json();
+    if (j.error) toast(j.error); else if (body !== undefined) haptic();
+    if (j.state) { S.raw = j.state; S.data = V() ? j.state : H() ? histData() : derive(j.state); render(); }
+    return j;
+  } catch (e) {
+    toast('Brak połączenia z botem. Bot mógł zostać uruchomiony ponownie: zamknij «Grafik» i otwórz go jeszcze raz z czatu.');
+    return {error: 'offline'};
+  }
+}
+
+function needsAny(day, codes) { return codes.some(c => S.data.shifts[c].covers.some(p => day.cov[p] < day.need[p])); }
+const fills = (day, c) => S.data.shifts[c].covers.some(p => day.cov[p] < day.need[p]);
+// na tej zmianie jest już maksimum osób
+const isFull = (d, c) => S.data.shifts[c].covers.some(p => dayOf(d).cov[p] >= S.raw.max_per_shift);
+async function okFull(d, c) {
+  return !isFull(d, c) || await ask(`Na tej zmianie jest już ${S.raw.max_per_shift} osób (maksimum). Postawić mimo to?`);
+}
+// ta osoba może przyjść tego dnia i uzupełni brak
+const canFill = (x, d) => !x.sched[d] && (x.avail[d] || []).some(c => fills(dayOf(d), c));
+// zmiana stoi tam, gdzie jest nadwyżka: można ją zabrać bez tworzenia braku
+function spare(x, d) {
+  const c = x.sched[d]; if (!c) return false;
+  const day = dayOf(d);
+  return S.data.shifts[c].covers.length > 0 && S.data.shifts[c].covers.every(p => day.cov[p] > day.need[p]);
+}
+function spareDays(x, except) { return S.data.days.filter(dd => dd.d !== except && spare(x, dd.d)).map(dd => dd.d); }
+function shortText(day) {
+  const n = ['rano', 'popołudnie'];
+  return [0, 1].filter(p => day.cov[p] < day.need[p]).map(p => `${n[p]} ${day.need[p] - day.cov[p]}`).join(', ');
+}
+function isShort(day) { return day.cov[0] < day.need[0] || day.cov[1] < day.need[1]; }
+// godziny zmiany w danym dniu: kierownik mógł przesunąć początek (w grafiku dla kadr zawsze zwykłe godziny)
+const shiftOn = (c, d) => { const s = S.raw.shifts[c] || S.data.shifts[c], t = !K() && ((dayOf(d) || {}).times || {})[c]; return t ? {...s, ...t} : s; };
+const lateChip = (c, day) => !K() && (day.times || {})[c] ? `<small class="late">od ${esc(day.times[c].time.split('-')[0])}</small>` : '';
+function dayNote(day) {
+  if (day.closed) return '';
+  const n = ['rano', 'popołudnie'];
+  return [...(day.half != null ? [`🔒 ${n[day.half]} zamknięte`] : []), ...[0, 1].filter(p => (day.start || [])[p]).map(p => `⏰ ${n[p]} od ${day.start[p]}`)].join(' · ');
+}
+function covNote(day) {
+  const n = ['rano', 'popoł.'];
+  return [0, 1].map(p => {
+    if (day.half === p) return `${n[p]} 🔒`; const t = `${n[p]} ${day.cov[p]}/${day.need[p]}`; return day.cov[p] < day.need[p] ? `<span class="warn">${t}</span>` : t; }).join(' · ');
+}
+// licznik dodatkowych zmian: zielony do limitu, czerwony powyżej
+const xCls = e => !e.extra || e.extra.hours <= 0 ? '' : e.extra.shifts > e.extra.max ? 'xr' : 'xo';
+const xName = (e, text) => xCls(e) ? `<span class="${xCls(e)}">${esc(text)}</span>` : esc(text);
+const xBadge = e => xCls(e) ? `<span class="xn ${xCls(e)}">+${fmtH(e.extra.shifts)}</span>` : '';
+function hoursCls(e) { return e.target == null ? '' : e.hours < e.target ? 'under' : e.hours > e.target ? 'overh' : ''; }
+
+/* ---------- widok pracownika (tylko podgląd) ---------- */
+function renderViewer() {
+  const D = S.raw;
+  $('title').textContent = D.month ? 'Grafik: ' + D.month.title : 'Grafik';
+  $('stat').textContent = S.previewUid ? `podgląd jako: ${short((D.emps || []).find(x => x.uid === D.me)?.name || '')}` : 'grafik opublikowany';
+  $('view').textContent = S.view === 'cal' ? 'Tabela' : 'Kalendarz';
+  if (!D.month) { $('main').innerHTML = `<p class="empty">${esc(D.note || 'Grafik jeszcze nie jest gotowy.')}</p><div class="sum" style="max-width:520px;margin:0 auto">${vacEmpBlock()}</div>`; return; }
+  if (S.view === 'cal') renderCal(); else renderTable();
+}
+
+// 🌴 Urlop: pracownik wybiera daty od–do i wysyła wniosek; kierownik zatwierdza albo odrzuca.
+function vacEmpBlock() {
+  const my = S.raw.myvac;
+  if (!my) return '';
+  let h = '<div class="sec">🌴 Urlop</div>';
+  my.forEach(v => {
+    h += `<div class="vacrow">${esc(v.period)} · ${v.work} dni rob. · ${esc(v.status_text)}` +
+      (v.status === 'pending' && !S.previewUid ? ` <button class="btn vaccancel" data-id="${v.id}" style="padding:2px 8px">↩️ Wycofaj</button>` : '') + '</div>';
+  });
+  return h + `<button class="btn pri vacnew" style="width:100%;margin:6px 0" ${S.previewUid ? 'disabled' : ''}>🌴 Wniosek o urlop</button>`;
+}
+function isoDay(dt) { return `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`; }
+function vacWork(a, b) {
+  let n = 0, all = 0;
+  for (let x = new Date(a + 'T12:00'); isoDay(x) <= b; x.setDate(x.getDate() + 1)) { all++; if (x.getDay() % 6) n++; }
+  return [all, n];
+}
+function vacSheet() {
+  const t = new Date(), today = isoDay(t);
+  openSheet(`<div class="h">🌴 Wniosek o urlop</div><div class="vacform">` +
+    `<label>Od (pierwszy dzień urlopu)</label><input type="date" id="vfrom" min="${today}" value="${today}">` +
+    `<label>Do (ostatni dzień urlopu)</label><input type="date" id="vto" min="${today}" value="${today}">` +
+    `<label>Komentarz (nieobowiązkowo)</label><input type="text" id="vnote" maxlength="200" placeholder="np. wyjazd rodzinny">` +
+    `<p class="c" id="vinfo"></p></div>` +
+    `<button class="btn pri" data-m="send" style="width:100%">📨 Wyślij do kierownika</button><button class="btn" data-m="close" style="width:100%;margin-top:6px">Anuluj</button>`,
+    ev => {
+      const m = ev.target.closest('[data-m]'); if (!m) return;
+      if (m.dataset.m === 'close') { closeSheet(); return; }
+      const a = $('vfrom').value, b = $('vto').value;
+      if (!a || !b) { toast('Wybierz obie daty.'); return; }
+      if (b < a) { toast('Data końca jest wcześniejsza niż początku.'); return; }
+      api('/api/vacation', {from: a, to: b, note: $('vnote').value}).then(j => {
+        if (j && !j.error) { closeSheet(); toast('Wniosek wysłany. Bot napisze, gdy kierownik go rozpatrzy.'); }
+      });
+    });
+  const upd = () => {
+    if ($('vto').value < $('vfrom').value) $('vto').value = $('vfrom').value;
+    $('vto').min = $('vfrom').value;
+    const [all, n] = vacWork($('vfrom').value, $('vto').value);
+    $('vinfo').textContent = `${all} dni, w tym ok. ${n} roboczych (bez sobót i niedziel; święta bot odliczy sam).`;
+  };
+  $('vfrom').onchange = upd; $('vto').onchange = upd; upd();
+}
+// Kierownik: wnioski czekające na decyzję.
+function vacDirBlock() {
+  const v = S.raw.vacations || [];
+  if (!v.length) return '';
+  return `<div class="alert">🌴 Wnioski o urlop: ${v.length}</div>` + v.map(x =>
+    `<div class="vacrow"><b>${esc(short(x.name))}</b> ${esc(x.period)} · ${x.work} dni rob. (${x.work * 8} h)` +
+    ` <button class="btn pri vacdec" data-id="${x.id}" data-ok="1" style="padding:2px 8px">✅ Zatwierdź</button>` +
+    `<button class="btn vacdec" data-id="${x.id}" data-ok="" style="padding:2px 8px">❌ Odrzuć</button></div>`).join('');
+}
+
+function viewerBlock() {
+  const D = S.raw, me = D.emps.find(x => x.uid === D.me);
+  let h = me ? `<p><b>Twoje zmiany: ${Object.keys(me.sched).length}</b> · ${fmtH(me.hours)}${me.target != null ? ' z ' + me.target : ''} h</p>` : '';
+  (D.mycalls || []).forEach(c => {
+    h += `<div class="alert">🚨 Pilnie potrzebna osoba: ${dlabel(c.d)} ${chip(c.code)}` +
+      (c.answered ? ` — odpowiedziałeś(-aś): ${c.yes ? '✅ mogę' : '❌ nie mogę'}` : '') + '</div>' +
+      `<button class="btn pri vcall" data-cid="${c.id}" data-yes="1" ${S.previewUid ? 'disabled' : ''}>✅ Mogę przyjść</button>` +
+      `<button class="btn vcall" data-cid="${c.id}" data-yes="" ${S.previewUid ? 'disabled' : ''}>❌ Nie mogę</button>`;
+  });
+  const st = {pending: '⏳ czeka', approved: '✅ zatwierdzone', rejected: '❌ odrzucone'};
+  if ((D.myreq || []).length) h += '<div class="sec">Twoje prośby o dodatkowe zmiany</div>' +
+    D.myreq.map(r => `<div class="row" style="font-size:13px">${dlabel(r.d)} ${chip(r.code)} ${st[r.status] || r.status}</div>`).join('');
+  if (me && me.myextra && me.myextra.hours > 0) h += `<p>Dodatkowe zmiany do rozliczenia: <b>${fmtH(me.myextra.hours / 8)}</b> (${fmtH(me.myextra.hours)} h).</p>`;
+  h += vacEmpBlock();
+  h += '<p>Czerwone dni to braki ludzi. Kliknij dzień, żeby zobaczyć, kto pracuje, i poprosić o dodatkową zmianę. 🌴 U — urlop.</p>';
+  return h;
+}
+
+function viewerDay(d) {
+  const day = dayOf(d);
+  if (day.closed) { openSheet(`<div class="h">${dlabel(d)}</div><div class="okmsg">🔒 Basen zamknięty, nikt nie pracuje.</div><button class="btn" data-m="close">Zamknij</button>`, () => closeSheet()); return; }
+  let h = `<div class="h">${dlabel(d)}</div><div class="c">${covNote(day)}</div>${dayNote(day) ? `<div class="okmsg">${dayNote(day)}</div>` : ''}${whoWorks(d)}`;
+  const req = day.req || {};
+  const codes = Object.keys(req);
+  if (codes.length) {
+    h += '<div class="sec">Brakuje ludzi — możesz poprosić o zmianę</div>';
+    codes.forEach(c => {
+      const why = S.previewUid ? 'podgląd kierownika' : req[c];
+      const warn = why ? [] : ((day.warn || {})[c] || []);
+      const s = S.raw.shifts[c];
+      h += `<button class="btn ${why ? '' : 'pri'}" data-code="${c}" ${why ? 'disabled' : ''}>${chip(c)}🙋 Poproś o tę zmianę: ${esc(shiftOn(c, d).time)}` +
+        (why ? `<i style="flex-basis:100%;margin:2px 0 0;white-space:normal">${esc(why)}</i>` : '') +
+        (warn.length ? `<i style="flex-basis:100%;margin:2px 0 0;white-space:normal">⚠️ ${warn.map(esc).join('; ')}. Możesz wysłać, decyduje kierownik.</i>` : '') + '</button>';
+    });
+  } else h += '<div class="okmsg">Na tym dniu nie brakuje ludzi.</div>';
+  h += '<button class="btn" data-m="close">Zamknij</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.code) {
+      const warn = (day.warn || {})[b.dataset.code] || [];
+      if (warn.length && !await askYes(`Uwaga (Kodeks pracy): ${warn.join('; ')}. Wysłać prośbę mimo to? Kierownik zobaczy to ostrzeżenie i zdecyduje.`)) return;
+      const j = await api('/api/extra', {d, code: b.dataset.code});
+      if (j && !j.error) toast('Prośba wysłana do kierownika. Odpowiedź przyjdzie w czacie z botem.');
+      return;
+    }
+    closeSheet();
+  });
+}
+
+function asEmpSheet() {
+  const list = S.raw.emps.filter(e => !e.auto);
+  openSheet(`<div class="h">👁 Podgląd jako pracownik</div><div class="c">Zobaczysz «Grafik» tak, jak widzi go pracownik: tylko wysłany grafik, bez edycji.</div>` +
+    list.map(e => `<button class="btn" data-uid="${esc(e.uid)}">${esc(e.name)}</button>`).join('') + '<button class="btn" data-m="close">Anuluj</button>', ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.uid) { S.previewUid = b.dataset.uid; S.sel = null; S.mode = 'disp'; api('/api/state'); }
+    closeSheet();
+  });
+}
+
+function renderHist() {
+  const h = S.hist, list = S.raw.history || [];
+  $('title').textContent = 'Historia' + (h ? ': ' + h.title : '');
+  $('stat').textContent = h ? (S.histKind === 'kadry' ? 'grafik dla kadr' : 'grafik dla pracowników') + ' · tylko podgląd' : 'archiwum grafików';
+  $('build').disabled = true;
+  $('mode').textContent = 'Kadry'; $('hist').textContent = '← Grafik';
+  $('view').textContent = S.view === 'cal' ? 'Tabela' : 'Kalendarz';
+  if (!h) {
+    $('main').innerHTML = histBar() + `<p class="empty">${list.length ? 'Wybierz miesiąc u góry.' : 'Historia jest pusta. Grafik trafia tu sam po wysłaniu pracownikom i po eksporcie dla kadr; starsze miesiące możesz zaimportować z Excela.'}</p>`;
+    return;
+  }
+  if (S.view === 'cal') renderCal(); else renderTable();
+  $('main').insertAdjacentHTML('afterbegin', histBar());
+  renderBanner();
+}
+
+function render() {
+  const D = S.data;
+  closeSheet();
+  const test = S.raw && S.raw.mode === 'test';
+  $('modebadge').hidden = !test && !V();
+  $('modebadge').textContent = V() ? '👁 Tylko podgląd' : test ? '🧪 Tryb testowy' : '';
+  ['mode', 'hist', 'build', 'ext'].forEach(id => { $(id).hidden = V(); });
+  $('launch').hidden = V() || !test;
+  $('asemp').hidden = V() && !S.previewUid;
+  $('asemp').textContent = S.previewUid ? '← Wróć do edycji' : '👁 Jako pracownik';
+  const up = !V() && S.raw && S.raw.update;
+  $('upd').hidden = !up;
+  if (up) $('upd').textContent = '🔄 Aktualizuj (' + up.version + ')';
+  if (V()) { renderViewer(); return; }
+  if (H()) { renderHist(); return; }
+  $('hist').textContent = 'Historia';
+  if (!D.month) {
+    $('title').textContent = 'Grafik';
+    $('main').innerHTML = '<p class="empty">Nie ma jeszcze miesiąca. W bocie kliknij «📨 Zbierz dyspozycje».</p>';
+    $('build').disabled = true; return;
+  }
+  $('title').textContent = (K() ? 'Grafik dla kadr: ' : 'Grafik: ') + D.month.title;
+  let sh = 0, ov = 0;
+  D.days.forEach(d => [0, 1].forEach(p => { if (d.cov[p] < d.need[p]) sh++; else if (d.cov[p] > d.need[p]) ov++; }));
+  if (K()) {
+    const nv = S.raw.emps.reduce((a, e) => a + e.kviol.length, 0);
+    $('stat').textContent = D.month.built ? `Kodeks pracy · naruszeń: ${nv} · brakuje: ${sh}` : 'jeszcze nie ułożony';
+    $('build').disabled = false;
+    $('build').textContent = D.month.built ? 'Ułóż od nowa' : 'Ułóż dla kadr';
+  } else {
+    $('stat').textContent = (D.month.published ? (D.month.imported ? 'grafik z pliku' : 'wysłany pracownikom') : D.month.built ? 'szkic' : 'jeszcze nie ułożony') + ` · brakuje: ${sh} · nadwyżka: ${ov}`;
+    $('build').disabled = D.month.published;
+    $('build').textContent = D.month.built ? 'Ułóż od nowa' : 'Ułóż grafik';
+  }
+  undoButtons();
+  $('mode').textContent = K() ? '← Dyspozycje' : 'Kadry';
+  $('view').textContent = S.view === 'cal' ? 'Tabela' : 'Kalendarz';
+  if (K() && !D.month.built) {
+    $('main').innerHTML = '<div class="sum"><h2>Grafik dla kadr</h2>' + normLine() + '<p>Oficjalny grafik zgodny z Kodeksem pracy: zmiany R1 i R2, a brakujące godziny do wymiaru uzupełnia R4 (od 10:00), ' +
+      `co najmniej ${S.raw.kadry.daily_rest} h przerwy między zmianami, ${S.raw.kadry.weekly_rest} h nieprzerwanego odpoczynku w każdym tygodniu, ` +
+      `co 4. niedziela wolna, najwyżej ${S.raw.kadry.max_run || 5} dni pracy z rzędu (z uwzględnieniem poprzedniego miesiąca). Zmiany można stawiać niezależnie od dyspozycji. ` +
+      'Bot ułoży go z obecnego szkicu i dopasuje godziny do etatów. Pracownicy go nie dostają.</p>' +
+      (S.raw.kadry.prev_required
+        ? `<div class="alert">📥 Najpierw wgraj grafik dla kadr za ${esc(S.raw.kadry.prev_title)}. Bot musi znać ostatnie 3 niedziele i ostatnie dni poprzedniego miesiąca (przerwy 11 h i 35 h, wolna 4. niedziela).</div>` +
+          '<button class="btn pri htpl" style="width:100%">📥 Wzór do importu (Excel do Telegramu)</button>' +
+          '<p>Wypełnij go (wystarczą ostatnie 1–2 tygodnie) i odeślij plik botowi. Albo ułóż bez poprzedniego miesiąca, a potem zaznacz w karcie każdej osoby jej niedziele i R2 w ostatni dzień, i ułóż od nowa.</p>' +
+          '<button class="btn kbuild" data-force="1" style="width:100%">Ułóż bez poprzedniego miesiąca (reguły na przełomie nie będą sprawdzone)</button></div>'
+        : '<button class="btn pri kbuild" style="width:100%">Ułóż grafik dla kadr</button></div>');
+    renderBanner(); return;
+  }
+  if (S.view === 'cal') renderCal(); else renderTable();
+  renderBanner();
+}
+
+function renderBanner() {
+  const b = $('banner');
+  if (!S.move) { b.classList.remove('on'); return; }
+  const e = emp(S.move.uid);
+  $('btext').innerHTML = `Przenoszę <b>${esc(short(e.name))}</b> z ${dlabel(S.move.d)}. Wybierz podświetlony dzień.`;
+  b.classList.add('on');
+}
+
+/* ---------- kalendarz ---------- */
+function renderCal() {
+  const D = S.data, e = S.sel && emp(S.sel);
+  let h = `<div class="echips"><button class="echip ${e ? '' : 'on'}" data-uid="">Wszyscy<small>obsada dni</small></button>` +
+    D.emps.map(x => `<button class="echip ${hoursCls(x)} ${e && e.uid === x.uid ? 'on' : ''}" data-uid="${esc(x.uid)}">${xName(x, short(x.name))}${xBadge(x)}${x.auto ? ' 🤖' : capShort(x) ? ' ⚠️' : ''}<small>${fmtH(x.hours)}${x.target != null ? '/' + x.target : ''} h</small></button>`).join('') + '</div>';
+  h += '<div class="calwrap"><div class="calcol"><div class="cal">' + WD.map((w, i) => `<div class="wd ${i >= 5 ? 'we' : ''}">${w}</div>`).join('');
+  const off = WD.indexOf(D.days[0].wd);
+  for (let i = 0; i < off; i++) h += '<div></div>';
+  D.days.forEach(d => { h += e ? empDay(e, d) : allDay(d); });
+  h += '</div></div><div class="side">';
+  h += e ? summary(e) : `<div class="sum">${allBlock()}<p>Kliknij dzień: zobaczysz, kto pracuje, i listę osób, które mogą przyjść tam, gdzie brakuje ludzi («może N» w dniu z brakiem). Jednym kliknięciem dodasz osobę albo przeniesiesz ją z dnia z nadwyżką. Albo wybierz pracownika u góry: «brak» oznacza dzień, w który może przyjść, a tam brakuje ludzi.</p></div>`;
+  h += legend() + '</div></div>';
+  $('main').innerHTML = h;
+  const on = document.querySelector('.echip.on');
+  if (on) on.scrollIntoView({inline: 'center', block: 'nearest'});
+}
+
+function empDay(e, d) {
+  const code = e.sched[d.d], av = e.avail[d.d] || [];
+  const cls = ['dc'];
+  let inner = '';
+  if (d.closed) cls.push('closed');
+  if (d.closed && !code) inner = '<span class="lock">🔒</span>';
+  else if (!code && (e.leave || {})[d.d]) { inner = `<span class="av">${offLabel(e.leave[d.d])}</span>`; if (e.leave[d.d] === 'U') cls.push('urlop'); }
+  else if (code) {
+    cls.push(av.includes(code) ? 'work' : 'outside');
+    inner = `${chip(code)}${lateChip(code, d)}` + (spare(e, d.d) ? '<span class="nadw">nadw.</span>' : '');
+  } else if (av.length) {
+    const need = needsAny(d, av);
+    cls.push(need ? 'need' : 'can');
+    inner = `<span class="av">${av.join(' ')}</span>` + (need ? '<span class="brak">brak</span>' : '');
+  } else cls.push('no');
+  if (d.off) cls.push('off');
+  if (S.move && S.move.uid === e.uid) {
+    if (d.d === S.move.d) cls.push('moving');
+    else if (!code && av.length) cls.push('target');
+  }
+  if (!K() && !H()) {   // 🚫 nieobecność, 🔁 przyszedł(a) na zastępstwo
+    if ((S.raw.absences || []).some(a => a.uid === e.uid && a.d === d.d)) inner += '<span title="nieobecność">🚫</span>';
+    if ((S.raw.calls || []).some(c => c.uid_filled === e.uid && c.d === d.d)) inner += '<span title="zastępstwo">🔁</span>';
+  }
+  return `<div class="${cls.join(' ')}" data-d="${d.d}"><span class="n">${d.d}</span>${inner}${isShort(d) ? '<i class="dot"></i>' : ''}</div>`;
+}
+
+function allDay(d) {
+  const c = p => d.cov[p] < d.need[p] ? 'short' : d.cov[p] > S.raw.max_per_shift ? 'cap' : d.cov[p] > d.need[p] ? 'over' : 'ok';
+  let cand = '';
+  if (isShort(d) && !H()) {
+    const n = S.data.emps.filter(x => canFill(x, d.d)).length;
+    cand = n ? `<span class="cand">może ${n}</span>` : '<span class="cand none">nikt</span>';
+  }
+  // na szerokim ekranie w komórce widać też, kto pracuje
+  const by = {};
+  S.data.emps.forEach(x => { const k = x.sched[d.d]; if (k) (by[k] = by[k] || []).push(short(x.name).split(' ')[0]); });
+  const vac = S.data.emps.filter(x => (x.leave || {})[d.d] === 'U').map(x => short(x.name).split(' ')[0]);
+  const names = Object.keys(S.data.shifts).filter(k => by[k]).map(k => `<b>${esc(chipLabel(k))}</b> ${esc(by[k].join(', '))}`).join('<br>') +
+    (vac.length ? `<br><b style="background:var(--urlop);border-radius:3px;padding:0 3px">🌴</b> ${esc(vac.join(', '))}` : '');
+  if (d.closed) return `<div class="dc closed ${d.off ? 'off' : ''}" data-d="${d.d}"><span class="n">${d.d}</span><span class="lock">🔒</span>${names ? `<span class="nm">${names}</span>` : ''}</div>`;
+  return `<div class="dc ${d.off ? 'off' : ''}" data-d="${d.d}"><span class="n">${d.d}${d.day_min ? ' 👥' : ''}</span>` +
+    [0, 1].map(p => d.half === p ? `<span class="cv shut">${'RP'[p]} 🔒</span>` : `<span class="cv ${c(p)}">${'RP'[p]} ${d.cov[p]}/${d.need[p]}${!K() && (d.start || [])[p] ? ' ⏰' : ''}</span>`).join('') + cand +
+    (names ? `<span class="nm">${names}</span>` : '') + '</div>';
+}
+
+function summary(e) {
+  const work = [], free = [];
+  S.data.days.forEach(d => {
+    const code = e.sched[d.d], av = e.avail[d.d] || [];
+    if (code) work.push({d, code, out: !av.includes(code)});
+    else if (av.length) free.push({d, av, need: needsAny(d, av)});
+  });
+  free.sort((a, b) => (b.need - a.need) || (a.d.d - b.d.d));
+  const card = (x, extra, body) => `<button class="dcard ${extra}" data-d="${x.d.d}"><b>${dlabel(x.d.d)}</b>${body}<small>${covNote(x.d)}</small></button>`;
+  return `<div class="sum"><h2>${esc(e.name)}${V() || H() || e.unreg ? '' : ` <button class="xedit" data-uid="${esc(e.uid)}" style="font-size:12px;font-weight:400">✏️ Edytuj pracownika</button>`}</h2><p>${e.donor ? '🩸 Honorowy dawca krwi · ' : ''}${esc(e.etat)} · ${fmtH(e.hours)}${e.target != null ? ' z ' + e.target : ''} h · zmian: ${work.length}${e.answered ? '' : ' · brak dyspozycji'}</p>` +
+    (V() || H() ? '' : K() ? kadryEmpBlock(e) : askBlock(e)) +
+    (V() || H() ? '' : extraBlock(e)) +
+    (V() ? '' : `<h3>${S.move ? 'Na który dzień przenieść?' : 'Może jeszcze pracować'} (${free.length})</h3>` +
+    (free.length ? `<div class="cards">${free.map(x => card(x, x.need ? 'need' : '', `<span>${x.av.join(' / ')}${x.need ? ' · brakuje' : ''}</span>`)).join('')}</div>` : '<p>Brak wolnych dni w dyspozycji.</p>')) +
+    `<h3>Pracuje (${work.length})</h3>` +
+    (work.length ? `<div class="cards">${work.map(x => card(x, 'work', `${chip(x.code)}${x.out ? ' <span class="warn">poza dyspozycją</span>' : ''}`)).join('')}</div>` : '<p>Nie ma jeszcze zmian.</p>') + '</div>';
+}
+
+// dyspozycja nie wystarcza do etatu albo jej brak
+const capShort = e => (!e.answered && !e.auto) || (e.answered && e.cap != null && e.target != null && e.cap < e.target);
+
+function askText(e) {
+  const t = S.data.month.title;
+  if (!e.answered) return `Przypomnienie od kierownika: prześlij proszę dyspozycję na ${t}.`;
+  const shortDays = S.data.days.filter(isShort).slice(0, 6).map(d => dlabel(d.d));
+  return `Kierownik prosi o uzupełnienie dyspozycji na ${t}: zaznaczone dni dają maks. ${fmtH(e.cap)} h, a Twój etat to ${e.target} h, brakuje ${fmtH(e.target - e.cap)} h. Dodaj proszę dni lub zmiany` +
+    (shortDays.length ? `, najlepiej tam, gdzie brakuje ludzi: ${shortDays.join(', ')}` : '') + '.';
+}
+
+function askBlock(e) {
+  let h = '';
+  if ((e.blood_days || []).length) h += `<p>🩸 Zwolnienie dawcy (KRW, płatne): ${e.blood_days.map(d => dlabel(d)).join(', ')}. Dzień oddania: ${(e.blood || []).map(d => dlabel(d)).join(', ') || 'poprzedni miesiąc'}.</p>`;
+  if (e.ktarget != null && e.ktarget !== e.target) h += `<p>Wymiar etatu ${e.ktarget} h → w tym grafiku ${e.target} h (zmiany po 8 h): −${fmtH(e.ktarget - e.target)} h dopełni R4 w grafiku dla kadr.</p>`;
+  if (e.no_room) h += `<div class="alert">⚪ Brak miejsca: ${fmtH(e.target - e.hours)} h poniżej etatu, bo wszystkie jego/jej dni z dyspozycji mają już ${S.raw.max_per_shift} osoby.</div>`;
+  if (e.avail_line && !e.auto) h += `<p>${esc(e.avail_line)}</p>`;
+  if (e.auto) h += '<div class="okmsg">🤖 Auto: nie przysłał(a) dyspozycji, przyjęto dowolne dni i zmiany.</div>';
+  else if (!e.answered) h += '<div class="alert">Nie przysłał(a) dyspozycji.</div>';
+  else if (capShort(e)) h += `<div class="alert">Dyspozycja daje maks. ${fmtH(e.cap)} h, etat ${e.target} h: brakuje ${fmtH(e.target - e.cap)} h.</div>`;
+  else h += `<p>Dyspozycja: ${e.cap == null ? 'dowolne dni' : 'maks. ' + fmtH(e.cap) + ' h'}${e.target != null && e.cap != null ? ' (etat ' + e.target + ' h)' : ''}.</p>`;
+  if (e.asked) h += `<p>${e.asked.answered ? '✅ Uzupełnił(a) po prośbie wysłanej o ' : '📨 Wysłano prośbę o '}${esc(e.asked.at)}${e.asked.answered ? '' : ', czeka na odpowiedź'}.</p>`;
+  if (capShort(e)) {
+    const label = !e.answered ? '🔔 Przypomnij o dyspozycji' : '📨 Poproś o dodatkowe godziny';
+    h += `<button class="btn pri askbtn" data-ask="${esc(e.uid)}" style="width:100%;margin:4px 0 6px" ${S.data.month.published ? 'disabled' : ''}>${label}${e.asked && !e.asked.answered ? ' (jeszcze raz)' : ''}</button>`;
+  }
+  return h;
+}
+
+function allBlock() { return V() ? viewerBlock() : H() ? '' : K() ? vacDirBlock() + genBtn() + kadryAllBlock() + overtimeBlock() : vacDirBlock() + genBtn() + normLine() + peopleBlock() + collectBlock() + availEditBtn() + publishBlock() + callsBlock() + overBlock() + autoBlock(); }
+
+// Zbieranie dyspozycji w trybie pracy: na jaki miesiąc, termin, ile osób przysłało.
+function collectBlock() {
+  const c = S.raw.collect;
+  if (!c) return '';
+  if (!c.open) return `<div class="okmsg">📝 Zbieranie dyspozycji na ${esc(c.next)} rusza ${esc(c.opens)}.</div>`;
+  return `<div class="${c.manual && !c.only_manual ? 'alert' : 'okmsg'}">📝 Dyspozycje na ${esc(c.title)}: ${c.done} z ${c.total} · ` +
+    (c.only_manual ? 'zbieranie otwarte, zamyka kierownik' : c.manual ? `termin ${esc(c.deadline)} minął, zbieranie otwarte do ręcznego zamknięcia` : `termin ${esc(c.deadline)} (do 23:59)`) + '</div>' +
+    `<button class="btn colclose" style="width:100%;margin:0 0 8px">🔒 Zamknij zbieranie na ${esc(c.title)}</button>`;
+}
+
+// 🗓 Dyspozycje pracowników: kierownik ogląda, co przysłał każdy, i może poprawić (tabela dni × R1/R2/R3)
+const AVD = {};
+function availEditBtn() {
+  const a = S.raw.avail_edit || [];
+  return a.length ? `<button class="btn avlist" style="width:100%;margin:0 0 8px">🗓 Dyspozycje pracowników — zobacz i popraw</button>` : '';
+}
+function avStatus(x) {
+  return x.auto ? '🤖 auto: dowolne dni' : !x.done ? '❌ nie przysłał(a)' + (x.all || Object.keys(x.days || {}).length ? ' · zaczęte, nie wysłane' : '') : (x.by_admin ? '✏️ ' : x.fixed ? '📌 ' : '✅ ') + (x.all ? 'dowolne dni i zmiany' : esc(x.line || ''));
+}
+function availListSheet(mi = 0) {
+  const A = S.raw.avail_edit || [], M = A[mi]; if (!M) { closeSheet(); return; }
+  let h = `<div class="h">🗓 Dyspozycje: ${esc(M.title)}</div>`;
+  if (A.length > 1) h += A.map((x, i) => `<button class="btn ${i === mi ? 'pri' : ''}" data-mi="${i}" style="width:auto;display:inline-block;margin:2px">${esc(x.title)}</button>`).join('');
+  h += '<div class="who" style="margin:4px 0">Kliknij osobę, żeby zobaczyć dni i poprawić.</div>';
+  h += M.people.map(x => `<div class="row" style="cursor:pointer" data-av="${esc(x.uid)}"><span style="flex:1"><b>${esc(short(x.name))}</b><br><small>${avStatus(x)}</small></span><button data-av="${esc(x.uid)}">👀</button></div>`).join('');
+  h += '<button class="btn" data-m="close" style="margin-top:8px">Zamknij</button>';
+  openSheet(h, ev => {
+    const r = ev.target.closest('[data-av],[data-mi],button'); if (!r) return;
+    if (r.dataset.mi != null) { availListSheet(+r.dataset.mi); return; }
+    if (r.dataset.av != null) { availEmpSheet(M.ym, r.dataset.av); return; }
+    if (r.dataset.m === 'close') closeSheet();
+  });
+}
+function availEmpSheet(ym, uid) {
+  const A = S.raw.avail_edit || [], mi = A.findIndex(x => x.ym === ym), M = A[mi]; if (!M) { closeSheet(); return; }
+  const x = M.people.find(p => p.uid === uid); if (!x) { availListSheet(mi); return; }
+  const key = ym + ':' + uid;
+  const d = AVD[key] = AVD[key] || {all: x.all, days: JSON.parse(JSON.stringify(x.days || {})), blood: (x.blood || []).slice()};
+  const codes = M.codes || ['R1', 'R2', 'R3'];
+  let h = `<div class="h">🗓 ${esc(short(x.name))} · ${esc(M.title)}</div><div class="who">${avStatus(x)}</div>`;
+  if (x.donor) h += `<div class="who" style="margin:4px 0">🩸 Dzień oddania krwi: ${d.blood.length ? d.blood.map(v => pad(v)).join(', ') : 'brak'} (ten dzień i następny wolne, tylko jeden dzień w miesiącu). Kliknij 🩸 przy dniu, żeby wybrać albo usunąć.</div>`;
+  if (d.all) h += '<button class="btn pri" data-t="all">🟢 Dowolne dni i zmiany — odznacz</button>';
+  else {
+    h += '<button class="btn" data-t="all">🟢 Dowolne dni i zmiany</button>';
+    h += M.days.filter(y => !y.closed).map(y => {
+      const off = (x.off || []).includes(y.d), cur = d.days[y.d] || [];
+      return `<div class="row" style="gap:4px;align-items:center${off ? ';opacity:.45' : ''}"><button data-t="day" data-d="${y.d}" style="min-width:64px">${esc(y.wd)} ${pad(y.d)}</button>` +
+        codes.map(c => { if ((y.shut || []).includes(c)) return `<button disabled>🔒${c}</button>`; const on = cur.includes(c); return `<button data-t="c" data-d="${y.d}" data-c="${c}" style="${on ? 'background:var(--accent);color:#fff' : ''}">${on ? '✅' : '▫️'}${c}</button>`; }).join('') +
+        (x.donor ? `<button data-t="b" data-d="${y.d}" style="${d.blood.includes(y.d) ? 'background:#c0392b;color:#fff' : ''}">🩸</button>` : '') +
+        (off ? ' <small>wolne (urlop/krew)</small>' : '') + '</div>';
+    }).join('');
+    h += '<button class="btn" data-t="clear">Wyczyść wszystko</button>';
+  }
+  h += '<div class="who" style="margin:6px 0">Po zapisie pracownik dostanie wiadomość, co zmieniłeś(-aś).</div>';
+  h += '<button class="btn pri" data-t="save">💾 Zapisz dyspozycję</button><button class="btn" data-t="back">↩️ Wróć do listy</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    const t = b.dataset.t;
+    if (t === 'c') { const k = b.dataset.d, cur = d.days[k] || []; d.days[k] = codes.filter(c => cur.includes(c) !== (c === b.dataset.c)); }
+    else if (t === 'b') { const v = +b.dataset.d; d.blood = d.blood.includes(v) ? [] : [v]; }
+    else if (t === 'day') { const k = b.dataset.d; d.days[k] = (d.days[k] || []).length ? [] : codes.slice(); }
+    else if (t === 'all') d.all = !d.all;
+    else if (t === 'clear') d.days = {};
+    else if (t === 'back') { delete AVD[key]; availListSheet(mi); return; }
+    else if (t === 'save') {
+      const j = await api('/api/avail/admin', {ym, uid, all: d.all, days: d.days, ...(x.donor ? {blood: d.blood} : {})});
+      if (j && !j.error) { delete AVD[key]; toast('Dyspozycja zapisana, pracownik dostał wiadomość.'); availListSheet(Math.max(0, (S.raw.avail_edit || []).findIndex(y => y.ym === ym))); }
+      return;
+    }
+    const top = $('sheet').scrollTop; availEmpSheet(ym, uid); $('sheet').scrollTop = top;
+  });
+}
+
+// Nadwyżka: zmiany, gdzie jest więcej niż max osób; bot proponuje, kogo przenieść, i daje alternatywy.
+function actText(uid, d, a) {
+  const e = S.raw.emps.find(x => x.uid === uid);
+  if (a.type === 'remove') return `${esc(short(e.name))}: usuń zmianę (zostanie ${fmtH(e.hours - shiftOn(e.sched[d], d).hours)}${e.target != null ? '/' + e.target : ''} h)`;
+  return `${esc(short(e.name))} → ${dlabel(a.d2)} ${a.code}${a.fills ? ' · tam brakuje ludzi' : ''}`;
+}
+const actData = (uid, d, a) => `data-uid="${esc(uid)}" data-d="${d}" data-act="${encodeURIComponent(JSON.stringify(a))}"`;
+
+function overBlock() {
+  const o = S.raw.over || [];
+  if (!o.length) return '';
+  const pn = {rano: 'rano', 'popołudnie': 'popołudnie'};
+  let h = `<div class="alert">Nadwyżka: ${o.length} ${o.length === 1 ? 'zmiana ma' : 'zmian ma'} więcej niż ${S.raw.max_per_shift} osoby. Bot proponuje, kogo przenieść:</div>`;
+  o.forEach(s => {
+    h += `<div class="row" style="flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);padding:6px 0">` +
+      `<b>${dlabel(s.d)}, ${pn[s.period] || s.period}: ${s.cov} os. (max ${s.max})</b>`;
+    if (!s.uid) { h += '<small style="color:var(--muted)">Nie da się: nikt z tej zmiany nie ma innych wolnych dni w dyspozycji.</small></div>'; return; }
+    h += `<button class="btn pri overapply" ${actData(s.uid, s.d, s.action)} style="margin:4px 0">${actText(s.uid, s.d, s.action)}</button>`;
+    if (s.alts_days.length) h += '<small style="color:var(--muted)">Inny dzień dla tej osoby:</small><div>' +
+      s.alts_days.map(a => `<button class="overapply" ${actData(s.uid, s.d, a)} style="margin:2px;font-size:12px">${a.type === 'remove' ? 'usuń zmianę' : dlabel(a.d2) + ' ' + a.code + (a.fills ? ' · brak' : '')}</button>`).join('') + '</div>';
+    if (s.alts_people.length) h += '<small style="color:var(--muted)">Albo przenieś kogoś innego:</small><div>' +
+      s.alts_people.map(x => `<button class="overapply" ${actData(x.uid, s.d, x.action)} style="margin:2px;font-size:12px">${actText(x.uid, s.d, x.action)}</button>`).join('') + '</div>';
+    h += '</div>';
+  });
+  h += '<button class="btn overall" style="width:100%;margin:8px 0">✅ Zastosuj wszystkie propozycje</button>';
+  return h;
+}
+
+// Cofnij / Ponów: osobno dla grafiku pracowników i dla kadr
+const uKind = () => K() ? 'kadry' : 'emp';
+function undoButtons() {
+  const U = (S.raw.undo || {})[uKind()] || {};
+  $('undo').disabled = !U.n; $('redo').disabled = !U.redo_n;
+  $('undo').title = U.n ? `Cofnij: ${U.label} (Ctrl+Z)` : 'Nie ma czego cofnąć';
+  $('redo').title = U.redo_n ? `Ponów: ${U.redo_label} (Ctrl+Y)` : 'Nie ma czego ponowić';
+}
+async function doUndo(redo) {
+  if (V() || H() || !S.raw || !S.raw.undo) return;
+  const U = S.raw.undo[uKind()];
+  if (!(redo ? U.redo_n : U.n)) return;
+  if (!redo && S.raw.month.published && uKind() === 'emp' && !await ask(`Cofnąć: ${U.label}? Grafik jest już u pracowników: osoby, których zmiany się zmienią, dostaną wiadomość.` + (U.pub === false ? ' Uwaga: to cofa do wersji sprzed wysłania.' : ''))) return;
+  const j = await api('/api/undo', {kind: uKind(), redo});
+  if (j && !j.error) toast((redo ? 'Ponowiono: ' : 'Cofnięto: ') + (redo ? U.redo_label : U.label));
+}
+function genBtn() {
+  const U = (S.raw.undo || {})[uKind()] || {};
+  return U.gen ? '<button class="btn kgen" style="width:100%;margin:0 0 8px">⏮ Przywróć wersję wygenerowaną</button>' : '';
+}
+
+function publishBlock() {
+  const M = S.data.month;
+  if (!M.built) return '';
+  if (M.imported) return '<div class="okmsg">📥 Grafik z pliku. Pracownicy widzą go w «Grafik», a każda zmiana trafia do nich automatycznie.</div>' +
+    (M.import_sent ? '' : '<button class="btn impsend" style="width:100%;margin:0 0 8px">📤 Wyślij pracownikom ich zmiany (opcjonalnie)</button>');
+  if (M.published) return '<div class="okmsg">📤 Grafik wysłany pracownikom. Każda zmiana trafia do nich automatycznie.</div>';
+  return `<button class="btn pri pubbtn" style="width:100%;margin:0 0 8px">📤 Wyślij grafik pracownikom (${S.data.emps.length})</button>`;
+}
+
+function pubSheet() {
+  let sh = 0;
+  S.data.days.forEach(d => [0, 1].forEach(p => { if (d.cov[p] < d.need[p]) sh++; }));
+  const h = `<div class="h">Wysłać grafik ${S.data.emps.length} pracownikom?</div>` +
+    `<div class="c">Każdy dostanie w Telegramie «Grafik gotowy» i swoje zmiany z godzinami. Później każda zmiana w grafiku trafi do pracownika automatycznie.</div>` +
+    (sh ? `<div class="alert">Wciąż brakuje ludzi na ${sh} zmianach. Pracownicy będą mogli zgłosić się na nie w bocie.</div>` : '') +
+    `<button class="btn pri" data-m="go">Wyślij</button><button class="btn" data-m="close">Anuluj</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m !== 'go') { closeSheet(); return; }
+    const j = await api('/api/publish', {});
+    if (j && !j.error) toast('Grafik wysłany pracownikom.');
+  });
+}
+
+function staffSheet() {
+  const T = S.raw.staffing, C = T.cur, cur = S.raw.month.ym, opts = monthPick();
+  const num = (id, v) => `<input id="${id}" type="number" min="1" max="30" value="${v}" style="width:60px;font-size:15px;padding:4px">`;
+  const fmt = ym => ym === '2000-01' ? 'od początku' : `od ${ym.slice(5)}.${ym.slice(0, 4)}`;
+  const h = '<div class="h">⚙️ Obsada zmian</div><div class="c">Minimum i maksimum osób na zmianie. Nowe wartości działają od wybranego miesiąca, wcześniejsze miesiące się nie zmieniają.</div>' +
+    `<div class="row">Minimum rano (R1) ${num('smr', C.rano)}</div><div class="row">Minimum popołudnie (R2) ${num('smp', C.pop)}</div><div class="row">Maksimum na zmianie ${num('smx', C.max)}</div>` +
+    `<div class="row">Od miesiąca <select id="sfrom" style="font-size:15px;padding:4px">${opts.map(o => `<option value="${o.ym}" ${o.ym === cur ? 'selected' : ''}>${o.label}</option>`).join('')}</select></div>` +
+    '<button class="btn pri" data-m="save">Zapisz</button><div class="sec">Historia</div>' +
+    T.timeline.map(x => `<div class="row" style="font-size:13px"><span style="flex:1">${fmt(x.from)}: rano ${x.rano}, popoł. ${x.pop}, maks. ${x.max}</span>${x.from === '2000-01' ? '' : `<button data-del="${x.from}">✕ Usuń</button>`}</div>`).join('') +
+    '<button class="btn" data-m="close">Zamknij</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.del) { await api('/api/staffing/del', {from: b.dataset.del}); staffAfter(b.dataset.del); return; }
+    if (b.dataset.m !== 'save') { closeSheet(); return; }
+    const from = $('sfrom').value;
+    const j = await api('/api/staffing', {from, rano: +$('smr').value, pop: +$('smp').value, max: +$('smx').value});
+    if (j && !j.error) staffAfter(from);
+  });
+}
+
+// po zmianie: co teraz brakuje lub jest za dużo; układamy od nowa tylko na życzenie
+function staffAfter(from) {
+  const R = S.raw, M = R.month;
+  if (from > M.ym || (!M.built && !R.kadry.built)) { toast('Zapisane.'); return; }
+  const cnt = (cov, need, f) => R.days.reduce((a, d) => a + [0, 1].filter(p => f(cov(d)[p], need(d)[p])).length, 0);
+  const short = cnt(d => d.cov, d => d.need, (c, n) => c < n), over = cnt(d => d.cov, d => [R.max_per_shift, R.max_per_shift], (c, n) => c > n);
+  const canDraft = M.built && !M.published, canK = R.kadry.built;
+  const h = `<div class="h">Zapisane</div><div class="c">${esc(M.title)}: zmian z brakiem ludzi ${short}, powyżej maksimum ${over}.${M.published ? ' Grafik jest już wysłany i sam się nie zmienia.' : ''} Ręczne zmiany przepadną przy układaniu od nowa.</div>` +
+    (canDraft ? '<button class="btn pri" data-a="d">Ułóż szkic od nowa</button>' : '') + (canK ? '<button class="btn" data-a="k">Ułóż grafik dla kadr od nowa</button>' : '') + '<button class="btn" data-m="close">Później</button>';
+  openSheet(h, ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.a === 'k') api('/api/kadry/build', {force: true});
+    else if (b.dataset.a === 'd') api('/api/build', {});
+    else closeSheet();
+  });
+}
+
+function dayMinSheet(d) {
+  const ym = S.data.month.ym, day = dayOf(d), mx = S.raw.max_per_shift;
+  const h = `<div class="h">👥 Minimum: ${dlabel(d)}</div><div class="c">Teraz: ${day.need[0]} rano, ${day.need[1]} popoł.${day.day_min ? ' (wyjątek)' : ''}. Wyjątek dotyczy obu zmian tego dnia.</div><div>` +
+    Array.from({length: mx}, (_, i) => `<button data-n="${i + 1}" style="margin:2px;${day.day_min === i + 1 ? 'outline:3px solid var(--accent)' : ''}">${i + 1}</button>`).join('') + '</div>' +
+    (day.day_min ? '<button class="btn" data-n="0">Wróć do zwykłego minimum</button>' : '') + '<button class="btn" data-m="close">Anuluj</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.n == null) { closeSheet(); return; }
+    const j = await api('/api/staffing/day', {ym, d, n: +b.dataset.n || null});
+    if (j && !j.error) toast('Zapisane. Grafik sam się nie zmienia.');
+  });
+}
+
+function peopleBlock() {
+  const F = S.raw.former || {people: [], hidden: []};
+  let h = '<button class="btn emadd" style="width:100%;margin:0 0 8px">➕ Dodaj pracownika ręcznie</button>';
+  const n = F.people.length + F.hidden.length;
+  if (!n) return h;
+  h += `<details style="margin:0 0 8px"><summary>Byli pracownicy (${n})</summary>`;
+  F.people.forEach(p => {
+    h += `<div class="row" style="font-size:13px"><span style="flex:1">${esc(p.name)}<small style="display:block;color:var(--muted)">ostatni dzień ${esc(p.exit || '—')}${p.extra ? ` · dod. zm.: ${fmtH(p.extra)}` : ''}${p.left.length ? ` · zmiany po odejściu: ${p.left.map(x => esc(x.label)).join(', ')}` : ''}</small></span>` +
+      (p.left.length ? `<button class="exdrop" data-uid="${esc(p.uid)}" data-date="${esc(p.exit)}">✕ Usuń zmiany</button>` : '') +
+      `<button class="exback" data-uid="${esc(p.uid)}">↩️ Przywróć</button></div>`;
+  });
+  F.hidden.forEach(p => { h += `<div class="row" style="font-size:13px"><span style="flex:1">${esc(p.name)}<small style="display:block;color:var(--muted)">tylko w historii</small></span><button class="exunhide" data-key="${esc(p.key)}">↩️ Przywróć</button></div>`; });
+  return h + '</details>';
+}
+
+function addSheet() {
+  const h = '<div class="h">➕ Dodaj pracownika ręcznie</div><div class="c">Bez konta Telegram: osoba pojawi się w grafikach, ale nie dostaje wiadomości. Gdy później zarejestruje się przez link, wskażesz w zgłoszeniu, że to ta sama osoba.</div>' +
+    '<input id="addname" placeholder="Imię i nazwisko" style="width:100%;font-size:15px;padding:6px;box-sizing:border-box;margin:0 0 6px">' +
+    '<select id="addetat" style="width:100%;font-size:15px;padding:6px"><option value="1">pełny etat</option><option value="3/4">3/4 etatu</option><option value="1/2">1/2 etatu</option><option value="1/4">1/4 etatu</option><option value="0">bez etatu (umowa zlecenie)</option></select>' +
+    '<button class="btn pri" data-m="add" style="margin-top:8px">Dodaj</button><button class="btn" data-m="close">Anuluj</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m !== 'add') { closeSheet(); return; }
+    const j = await api('/api/emp/add', {name: $('addname').value, etat: $('addetat').value});
+    if (j && !j.error) toast('Dodano.');
+  });
+}
+
+function exitSheet(uid) {
+  const e = S.raw.emps.find(v => v.uid === uid), now = new Date();
+  const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  const h = `<div class="h">🚪 Zwolnij: ${esc(short(e.name))}</div><div class="c">Do tego dnia wszystko zostaje. Potem osoba znika z nowych grafików i traci dostęp do bota. Historia i licznik zostają, można przywrócić.</div>` +
+    `<div class="sec">Ostatni dzień pracy</div><input id="exdate" type="date" value="${today}" style="width:100%;font-size:15px;padding:6px;box-sizing:border-box">` +
+    '<button class="btn pri" data-m="next" style="margin-top:8px">Dalej: sprawdź grafik</button><button class="btn" data-m="close">Anuluj</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m !== 'next') { closeSheet(); return; }
+    const date = $('exdate').value;
+    const r = await fetch('/api/emp/exit/preview', {method: 'POST', headers: {...authHeaders(), 'X-Pool': '1', 'Content-Type': 'application/json'}, body: JSON.stringify({uid, date})});
+    const p = await r.json();
+    if (p.error) { toast(p.error); return; }
+    const row = x => `<div class="who">${esc(x.label)} ${chip(x.code)}${x.short ? ' <span class="warn">zabraknie ludzi</span>' : ''}</div>`;
+    let t = `<div class="h">🚪 ${esc(short(p.name))}: ostatni dzień ${date.slice(8)}.${date.slice(5, 7)}.${date.slice(0, 4)}</div>`;
+    if (p.draft.length) t += `<div class="c">Ze szkicu i grafiku dla kadr zniknie ${p.draft.length} zmian po tej dacie:</div>` + p.draft.map(row).join('');
+    if (p.published.length) t += `<div class="alert">W wysłanym grafiku są zmiany po tej dacie (${p.published.length}):</div>` + p.published.map(row).join('');
+    if (p.extra) t += `<p>Dodatkowe zmiany do rozliczenia: ${fmtH(p.extra)}. Licznik zostaje w karcie byłego pracownika.</p>`;
+    if (p.published.length) t += '<button class="btn pri" data-go="1">Potwierdź i usuń te zmiany (osoba dostanie wiadomość)</button><button class="btn" data-go="0">Potwierdź, zmiany zostają (zastępstwo później)</button>';
+    else t += '<button class="btn pri" data-go="0">Potwierdź</button>';
+    t += '<button class="btn" data-m="close">Anuluj</button>';
+    openSheet(t, async ev2 => {
+      const c = ev2.target.closest('button'); if (!c) return;
+      if (c.dataset.go == null) { closeSheet(); return; }
+      S.sel = null;
+      const j = await api('/api/emp/exit', {uid, date, drop: c.dataset.go === '1'});
+      if (j && !j.error) toast('Zapisane.');
+    });
+  });
+}
+
+function normLine() {
+  const n = S.raw.kadry.norm;
+  return `<p><b>${esc(n.text)}.</b> <button class="knorm" style="margin-left:4px">✏️ Zmień</button></p>` +
+    `<button class="btn kclosed" style="width:100%;margin:0 0 8px">🔒 Dni wolne (basen zamknięty), też na kolejne miesiące</button>` +
+    `<button class="btn kstaff" style="width:100%;margin:0 0 8px">⚙️ Obsada zmian (teraz: rano ${S.raw.staffing.cur.rano}, popoł. ${S.raw.staffing.cur.pop}, maks. ${S.raw.staffing.cur.max})</button>`;
+}
+
+// Zamknięcie / otwarcie dnia: gdy są już zmiany, pytamy, co zrobić z grafikiem.
+function closedFlow(ym, d, closed, then) {
+  const m = S.raw.closed_cal.find(x => x.ym === ym), day = m.days.find(x => x.d === d);
+  const send = rebuild => api('/api/closed', {ym, d, closed, rebuild}).then(j => { if (j && !j.error && then) then(); });
+  const label = `${day.wd} ${pad(d)}.${ym.slice(5)}`;
+  if (m.published && closed && day.working.length) {
+    ask(`Zamknąć ${label}? Grafik jest już u pracowników. Zmiany zostaną odwołane i bot wyśle wiadomość do: ${day.working.map(short).join(', ')}.`).then(ok => { if (ok) send(false); });
+    return;
+  }
+  if (!m.published && (m.built || m.kbuilt)) {
+    const h = `<div class="h">${closed ? '🔒 Zamknąć' : '🔓 Otworzyć'} ${label}</div>` +
+      `<div class="c">${closed && (day.working.length || day.kworking) ? `Tego dnia są zmiany${day.working.length ? ': ' + esc(day.working.map(short).join(', ')) : ''}. Zostaną usunięte. ` : ''}Ułożyć szkic od nowa, żeby rozłożyć godziny? Ręczne zmiany w szkicu${m.kbuilt ? ' i w grafiku dla kadr' : ''} przepadną.</div>` +
+      `<button class="btn pri" data-r="1">Tak, ułóż szkic od nowa</button><button class="btn" data-r="0">Nie, zostaw resztę bez zmian</button><button class="btn" data-m="close">Anuluj</button>`;
+    openSheet(h, ev => {
+      const b = ev.target.closest('button'); if (!b) return;
+      if (b.dataset.r) send(b.dataset.r === '1'); else closeSheet();
+    });
+    return;
+  }
+  send(false);
+}
+
+// Pół dnia zamknięte albo inna godzina rozpoczęcia: jeden lub kilka dni naraz.
+function hoursSheet(ym, picked) {
+  const m = S.raw.closed_cal.find(x => x.ym === ym) || S.raw.closed_cal[0], T = S.raw.shifts;
+  const std = ['R1', 'R2'].map(c => T[c].time.split(/[-–]/)[0]), names = ['rano', 'popołudnie'];
+  const first = picked.length ? m.days[picked[0] - 1] : {};
+  const st = {days: new Set(picked), half: first.half == null ? null : first.half, start: [0, 1].map(p => (first.start || [])[p] || std[p])};
+  const lab = d => `${m.days[d - 1].wd} ${pad(d)}.${m.ym.slice(5)}`;
+  const keep = () => [0, 1].forEach(p => { const i = $('hst' + p); if (i) st.start[p] = i.value; });
+  const draw = () => {
+    const top = $('sheet').scrollTop, off = WD.indexOf(m.days[0].wd);
+    const h = `<div class="h">🕝 Pół dnia / inna godzina rozpoczęcia</div><div class="c">${esc(m.title)}. Zaznacz dni, dla których to ma działać.</div>` +
+      `<div class="cal">${WD.map(w => `<div class="wd">${w}</div>`).join('')}${'<div></div>'.repeat(off)}` +
+      m.days.map(x => `<button class="cd" data-d="${x.d}" ${x.closed ? 'disabled' : ''} style="padding:5px 0;${st.days.has(x.d) ? 'background:var(--accent);color:var(--accent-text)' : x.closed ? 'background:#9a9a9a;color:#fff' : ''}">${x.d}${x.closed ? ' 🔒' : ''}<br><small style="font-size:9px">${x.closed ? '' : [x.half != null ? '🔒' + ['rano', 'pop.'][x.half] : '', (x.start || []).some(Boolean) ? '⏰' : ''].join('') || '&nbsp;'}</small></button>`).join('') + '</div>' +
+      '<div class="sec">Basen</div>' +
+      [[null, 'Otwarty cały dzień'], [0, '🔒 Zamknij rano'], [1, '🔒 Zamknij popołudnie']].map(([v, t]) => `<button class="btn ${st.half === v ? 'cur' : ''}" data-h="${v === null ? '' : v}">${t}${st.half === v ? ' ✓' : ''}</button>`).join('') +
+      '<div class="sec">Od której zaczyna się zmiana</div>' +
+      [0, 1].filter(p => st.half !== p).map(p => `<div class="row"><span style="flex:1">${chip(['R1', 'R2'][p])} ${names[p]} <small style="color:var(--muted)">(zwykle ${std[p]})</small></span><input id="hst${p}" type="time" value="${esc(st.start[p])}" style="font-size:16px;padding:5px"></div>`).join('') +
+      `<p style="font-size:12px;color:var(--muted)">Koniec zmiany bez zmian. Kto był na zamkniętej połowie, traci tę zmianę, a R3 zostaje na drugiej połowie.${m.published ? ' Grafik jest już u pracowników: bot sam napisze do osób, których to dotyczy.' : ''}${m.kbuilt ? ' W grafiku dla kadr zamknięta połowa też znika, ale godziny zmian zostają zwykłe.' : ''}</p>` +
+      `<button class="btn pri" data-m="save" ${st.days.size ? '' : 'disabled'}>💾 Zapisz (dni: ${st.days.size})</button><button class="btn" data-m="close">Anuluj</button>`;
+    openSheet(h, async ev => {
+      const b = ev.target.closest('button'); if (!b) return;
+      keep();
+      if (b.dataset.d) { const d = +b.dataset.d; st.days.has(d) ? st.days.delete(d) : st.days.add(d); draw(); return; }
+      if (b.dataset.h !== undefined) { st.half = b.dataset.h === '' ? null : +b.dataset.h; draw(); return; }
+      if (b.dataset.m !== 'save') { closeSheet(); return; }
+      const days = [...st.days].sort((x, y) => x - y), start = [0, 1].map(p => st.half === p || st.start[p] === std[p] ? '' : st.start[p]);
+      const send = async rebuild => { const j = await api('/api/dayhours', {ym: m.ym, days, half: st.half, start, rebuild}); if (j && !j.error) { closeSheet(); toast(m.published ? 'Zapisane. Osoby, których to dotyczy, dostały wiadomość.' : 'Zapisane.'); } };
+      if (m.published) {
+        // kogo dotyczy: stracona zmiana, skrócone R3 albo inna godzina
+        const hit = new Set();
+        days.forEach(d => { const x = m.days[d - 1]; x.working.forEach((n, i) => {
+          const c = x.wcodes[i], cov = (T[c] || {covers: []}).covers, shut = st.half != null && cov.includes(st.half);
+          const now = p => (x.start || [])[p] || '';
+          if (shut || (cov.length && now(cov[0]) !== start[cov[0]])) hit.add(short(n));
+        }); });
+        const what = [st.half != null ? `${names[st.half]} zamknięte` : 'otwarte cały dzień', ...[0, 1].filter(p => start[p]).map(p => `${names[p]} od ${start[p]}`)].join(', ');
+        if (await askYes(`${days.map(lab).join(', ')}: ${what}. ` + (hit.size ? `Bot wyśle wiadomość do: ${[...hit].join(', ')}.` : 'Nikogo z grafiku to nie dotyczy.'))) send(false);
+        return;
+      }
+      if (m.built || m.kbuilt) {
+        openSheet(`<div class="h">${days.map(lab).join(', ')}</div><div class="c">Ułożyć szkic od nowa, żeby rozłożyć godziny? Ręczne zmiany w szkicu${m.kbuilt ? ' i w grafiku dla kadr' : ''} przepadną.</div>` +
+          '<button class="btn pri" data-r="1">Tak, ułóż szkic od nowa</button><button class="btn" data-r="0">Nie, zostaw resztę bez zmian</button><button class="btn" data-m="close">Anuluj</button>', e2 => {
+          const q = e2.target.closest('button'); if (!q) return;
+          if (q.dataset.r) send(q.dataset.r === '1'); else closeSheet();
+        });
+        return;
+      }
+      send(false);
+    });
+    $('sheet').scrollTop = top;
+  };
+  draw();
+}
+
+function closedSheet(ym) {
+  const cal = S.raw.closed_cal, m = cal.find(x => x.ym === ym) || cal[0];
+  const off = WD.indexOf(m.days[0].wd);
+  let h = `<div class="h">🔒 Dni wolne</div><div class="c">Kliknij dzień, aby go zamknąć albo otworzyć. Zamknięty dzień znika z dyspozycji pracowników i z obu grafików. Święta są zamknięte z góry.</div>` +
+    `<div class="echips">${cal.map(x => `<button class="echip cm ${x.ym === m.ym ? 'on' : ''}" data-ym="${x.ym}">${esc(x.title)}</button>`).join('')}</div>` +
+    `<div class="cal" style="margin-top:6px">${WD.map(w => `<div class="wd">${w}</div>`).join('')}${'<div></div>'.repeat(off)}` +
+    m.days.map(x => `<button class="cd" data-d="${x.d}" style="padding:6px 0;${x.closed ? 'background:#9a9a9a;color:#fff' : ''}">${x.d}${x.closed ? ' 🔒' : ''}${x.holiday ? '<br><small>święto</small>' : x.half != null || (x.start || []).some(Boolean) ? '<br><small>🕝</small>' : ''}</button>`).join('') + '</div>' +
+    '<button class="btn" data-m="hours" style="margin-top:8px">🕝 Pół dnia / inna godzina rozpoczęcia</button>' +
+    `<button class="btn" data-m="close" style="margin-top:8px">Zamknij okno</button>`;
+  openSheet(h, ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.ym) { closedSheet(b.dataset.ym); return; }
+    if (b.dataset.m === 'hours') { hoursSheet(m.ym, []); return; }
+    if (b.dataset.d) { const d = +b.dataset.d; closedFlow(m.ym, d, !m.days[d - 1].closed, () => closedSheet(m.ym)); return; }
+    closeSheet();
+  });
+}
+
+function normSheet() {
+  const n = S.raw.kadry.norm;
+  const h = `<div class="h">Wymiar na pełny etat</div><div class="c">${esc(n.text)}.<br>Z kalendarza (Kodeks pracy): ${n.auto} h. Zmień, jeśli firma ma inne ustalenia. Po zmianie ułóż grafik od nowa.</div>` +
+    `<input id="normv" type="number" min="8" max="300" value="${n.hours}" style="width:100%;font-size:16px;padding:8px;margin:0 0 8px;box-sizing:border-box">` +
+    `<button class="btn pri" data-m="save">Zapisz</button>` + (n.manual ? `<button class="btn" data-m="auto">Wróć do kalendarza (${n.auto} h)</button>` : '') + `<button class="btn" data-m="close">Anuluj</button>`;
+  openSheet(h, ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m === 'save') api('/api/kadry/norm', {hours: +$('normv').value});
+    else if (b.dataset.m === 'auto') api('/api/kadry/norm', {hours: null});
+    else closeSheet();
+  });
+}
+
+function linkRow(uid) {
+  const L = S.raw.links; if (!L || !L.emps[uid]) return '';
+  const x = L.emps[uid];
+  if (x.name) return `<p>🔗 W historii: <b>${esc(x.name)}</b> <button class="hlink" data-uid="${esc(uid)}" style="margin-left:4px">Zmień</button></p>`;
+  return L.unlinked.length ? `<p>❓ Brak w historii <button class="hlink" data-uid="${esc(uid)}" style="margin-left:4px">🔗 Powiąż z historią</button></p>` : '';
+}
+
+async function linkDone(j) {
+  if (j && !j.error) { toast('Zapisane. Historia tej osoby jest uwzględniana w regułach.'); if (S.hist) loadHistory(S.hist.ym); }
+}
+
+function linkSheet(uid) {
+  const L = S.raw.links, x = L.emps[uid], e = S.raw.emps.find(v => v.uid === uid);
+  const sug = L.unlinked.filter(u => x.sug.includes(u.key)), rest = L.unlinked.filter(u => !x.sug.includes(u.key));
+  const h = `<div class="h">${esc(short(e.name))}: kim jest w historii?</div>` + (x.name ? `<div class="c">Teraz: ${esc(x.name)}</div>` : '') +
+    [...sug, ...rest].map(u => `<button class="btn ${x.sug.includes(u.key) ? 'pri' : ''}" data-key="${esc(u.key)}">${x.sug.includes(u.key) ? '✨ ' : ''}${esc(u.name)}</button>`).join('') +
+    (x.name ? '<button class="btn" data-m="un">✂️ Odłącz od historii</button>' : '') + '<button class="btn" data-m="close">Anuluj</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.key) linkDone(await api('/api/history/link', {uid, key: b.dataset.key}));
+    else if (b.dataset.m === 'un') linkDone(await api('/api/history/link', {uid, key: null}));
+    else closeSheet();
+  });
+}
+
+function unlinkedSheet(key) {
+  const L = S.raw.links, u = L.unlinked.find(x => x.key === key);
+  const list = S.raw.emps.filter(e => L.emps[e.uid] && !L.emps[e.uid].name);
+  const h = `<div class="h">Kim jest «${esc(u.name)}»?</div>` +
+    (list.map(e => `<button class="btn ${L.emps[e.uid].sug.includes(key) ? 'pri' : ''}" data-uid="${esc(e.uid)}">${L.emps[e.uid].sug.includes(key) ? '✨ ' : ''}${esc(short(e.name))}</button>`).join('') || '<div class="who">Wszyscy pracownicy są już powiązani albo jeszcze się nie zarejestrowali.</div>') +
+    `<button class="btn" data-m="hide">🚪 Już nie pracuje (usuń z listy)</button><button class="btn" data-m="close">Anuluj</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m === 'hide') { await api('/api/history/hide', {key}); if (S.hist) { S.data = histData(); render(); } return; }
+    if (b.dataset.uid) linkDone(await api('/api/history/link', {uid: b.dataset.uid, key}));
+    else closeSheet();
+  });
+}
+
+function extraBlock(e) {
+  const x = e.extra; if (!x) return '';
+  const uid = esc(e.uid);
+  let h = '<h3>➕ Dodatkowe zmiany</h3>';
+  if (x.hours <= 0 && !x.log.length && !x.start) return h + `<p>Brak. <button class="xstart" data-uid="${uid}">✏️ Stan początkowy</button></p>`;
+  h += `<div class="${x.shifts > x.max ? 'alert' : 'okmsg'}"><b class="${xCls(e)}">Do rozliczenia, płatne dodatkowo: ${fmtH(x.shifts)} zm. (${fmtH(x.hours)} h)</b>` +
+    (x.shifts > x.max ? `<br>Więcej niż ${x.max}: w jednym miesiącu można rozliczyć najwyżej ${x.max} zmian, reszta zostaje na następne.` : '') + '</div>';
+  if (x.months.length || x.start) h += '<p>Skąd: ' + [...(x.start ? [`stan początkowy ${fmtH(x.start)} h`] : []), ...x.months.map(m => `${esc(m.title)} +${fmtH(m.hours)} h = ${m.shifts} zm.${m.rest ? ` (reszta ${fmtH(m.rest)} h się nie liczy)` : ''}`)].join(', ') + '.</p>';
+  if (x.hours > 0) {
+    h += `<p>W tym miesiącu rozliczono: ${x.sent_now} z ${x.max}.</p>`;
+    if (!x.days) h += '<p>Propozycje dni pojawią się po ułożeniu grafiku dla kadr.</p>';
+    else if (x.days.plan.length) {
+      h += '<p><b>Kadry mogą wpisać (zgodnie z Kodeksem pracy):</b> ' + x.days.plan.map(p => `${dlabel(p.d)} ${p.code}`).join(', ') + '.</p>';
+      if (x.days.other.length) h += `<p>Inne możliwe dni: ${x.days.other.map(pad).join(', ')}. Grafik dla kadr się nie zmienia, to tylko opis.</p>`;
+      else h += '<p>Grafik dla kadr się nie zmienia, to tylko opis.</p>';
+    } else if (x.room) h += '<div class="alert">W tym miesiącu nie ma dnia, w którym przepisy pozwalają dopisać zmianę.</div>';
+    if (x.room) h += `<button class="btn pri xsent" data-uid="${uid}" style="width:100%;margin:0 0 6px">📨 Przekazano do kadr: ile zmian?</button>`;
+  }
+  if (x.log.length) h += '<p>Ostatnio: ' + x.log.map(l => `${esc(l.at)}: ${l.n} zm.`).join('; ') + ` <button class="xundo" data-uid="${uid}">↩️ Cofnij ostatnie</button></p>`;
+  return h + `<p><button class="xstart" data-uid="${uid}">✏️ Stan początkowy</button></p>`;
+}
+
+function monthPick() {
+  const [y, m] = S.raw.month.ym.split('-').map(Number);
+  return Array.from({length: 37}, (_, i) => {
+    const t = (y * 12 + m - 1) - 12 + i, ym = `${Math.floor(t / 12)}-${pad(t % 12 + 1)}`;
+    return {ym, label: `${pad(t % 12 + 1)}.${Math.floor(t / 12)}`};
+  });
+}
+
+// Stała / zmienna dyspozycja: tydzień Pn–Nd, zmiany do zaznaczenia; szkic trzymamy tu, zapis przez /api/emp/fixed
+const FX_DAYS = ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'Sb', 'Nd'];
+const FXD = {};
+function fixedDraft(e) {
+  if (!FXD[e.uid]) { const f = e.fixed || {}; FXD[e.uid] = {all: !!f.all, wd: JSON.parse(JSON.stringify(f.wd || {}))}; }
+  return FXD[e.uid];
+}
+function fixedBlock(e) {
+  const d = fixedDraft(e), codes = e.fixed_codes || ['R1', 'R2', 'R3'];
+  let h = `<div class="sec">📌 Dyspozycja: ${e.fixed ? 'stała' : 'zmienna'}</div><div class="who">${esc(e.fixed_text || '')}` +
+    `${e.fixed_now ? ' · w tym miesiącu wpisana ze stałej' : ''}</div>` +
+    '<div class="who" style="margin:4px 0">Stała = co miesiąc tak samo: bot sam wpisze ją w każdy nowy miesiąc. Zmienna = pracownik co miesiąc zaznacza dni sam.</div>';
+  if (d.all) h += '<button class="btn pri" data-fx="all">🟢 Dowolne dni i zmiany — odznacz</button>';
+  else {
+    h += FX_DAYS.map((n, w) => `<div class="row" style="gap:4px;align-items:center"><button data-fx="day" data-w="${w}" style="min-width:44px">${n}</button>` +
+      codes.map(c => { const on = (d.wd[w] || []).includes(c); return `<button data-fx="t" data-w="${w}" data-c="${c}" style="${on ? 'background:var(--accent);color:#fff' : ''}">${on ? '✅' : '▫️'}${c}</button>`; }).join('') + '</div>').join('');
+    h += '<button class="btn" data-fx="all">🟢 Dowolne dni i zmiany</button>';
+  }
+  h += '<button class="btn pri" data-fx="save">💾 Zapisz stałą</button>' + (e.fixed ? '<button class="btn" data-fx="var">🔄 Zmienna (wyłącz stałą)</button>' : '');
+  return h;
+}
+// 🌴 Urlop w karcie pracownika: kierownik sam wpisuje (od razu zatwierdzony) albo usuwa
+function vacAdmBlock(e) {
+  const today = e.vac_min || '';
+  let h = '<div class="sec">🌴 Urlop</div>';
+  h += (e.vacs || []).length ? e.vacs.map(v => `<div class="vacrow">${esc(v.period)} · ${v.work} dni rob. · ${esc(v.status_text)}` +
+    ` <button data-va="del" data-id="${v.id}" style="padding:2px 8px">✕ Usuń</button></div>`).join('') : '<div class="who">Brak urlopów.</div>';
+  return h + `<div class="vacform" style="display:flex;gap:6px;align-items:end"><label style="flex:1">Od<input type="date" id="avfrom" min="${today}"></label>` +
+    `<label style="flex:1">Do<input type="date" id="avto" min="${today}"></label></div>` +
+    '<button class="btn pri" data-va="add" style="margin-top:6px">🌴 Wpisz urlop</button>';
+}
+async function vacAdmClick(uid, b) {
+  if (b.dataset.va === 'add') {
+    const a = $('avfrom').value, z = $('avto').value || a;
+    if (!a) { toast('Wybierz datę początku urlopu.'); return; }
+    const j = await api('/api/vacation/add', {uid, from: a, to: z});
+    if (j && !j.error) toast(j.msg || 'Urlop wpisany.');
+  } else if (b.dataset.va === 'del') {
+    const j = await api('/api/vacation/remove', {id: +b.dataset.id});
+    if (j && !j.error) toast(j.msg || 'Urlop usunięty.');
+  }
+  empEditSheet(uid);
+}
+async function fixedClick(uid, e, b) {
+  const d = fixedDraft(e), k = b.dataset.fx, codes = e.fixed_codes || ['R1', 'R2', 'R3'];
+  if (k === 't') { const w = b.dataset.w, cur = d.wd[w] || []; d.wd[w] = codes.filter(x => cur.includes(x) !== (x === b.dataset.c)); }
+  else if (k === 'day') { const w = b.dataset.w; d.wd[w] = (d.wd[w] || []).length ? [] : codes.slice(); }
+  else if (k === 'all') d.all = !d.all;
+  else if (k === 'save' || k === 'var') {
+    const j = await api('/api/emp/fixed', {uid, fixed: k === 'save' ? d : null});
+    if (j && !j.error) { delete FXD[uid]; toast(k === 'save' ? 'Zapisano stałą dyspozycję.' : 'Teraz zmienna.'); }
+  }
+  empEditSheet(uid);
+}
+
+function empEditSheet(uid) {
+  const e = S.raw.emps.find(v => v.uid === uid), cur = S.raw.month.ym, opts = monthPick();
+  const sel = (id, val) => `<select id="${id}" style="font-size:15px;padding:4px">${opts.map(o => `<option value="${o.ym}" ${o.ym === val ? 'selected' : ''}>${o.label}</option>`).join('')}</select>`;
+  const ETATS_ = [['1', 'pełny etat'], ['3/4', '3/4 etatu'], ['1/2', '1/2 etatu'], ['1/4', '1/4 etatu'], ['0', 'bez etatu (umowa zlecenie)']];
+  const h = `<div class="h">✏️ ${esc(short(e.name))}</div>` +
+    `<div class="sec">Imię i nazwisko</div><input id="ename" value="${esc(e.name)}" style="width:100%;font-size:15px;padding:6px;box-sizing:border-box"><button class="btn" data-m="name" style="margin-top:4px">Zapisz imię</button>` +
+    (e.exit ? `<div class="alert">🚪 Ostatni dzień pracy: ${esc(e.exit)}</div><button class="btn" data-m="back">↩️ Cofnij zwolnienie</button>` : '<button class="btn" data-m="exit">🚪 Zwolnij pracownika</button>') +
+    ((S.raw.avail_edit || []).length ? `<div class="sec">🗓 Dyspozycja</div>` + S.raw.avail_edit.map(M => `<button class="btn" data-avm="${esc(M.ym)}">🗓 ${esc(M.title)}: zobacz / popraw</button>`).join('') : '') +
+    fixedBlock(e) + vacAdmBlock(e) +
+    `<div class="sec">📄 Forma umowy</div>` +
+    [['praca', 'Umowa o pracę: bot pilnuje Kodeksu pracy'], ['zlecenie', 'Umowa zlecenie: bez ograniczeń Kodeksu pracy']].map(([k, t]) =>
+      `<button class="btn ${(e.umowa || 'praca') === k ? 'pri' : ''}" data-umowa="${k}">${(e.umowa || 'praca') === k ? '✅ ' : ''}${t}</button>`).join('') +
+    `<div class="who" style="font-size:12px">Przy umowie zlecenie bot nie sprawdza przerw 11 h i 35 h, niedziel ani 5 dni z rzędu (grafik dla kadr, zastępstwa, dodatkowe zmiany). Godziny nadal liczą się według etatu.</div>` +
+    `<div class="sec">🩸 Honorowy dawca krwi</div><button class="btn ${e.donor ? 'pri' : ''}" data-m="donor">${e.donor ? '✅ Tak: w dyspozycji może zaznaczać dni oddania krwi' : 'Nie: kliknij, żeby włączyć'}</button>` +
+    `<div class="sec">Etat (w ${esc(S.raw.month.title)}: ${esc(e.etat)})</div>` +
+    `<select id="eetat" style="width:100%;font-size:15px;padding:6px">${ETATS_.map(([k, t]) => `<option value="${k}" ${k === e.etat_key ? 'selected' : ''}>${t}</option>`).join('')}</select>` +
+    `<div style="margin:8px 0"><label style="display:block;margin:6px 0"><input type="radio" name="eper" value="tmp" checked> Okresowo: od ${sel('efrom', cur)} do ${sel('eto', cur)} włącznie, potem wraca poprzedni etat</label>` +
+    `<label style="display:block;margin:6px 0"><input type="radio" name="eper" value="perm"> Na stałe od ${sel('efrom2', cur)}</label></div>` +
+    `<button class="btn pri" data-m="etat">Zapisz etat</button>` +
+    `<div class="sec">Historia etatu</div><div class="who">Na początku: ${esc(e.etat_base)}</div>` +
+    (e.etat_periods || []).map((p, i) => `<div class="row" style="font-size:13px"><span style="flex:1">${esc(p.text)}</span><button data-del="${i}">✕ Usuń</button></div>`).join('') +
+    `<button class="btn" data-m="close" style="margin-top:8px">Zamknij</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m === 'exit') { exitSheet(uid); return; }
+    if (b.dataset.m === 'back') { await api('/api/emp/restore', {uid}); return; }
+    if (b.dataset.fx != null) { fixedClick(uid, e, b); return; }
+    if (b.dataset.va != null) { vacAdmClick(uid, b); return; }
+    if (b.dataset.avm != null) { availEmpSheet(b.dataset.avm, uid); return; }
+    if (b.dataset.umowa) { const j = await api('/api/emp/umowa', {uid, umowa: b.dataset.umowa}); if (j && !j.error) toast('Zapisano formę umowy.'); empEditSheet(uid); return; }
+    if (b.dataset.m === 'donor') { await api('/api/emp/donor', {uid, on: !e.donor}); empEditSheet(uid); return; }
+    if (b.dataset.m === 'name') { const j = await api('/api/emp/name', {uid, name: $('ename').value}); if (j && !j.error) toast('Zapisane.'); return; }
+    if (b.dataset.del != null) { await api('/api/emp/etat/del', {uid, i: +b.dataset.del}); empEditSheet(uid); return; }
+    if (b.dataset.m === 'etat') {
+      const perm = document.querySelector('input[name=eper]:checked').value === 'perm';
+      const from = perm ? $('efrom2').value : $('efrom').value, to = perm ? null : $('eto').value;
+      const j = await api('/api/emp/etat', {uid, etat: $('eetat').value, from, to});
+      if (j && !j.error) afterEtat(from, to);
+      return;
+    }
+    closeSheet();
+  });
+}
+
+// etat zmieniony: ułożone grafiki same się nie zmieniają, proponujemy ułożyć od nowa
+function afterEtat(from, to) {
+  const R = S.raw, cur = R.month.ym;
+  if (from > cur || (to && to < cur)) { toast('Etat zapisany.'); return; }
+  const canDraft = R.month.built && !R.month.published, canK = R.kadry.built;
+  if (!canDraft && !canK) { toast(R.month.published ? 'Etat zapisany. Wysłany grafik się nie zmienia.' : 'Etat zapisany.'); return; }
+  const h = `<div class="h">Etat zapisany</div><div class="c">Grafik na ${esc(R.month.title)} jest już ułożony i sam się nie zmieni${R.month.published ? '. Wysłany grafik zostaje bez zmian' : ''}. Ręczne zmiany przepadną przy układaniu od nowa.</div>` +
+    (canK ? '<button class="btn pri" data-a="k">Ułóż grafik dla kadr od nowa</button>' : '') +
+    (canDraft ? '<button class="btn" data-a="d">Ułóż szkic od nowa</button>' : '') + '<button class="btn" data-m="close">Później</button>';
+  openSheet(h, ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.a === 'k') api('/api/kadry/build', {force: true});
+    else if (b.dataset.a === 'd') api('/api/build', {});
+    else closeSheet();
+  });
+}
+
+function xSentSheet(uid) {
+  const e = S.raw.emps.find(v => v.uid === uid), x = e.extra;
+  const h = `<div class="h">${esc(short(e.name))}: ile zmian przekazano do kadr?</div><div class="c">Licznik: ${fmtH(x.shifts)} zm. W tym miesiącu można jeszcze ${x.room}.</div>` +
+    Array.from({length: x.room}, (_, i) => `<button class="btn ${i + 1 === x.room ? 'pri' : ''}" data-n="${i + 1}">${i + 1}</button>`).join('') + '<button class="btn" data-m="close">Anuluj</button>';
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.n) { const j = await api('/api/overtime/sent', {uid, n: +b.dataset.n}); if (j && !j.error) toast('Licznik zaktualizowany.'); } else closeSheet();
+  });
+}
+
+function xStartSheet(uid) {
+  const e = S.raw.emps.find(v => v.uid === uid), x = e.extra;
+  const h = `<div class="h">${esc(short(e.name))}: stan początkowy</div><div class="c">Ile dodatkowych zmian było do rozliczenia sprzed bota.</div>` +
+    `<input id="xstartv" type="number" min="0" step="1" value="${fmtH(x.start / 8)}" style="width:100%;font-size:16px;padding:8px;margin:0 0 8px;box-sizing:border-box">` +
+    '<button class="btn pri" data-m="save">Zapisz</button><button class="btn" data-m="close">Anuluj</button>';
+  openSheet(h, ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m === 'save') api('/api/overtime/start', {uid, shifts: +$('xstartv').value}); else closeSheet();
+  });
+}
+
+// pod grafikiem: kto ma dodatkowe zmiany i w które dni kadry mogą je wpisać (sam grafik się nie zmienia)
+function overtimeBlock() {
+  const list = (S.raw.emps || []).filter(e => e.extra && e.extra.hours > 0);
+  if (!list.length) return '';
+  let h = `<h3>➕ Nadgodziny do rozpisania (${list.length})</h3><p style="font-size:12px;color:var(--muted)">Dni zgodne z Kodeksem pracy (przerwy 11 h i 35 h, niedziele, maks. 5 dni z rzędu, maks. ${S.raw.max_per_shift} na zmianie). Grafik dla kadr się nie zmienia, to opis dla kadr. W miesiącu najwyżej ${list[0].extra.max} zmian.</p>`;
+  list.sort((a, b) => b.extra.shifts - a.extra.shifts).forEach(e => {
+    const x = e.extra, days = x.days;
+    h += `<div class="row" style="display:block;font-size:13px;margin:0 0 6px"><b class="${xCls(e)}" data-sel="${esc(e.uid)}" style="cursor:pointer">${esc(short(e.name))}: ${fmtH(x.shifts)} zm.</b>` +
+      (x.room < Math.ceil(x.shifts) ? ` <small>(w tym miesiącu ${x.room}, reszta na następny)</small>` : '') + '<br>' +
+      (!days ? '<i>propozycje po ułożeniu grafiku dla kadr</i>'
+        : days.plan.length ? days.plan.map(p => `${dlabel(p.d)} <b>${p.code}</b>`).join(', ') + (days.other.length ? ` <small style="color:var(--muted)">· inne możliwe: ${days.other.map(pad).join(', ')}</small>` : '')
+        : x.room ? '<i>brak dnia zgodnego z przepisami</i>' : '<i>limit miesiąca wykorzystany</i>') + '</div>';
+  });
+  return h;
+}
+
+function kadryAllBlock() {
+  const raw = S.raw, rows = [];
+  raw.emps.forEach(e => e.kviol.forEach(([d, t]) => rows.push(`${esc(short(e.name))}, ${dlabel(d)}: ${esc(t)}`)));
+  let h = normLine();
+  const sh = raw.kadry.shorts || [];
+  if (sh.length) h += `<div class="alert">Za mało ludzi (${sh.length}): <span style="font-weight:400">${sh.map(x => `${dlabel(x.d)} ${x.p ? 'popoł.' : 'rano'} ${x.cov}/${x.need}`).join(', ')}. ` +
+    'Bot przeniósł już, co się dało; tu przepisy (przerwy 11 h, 35 h w tygodniu, co 4. niedziela wolna, maks. 5 dni z rzędu) albo normy godzin nie pozwalają nikogo dodać. Kliknij dzień, żeby zobaczyć, kto i dlaczego nie może.</span></div>';
+  h += rows.length ? `<div class="alert">Naruszenia przepisów (${rows.length}):<br><span style="font-weight:400">${rows.slice(0, 20).join('<br>')}</span></div>`
+    : '<div class="okmsg">✅ Brak naruszeń Kodeksu pracy.</div>';
+  const off = raw.emps.filter(e => e.ktarget != null && e.khours !== e.ktarget);
+  if (off.length) h += `<div class="alert">Godziny różne od etatu: <span style="font-weight:400">${off.map(e => esc(short(e.name)) + ' ' + fmtH(e.khours) + '/' + e.ktarget + ' h').join(', ')}. ` +
+    `Bot uzupełnia braki zmianą R4, więc zostaje to tylko wtedy, gdy przepisy nie pozwalają na żaden dzień albo po ręcznych zmianach. R4 dodasz, klikając dzień w karcie osoby.</span></div>` +
+    off.filter(e => e.khours > e.ktarget).map(e => `<button class="btn klevel" data-uid="${esc(e.uid)}" style="width:100%;margin:0 0 6px">✂️ Wyrównaj do normy: ${esc(short(e.name))} (−${fmtH(e.khours - e.ktarget)} h)</button>`).join('');
+  h += '<button class="btn pri kexp" style="width:100%;margin:0 0 8px">📄 Import do kadr (Excel do Telegramu)</button>';
+  h += '<p>Grafik wewnętrzny, pracownicy go nie dostają. Zmiany możesz stawiać niezależnie od dyspozycji; bot nie pozwoli złamać przepisów i powie dlaczego.</p>';
+  return h;
+}
+
+function kadryEmpBlock(e) {
+  const k = S.raw.kadry;
+  let h = linkRow(e.uid);
+  h += e.kviol.length ? `<div class="alert">${e.kviol.map(([d, t]) => dlabel(d) + ': ' + esc(t)).join('<br>')}</div>` : '<div class="okmsg">✅ Zgodnie z przepisami.</div>';
+  if (!k.prev_known) {
+    h += `<p>Niedziele w poprzednim miesiącu (bot nie ma grafiku), zaznacz przepracowane: ` +
+      k.prev_sundays.map(s => { const on = e.kprev.includes(s); return `<button class="psun" data-uid="${esc(e.uid)}" data-date="${s}" data-on="${on ? 1 : 0}" style="margin:2px;${on ? 'background:var(--short);color:var(--ink)' : ''}">${s.slice(8)}.${s.slice(5, 7)} ${on ? '✓ pracował(a)' : 'wolne'}</button>`; }).join('') +
+      `<br>Ostatni dzień (${k.prev_last_day.slice(8)}.${k.prev_last_day.slice(5, 7)}): <button class="pr2" data-uid="${esc(e.uid)}" data-on="${e.kprev_r2 ? 1 : 0}" style="margin:2px;${e.kprev_r2 ? 'background:var(--short);color:var(--ink)' : ''}">${e.kprev_r2 ? '✓ R2 do 22:00' : 'bez R2'}</button></p>`;
+  }
+  return h;
+}
+
+// kto nie przysłał dyspozycji i nie ma jeszcze auto
+const noAnswer = () => S.data.emps.filter(x => !x.answered && !x.auto);
+
+function autoBlock() {
+  const list = noAnswer(), M = S.data.month;
+  const autos = S.data.emps.filter(x => x.auto);
+  let h = autos.length ? `<div class="okmsg">🤖 Auto (bez odpowiedzi, dowolne dni i zmiany): ${autos.map(x => esc(short(x.name))).join(', ')}</div>` : '';
+  if (!list.length || M.published) return h;
+  h += `<div class="alert">Nie przysłali dyspozycji: ${list.map(x => esc(short(x.name))).join(', ')}` +
+    `<br><span style="font-weight:400">${M.auto_applied ? '' : `Automatycznie ${M.auto_day}. dnia miesiąca dostaną «dowolne dni i zmiany». `}Możesz to zrobić teraz:</span></div>` +
+    `<button class="btn pri autobtn" style="width:100%;margin:0 0 8px">🤖 Brak odpowiedzi → wszystkie dni (${list.length})</button>`;
+  return h;
+}
+
+function autoSheet() {
+  const list = noAnswer();
+  const h = `<div class="h">Brak odpowiedzi → wszystkie dni</div>` +
+    `<div class="c">Tym osobom wstawię dyspozycję «dowolne dni i zmiany» z oznaczeniem auto. Nikt nie dostanie wiadomości. Jeśli ktoś odpowie później, jego prawdziwa dyspozycja zastąpi auto.</div>` +
+    list.map(x => `<div class="row"><span style="flex:1">${esc(short(x.name))}</span><small style="color:var(--muted)">${esc(x.etat)}</small></div>`).join('') +
+    `<div class="alert" style="margin-top:8px">Szkic grafiku zostanie ułożony od nowa, ręczne zmiany przepadną.</div>` +
+    `<button class="btn pri" data-m="go">Wstaw i ułóż grafik</button><button class="btn" data-m="close">Anuluj</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m !== 'go') { closeSheet(); return; }
+    const j = await api('/api/autofill', {});
+    if (j && !j.error) toast(`Auto: ${list.length} ${list.length === 1 ? 'osoba' : 'osób'}, grafik ułożony od nowa.`);
+  });
+}
+
+function askSheet(uid) {
+  const e = emp(uid);
+  const h = `<div class="h">Wiadomość do: ${esc(short(e.name))}</div><div class="c">Pracownik dostanie ją w Telegramie razem z tabelą dyspozycji, w której doda dni i kliknie «✅ Gotowe».</div>` +
+    `<div class="okmsg" style="font-weight:400">${esc(askText(e))}</div>` +
+    `<button class="btn pri" data-m="send">Wyślij</button><button class="btn" data-m="close">Anuluj</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.m !== 'send') { closeSheet(); return; }
+    const j = await api('/api/ask', {uid});
+    if (j && !j.error) {
+      toast(e.test ? 'Wysłano. Test: pracownik odpowie automatycznie za kilka sekund.' : 'Wysłano prośbę.');
+      if (e.test) setTimeout(() => api('/api/state'), 12000);
+    }
+  });
+}
+
+function legend() {
+  const it = (c, t) => `<span><i class="sw" style="background:${c}"></i>${t}</span>`;
+  return `<div class="legend">${it('var(--r1)', 'R1 rano')}${it('var(--r2)', 'R2 popołudnie')}${it('var(--r3)', 'R3 cały dzień')}` +
+    (K() ? `${it('var(--can)', 'można (przepisy pozwalają)')}${it('var(--need)', 'można, a brakuje ludzi')}`
+      : `${it('var(--can)', 'może (dyspozycja)')}${it('var(--need)', 'może, a brakuje ludzi')}${it('var(--out)', 'poza dyspozycją')}`) +
+    `${it('var(--urlop)', '🌴 U urlop')}${it('#e74c3c', 'dzień z brakami')}</div>`;
+}
+
+/* ---------- tabela ---------- */
+function colCls(d) {
+  const e = S.sel && emp(S.sel); if (!e) return '';
+  if (e.sched[d.d]) return 'col-work';
+  const av = e.avail[d.d]; if (!av) return '';
+  return needsAny(d, av) ? 'col-need' : 'col-can';
+}
+function covCell(d, p) { if (d.half === p) return `<td class="cov shut" data-dayd="${d.d}">🔒</td>`; const v = d.cov[p], n = d.need[p]; return `<td class="cov ${v < n ? 'short' : v > S.raw.max_per_shift ? 'cap' : v > n ? 'over' : 'ok'}" data-dayd="${d.d}" title="Kto pracuje i kto może przyjść">${v}/${n}</td>`; }
+function cellHtml(e, d) {
+  const code = e.sched[d.d], av = e.avail[d.d] || [];
+  const cls = ['cell']; let inner = '';
+  if (d.closed) cls.push('closed');
+  if (!code && (e.leave || {})[d.d]) { inner = `<small>${offLabel(e.leave[d.d])}</small>`; if (e.leave[d.d] === 'U') cls.push('urlop'); }
+  if (code) { inner = `${chip(code, 'draggable="true"')}${lateChip(code, d)}`; if (!av.includes(code)) cls.push('outside'); }
+  else if (av.length) { cls.push('can'); if (needsAny(d, av)) cls.push('need'); inner = `<span class="av">${av.join(' ')}</span>`; }
+  if (S.move && S.move.uid === e.uid) { if (d.d === S.move.d) cls.push('moving'); else if (!code && av.length) cls.push('target'); }
+  return `<td class="${cls.join(' ')}" data-d="${d.d}">${inner}</td>`;
+}
+function renderTable() {
+  const D = S.data;
+  const head = `<thead><tr><th class="name">Pracownik</th>` +
+    D.days.map(d => `<th class="day ${d.off ? 'off' : ''} ${d.closed ? 'closed' : ''} ${colCls(d)}" data-dayd="${d.d}" style="cursor:pointer"><div>${d.d}${d.day_min ? '👥' : ''}</div><small>${d.wd}</small></th>`).join('') + `<th>Godziny</th></tr>` +
+    `<tr><th class="name">Rano, osób</th>${D.days.map(d => covCell(d, 0)).join('')}<th></th></tr>` +
+    `<tr><th class="name">Popołudnie, osób</th>${D.days.map(d => covCell(d, 1)).join('')}<th></th></tr></thead>`;
+  const rows = D.emps.map(e => `<tr class="emp ${S.sel === e.uid ? 'sel' : ''}" data-uid="${esc(e.uid)}"><th class="name">${xName(e, e.name)}${xBadge(e)}<small>${esc(e.etat)}${e.answered ? '' : ' · brak dyspozycji'}</small></th>` +
+    D.days.map(d => cellHtml(e, d)).join('') + `<td class="hrs ${hoursCls(e)}">${fmtH(e.hours)}${e.target != null ? ' / ' + e.target : ''} h</td></tr>`).join('');
+  const old = document.querySelector('.wrap');
+  const sl = old ? old.scrollLeft : 0, st = old ? old.scrollTop : 0;
+  const e = S.sel && emp(S.sel);
+  $('main').innerHTML = `<div class="wrap"><table>${head}<tbody>${rows}</tbody></table></div>` +
+    (e ? summary(e) : '<div class="sum">' + allBlock() + '<p>Kliknij nazwisko: kolumny podświetlą się na dni, w które ta osoba może pracować (ciemnozielone tam, gdzie brakuje ludzi). Kliknij komórkę, żeby postawić, zmienić, usunąć albo przenieść zmianę. Zmianę można też przeciągnąć na inny dzień w tym samym wierszu.</p></div>') + legend();
+  const w = document.querySelector('.wrap'); w.scrollLeft = sl; w.scrollTop = st;
+}
+
+/* ---------- arkusz akcji ---------- */
+function openSheet(html, bind) {
+  const s = $('sheet'); s.innerHTML = html; s.classList.add('on'); $('shade').classList.add('on');
+  s.onclick = bind;
+}
+function closeSheet() { $('sheet').classList.remove('on'); $('shade').classList.remove('on'); }
+
+function whoWorks(d) {
+  const by = {};
+  S.data.emps.forEach(x => { const c = x.sched[d]; if (c) (by[c] = by[c] || []).push(short(x.name)); });
+  const vac = S.data.emps.filter(x => (x.leave || {})[d] === 'U').map(x => short(x.name));
+  return Object.keys(S.data.shifts).filter(c => !c.includes('@') || by[c]).map(c => `<div class="who">${chip(c)}${lateChip(c, dayOf(d))} ${by[c] ? esc(by[c].join(', ')) : '—'}</div>`).join('') +
+    (vac.length ? `<div class="who">🌴 Urlop: ${esc(vac.join(', '))}</div>` : '');
+}
+
+function empSheet(uid, d) {
+  const e = emp(uid), day = dayOf(d), code = e.sched[d], av = e.avail[d] || [];
+  let h = `<div class="h">${esc(short(e.name))}, ${dlabel(d)}</div><div class="c">${covNote(day)}</div>`;
+  if (shortText(day)) h += `<div class="alert">Tego dnia brakuje: ${shortText(day)}</div>`;
+  if (code) h += `<button class="btn pri" data-m="move">↔ Przenieś na inny dzień</button>`;
+  Object.entries(S.data.shifts).filter(([c]) => !c.includes('@') || c === code).forEach(([c, s]) => {
+    const cur = c === code;
+    const reason = K() && !cur ? ((e.kallow[d] || {})[c] || null) : null;
+    const ok = K() ? !reason : av.includes(c);
+    h += `<button class="btn ${cur ? 'cur' : ''}" data-code="${c}" ${cur || reason ? 'disabled' : ''}>${chip(c)}${esc(s.name)} ${esc(shiftOn(c, d).time)}${cur ? ' ✓' : ''}` +
+      (K() ? (reason ? `<i style="flex-basis:100%;margin:2px 0 0;white-space:normal">nie można: ${esc(reason)}</i>` : '') : (ok ? '' : '<i>poza dyspozycją</i>')) + '</button>';
+  });
+  if (K()) {
+    const left = e.target != null ? e.target - e.hours + (code ? S.data.shifts[code].hours : 0) : 0;
+    h += `<div class="sec">R4: dopełnienie godzin${left > 0 ? ` (brakuje ${fmtH(left)} h)` : ''}</div><div>` +
+      [1, 2, 3, 4, 5, 6, 7, 8].map(n => `<button class="${n === left ? 'fill' : ''}" data-r4="${n}" style="margin:2px">${n} h</button>`).join('') +
+      `</div><p style="font-size:12px;color:var(--muted);margin:4px 0">Od 10:00. Nie liczy się do obsady, ale wchodzi do godzin. Bot sprawdzi przerwy, niedziele i 5 dni z rzędu.</p>`;
+  }
+  if (code) h += `<button class="btn" data-m="del">✕ Usuń zmianę</button>`;
+  if (code && !K()) h += `<button class="btn" data-m="absent">🚫 Nie przyszedł(a) / nieobecny(-a)</button>`;
+  h += `<div class="c" style="margin-top:10px">Tego dnia pracują:</div>${whoWorks(d)}<button class="btn" data-m="close">Zamknij</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.r4) { api('/api/set', {uid, d, code: `R4@10:00-${pad(10 + +b.dataset.r4)}:00`}); return; }
+    if (b.dataset.code) {
+      if (!K() && !av.includes(b.dataset.code) && !await ask('Tej zmiany nie ma w dyspozycji. Postawić mimo to?')) return;
+      if (b.dataset.code !== code && !await okFull(d, b.dataset.code)) return;
+      api('/api/set', {uid, d, code: b.dataset.code});
+    } else if (b.dataset.m === 'del') api('/api/set', {uid, d, code: null});
+    else if (b.dataset.m === 'absent') callSheet(d, code, uid);
+    else if (b.dataset.m === 'move') { S.move = {uid, d}; render(); toast('Wybierz podświetlony dzień.'); }
+    else closeSheet();
+  });
+}
+
+const hrs = x => `${fmtH(x.hours)}${x.target != null ? '/' + x.target : ''} h`;
+const deficit = x => x.target == null ? -1e9 : x.target - x.hours;
+const fillFirst = (day, codes) => [...codes].sort((a, b) => fills(day, b) - fills(day, a));
+
+function daySheet(d) {
+  if (V()) { viewerDay(d); return; }
+  if (H()) return;
+  const day = dayOf(d), sh = shortText(day), ym0 = S.data.month.ym;
+  if (day.closed) {
+    openSheet(`<div class="h">${dlabel(d)}</div><div class="okmsg">🔒 Dzień wolny: basen zamknięty, zmian nie ma.</div><button class="btn" data-m="open">🔓 Otwórz dzień</button><button class="btn" data-m="close">Zamknij</button>`, ev => {
+      const b = ev.target.closest('button'); if (!b) return;
+      if (b.dataset.m === 'open') closedFlow(ym0, d, false); else closeSheet();
+    });
+    return;
+  }
+  let h = `<div class="h">${dlabel(d)}</div><div class="c">${covNote(day)}</div>` +
+    (dayNote(day) ? `<div class="okmsg">${dayNote(day)}</div>` : '') +
+    (sh ? `<div class="alert">Brakuje: ${sh}</div>` : '<div class="okmsg">Obsada wystarczająca.</div>');
+  const working = S.data.emps.filter(x => x.sched[d]).sort((a, b) => a.sched[d].localeCompare(b.sched[d]));
+  h += `<div class="sec">Pracują (${working.length})</div>` + (working.map(x =>
+    `<div class="row">${chip(x.sched[d])}<span class="nm" data-sel="${esc(x.uid)}">${esc(short(x.name))}</span>` +
+    (spare(x, d) ? '<span class="nadw">nadwyżka</span>' : '') +
+    `<button class="mv" data-move="${esc(x.uid)}">↔ Przenieś</button></div>`).join('') || '<div class="who">nikt</div>');
+  const cand = S.data.emps.filter(x => !x.sched[d] && (x.avail[d] || []).length).sort((a, b) => deficit(b) - deficit(a));
+  const fillers = cand.filter(x => canFill(x, d)), others = cand.filter(x => !canFill(x, d));
+  const row = (x, isFill) => `<div class="row"><span class="nm" data-sel="${esc(x.uid)}">${esc(short(x.name))} <small style="color:var(--muted)">${hrs(x)} · ${x.avail[d].join('/')}</small></span>` +
+    fillFirst(day, x.avail[d]).map(c => `<button class="${isFill && fills(day, c) ? 'fill' : ''}" data-uid="${esc(x.uid)}" data-code="${c}">${chip(c)}${isFill && fills(day, c) ? ' dodaj' : ''}</button>`).join('') +
+    (isFill ? spareDays(x, d).slice(0, 2).map(src => `<button class="mv" data-uid="${esc(x.uid)}" data-from="${src}">↔ z ${dlabel(src)}</button>`).join('') : '') + '</div>';
+  if (sh) {
+    h += `<div class="sec">Mogą przyjść, uzupełnią brak (${fillers.length})</div>` +
+      (fillers.map(x => row(x, true)).join('') || '<div class="who">Nikt z dyspozycją na ten brak.</div>');
+    if (others.length) h += `<div class="sec">Mogą też pracować (${others.length})</div>` + others.map(x => row(x, false)).join('');
+  } else {
+    h += `<div class="sec">Mogą pracować (${cand.length})</div>` + (cand.map(x => row(x, false)).join('') || '<div class="who">nikt</div>');
+  }
+  if (!K()) h += `<button class="btn pri" data-m="call">🚨 Potrzebna osoba na ten dzień</button>`;
+  h += `<button class="btn" data-m="min">👥 Minimum tego dnia${day.day_min ? ' (wyjątek: ' + day.day_min + ')' : ''}</button><button class="btn" data-m="hours">🕝 Pół dnia / inna godzina rozpoczęcia</button><button class="btn" data-m="shut">🔒 Dzień wolny (basen zamknięty)</button><button class="btn" data-m="close">Zamknij</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button');
+    if (b && b.dataset.m === 'call') { callSheet(d, null, null); return; }
+    if (b && b.dataset.m === 'shut') { closedFlow(ym0, d, true); return; }
+    if (b && b.dataset.m === 'hours') { hoursSheet(ym0, [d]); return; }
+    if (b && b.dataset.m === 'min') { dayMinSheet(d); return; }
+    const nm = !b && ev.target.closest('[data-sel]');
+    if (nm) { S.sel = nm.dataset.sel; S.move = null; render(); return; }
+    if (!b) return;
+    if (b.dataset.move) {
+      S.sel = b.dataset.move; S.move = {uid: b.dataset.move, d}; S.view = 'cal'; render(); toast('Wybierz podświetlony dzień.');
+    } else if (b.dataset.from) {
+      const x = emp(b.dataset.uid), code = fillFirst(day, x.avail[d])[0];
+      api('/api/move', {uid: x.uid, d: +b.dataset.from, d2: d, code});
+    } else if (b.dataset.code) {
+      if (await okFull(d, b.dataset.code)) api('/api/set', {uid: b.dataset.uid, d, code: b.dataset.code});
+    } else closeSheet();
+  });
+}
+
+// 🚨 Zastępstwo: nieobecność (jeśli uid) + prośba do pracowników o przyjście na zmianę.
+async function callSheet(d, code, uid) {
+  const e = uid && emp(uid);
+  const st = {reason: uid ? 'choroba' : '', code: code || 'R1', auto: false, counts: null};
+  const reasons = [['choroba', 'choroba'], ['l4', 'L4'], ['nz', 'urlop na żądanie'], ['inne', 'inne']];
+  const draw = () => {
+    let h = `<div class="h">${e ? `🚫 ${esc(short(e.name))} nie przyjdzie: ` : '🚨 Potrzebna osoba: '}${dlabel(d)}</div>`;
+    if (e) h += '<div class="sec">Powód</div>' + reasons.map(([k, t]) => `<button class="rs" data-r="${k}" style="margin:2px;${st.reason === k ? 'background:var(--accent);color:var(--accent-text)' : ''}">${t}</button>`).join('');
+    else h += '<div class="sec">Zmiana</div>' + Object.keys(S.raw.shifts).filter(c => !c.includes('@')).map(c => `<button class="cs" data-c="${c}" style="margin:2px;${st.code === c ? 'outline:3px solid var(--accent)' : ''}">${chip(c)} ${esc(shiftOn(c, d).time)}</button>`).join('');
+    const n = st.counts || {all: '…', free: '…'};
+    h += '<div class="sec">Komu wysłać prośbę «🚨 Pilnie potrzebna osoba»</div>' +
+      `<button class="btn pri" data-scope="all">📣 Wszyscy: wolni i z drugiej zmiany (${n.all}${n.other != null && n.other !== '…' ? `: wolni ${n.all - n.other}, na drugiej zmianie ${n.other}` : ''})</button>` +
+      (st.code !== 'R3' ? '<div style="font-size:12px;color:var(--muted);margin:-2px 0 6px">Kto ma już drugą zmianę tego dnia, dostanie pytanie, czy zostanie na cały dzień (R3).</div>' : '') +
+      `<button class="btn" data-scope="free">📣 Tylko wolni bez naruszenia 11 h odpoczynku (${n.free})</button>` +
+      `<label style="display:flex;gap:8px;align-items:center;margin:8px 0;font-size:13px"><input type="checkbox" id="callauto" ${st.auto ? 'checked' : ''}> ⚡ Automatycznie przyjmij pierwszą osobę, która powie «Mogę»</label>`;
+    if (e) h += `<button class="btn" data-scope="none">Tylko oznacz nieobecność (bez prośby)</button>`;
+    h += `<button class="btn" data-m="close">Anuluj</button>`;
+    openSheet(h, async ev => {
+      const cb = ev.target.closest('#callauto'); if (cb) { st.auto = cb.checked; return; }
+      const b = ev.target.closest('button'); if (!b) return;
+      if (b.dataset.r) { st.reason = b.dataset.r; draw(); return; }
+      if (b.dataset.c) { st.code = b.dataset.c; st.counts = null; draw(); load(); return; }
+      if (b.dataset.scope) {
+        const j = await api('/api/call', {d, code: st.code, scope: b.dataset.scope, absent_uid: uid, reason: st.reason, auto: st.auto});
+        if (j && !j.error) toast(b.dataset.scope === 'none' ? 'Zapisano nieobecność.' : 'Wysłano prośbę. Odpowiedzi przyjdą w czacie z botem.');
+        return;
+      }
+      closeSheet();
+    });
+  };
+  const load = async () => {
+    try {
+      const r = await fetch('/api/call/preview', {method: 'POST', headers: {...authHeaders(), 'X-Pool': '1', 'Content-Type': 'application/json'},
+        body: JSON.stringify({d, code: st.code, absent_uid: uid})});
+      st.counts = await r.json(); draw();
+    } catch (e) {}
+  };
+  draw(); load();
+}
+
+function callsBlock() {
+  const cs = S.raw.calls || [], ab = S.raw.absences || [];
+  if (!cs.length && !ab.length) return '';
+  let h = '<div class="sec" style="margin-top:6px">🚨 Nieobecności i zastępstwa</div>';
+  cs.slice().reverse().forEach(c => {
+    h += `<div class="row" style="font-size:13px">${c.status === 'filled' ? '🔁' : c.status === 'expired' ? '⌛' : '⏳'} ${dlabel(c.d)} ${chip(c.code)}` +
+      `${c.absent ? ' za ' + esc(short(c.absent)) : ''}: ` +
+      (c.status === 'filled' ? `<b>${esc(short(c.filled_by))}</b>` : c.status === 'expired' ? 'zmiana minęła, nikt nie przyszedł na zastępstwo' : `wysłano ${c.asked}, «Mogę»: ${c.yes.length ? esc(c.yes.map(short).join(', ')) : '—'}, «Nie»: ${c.no}`) + '</div>';
+  });
+  ab.filter(a => !cs.some(c => c.d === a.d && c.absent === a.name)).forEach(a => {
+    h += `<div class="row" style="font-size:13px">🚫 ${dlabel(a.d)} ${esc(short(a.name))} (${esc(a.reason || 'nieobecność')})</div>`;
+  });
+  return h;
+}
+
+async function doMove(uid, from, to) {
+  const e = emp(uid);
+  if (to === from) { S.move = null; render(); return; }
+  if (e.sched[to]) { toast('Tego dnia ta osoba już pracuje.'); return; }
+  if (String(e.sched[from]).includes('@')) { S.move = null; api('/api/move', {uid, d: from, d2: to, code: e.sched[from]}); return; }
+  const av = e.avail[to] || [];
+  if (!av.length) {
+    if (!K() && !await ask('Tego dnia nie ma w dyspozycji. Przenieść mimo to?')) return;
+    S.move = null; api('/api/move', {uid, d: from, d2: to}); return;
+  }
+  if (av.length === 1) {
+    if (!await okFull(to, av[0])) return;
+    S.move = null; api('/api/move', {uid, d: from, d2: to, code: av[0]}); return;
+  }
+  const day = dayOf(to);
+  let h = `<div class="h">${esc(short(e.name))}: z ${dlabel(from)} na ${dlabel(to)}</div><div class="c">${covNote(day)}</div><div class="sec">Która zmiana?</div>`;
+  fillFirst(day, av).forEach(c => {
+    const s = S.data.shifts[c];
+    h += `<button class="btn" data-code="${c}">${chip(c)}${esc(s.name)} ${esc(shiftOn(c, to).time)}${fills(day, c) ? ' <span class="tag">uzupełni brak</span>' : ''}</button>`;
+  });
+  h += `<button class="btn" data-m="close">Anuluj</button>`;
+  openSheet(h, async ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.code) {
+      if (!await okFull(to, b.dataset.code)) return;
+      S.move = null; api('/api/move', {uid, d: from, d2: to, code: b.dataset.code});
+    }
+    else closeSheet();
+  });
+}
+
+function pickDay(uid, d) {
+  if (V()) { viewerDay(d); return; }
+  if (H()) return;
+  if (dayOf(d).closed && !S.move) { daySheet(d); return; }
+  if (emp(uid) && emp(uid).unreg) { toast('Ta osoba nie jest jeszcze zarejestrowana. Jej zmiany można zmienić po rejestracji.'); return; }
+  if (S.move) {
+    if (S.move.uid !== uid) { toast('Przenieść można tylko zmianę tej samej osoby.'); return; }
+    doMove(uid, S.move.d, d); return;
+  }
+  empSheet(uid, d);
+}
+
+/* ---------- zdarzenia ---------- */
+$('main').addEventListener('click', ev => {
+  if (ev.target.closest('.autobtn')) { autoSheet(); return; }
+  if (ev.target.closest('.pubbtn')) { pubSheet(); return; }
+  if (ev.target.closest('.colclose')) {
+    ask('Zamknąć zbieranie? Kto nie przysłał, dostanie 🤖 «dowolne dni», a bot ułoży szkic grafiku.').then(ok => {
+      if (ok) api('/api/collect/close', {}).then(j => { if (j && !j.error) toast('Zbieranie zamknięte, szkic gotowy.'); });
+    });
+    return;
+  }
+  if (ev.target.closest('.avlist')) { availListSheet(0); return; }
+  if (ev.target.closest('.vacnew')) { vacSheet(); return; }
+  const vx = ev.target.closest('.vaccancel');
+  if (vx) { askYes('Wycofać ten wniosek o urlop?').then(ok => { if (ok) api('/api/vacation/cancel', {id: +vx.dataset.id}).then(j => { if (j && !j.error) toast('Wniosek wycofany.'); }); }); return; }
+  const vd = ev.target.closest('.vacdec');
+  if (vd) {
+    const ok = !!vd.dataset.ok;
+    askYes(ok ? 'Zatwierdzić urlop? Zmiany tej osoby w tych dniach zostaną zdjęte z grafiku.' : 'Odrzucić wniosek o urlop?').then(y => {
+      if (y) api('/api/vacation/decide', {id: +vd.dataset.id, ok}).then(j => { if (j && !j.error) toast(ok ? '✅ Urlop zatwierdzony, pracownik dostał wiadomość.' : '❌ Wniosek odrzucony.'); });
+    });
+    return;
+  }
+  const vc = ev.target.closest('.vcall');
+  if (vc) {
+    api('/api/callanswer', {cid: +vc.dataset.cid, yes: !!vc.dataset.yes}).then(j => { if (j && !j.error) toast('Dziękujemy, kierownik dostał odpowiedź.'); });
+    return;
+  }
+  const oa = ev.target.closest('.overapply');
+  if (oa) { api('/api/over/apply', {uid: oa.dataset.uid, d: +oa.dataset.d, action: JSON.parse(decodeURIComponent(oa.dataset.act))}); return; }
+  if (ev.target.closest('.overall')) {
+    api('/api/over/all', {}).then(j => { if (j && !j.error) toast('Gotowe: na każdej zmianie najwyżej ' + S.raw.max_per_shift + ' osoby.'); });
+    return;
+  }
+  if (ev.target.closest('.impsend')) {
+    ask('Wysłać każdemu pracownikowi jego zmiany na ten miesiąc?').then(ok => { if (ok) api('/api/import/send', {ym: S.raw.month.ym}).then(j => { if (j && !j.error) toast('Wysłane.'); }); });
+    return;
+  }
+  const xe = ev.target.closest('.xedit'); if (xe) { empEditSheet(xe.dataset.uid); return; }
+  const xs = ev.target.closest('.xsent'); if (xs) { xSentSheet(xs.dataset.uid); return; }
+  const xu = ev.target.closest('.xundo'); if (xu) { api('/api/overtime/undo', {uid: xu.dataset.uid}); return; }
+  const xt = ev.target.closest('.xstart'); if (xt) { xStartSheet(xt.dataset.uid); return; }
+  const kl = ev.target.closest('.klevel'); if (kl) { api('/api/kadry/level', {uid: kl.dataset.uid}); return; }
+  if (ev.target.closest('.emadd')) { addSheet(); return; }
+  const xb = ev.target.closest('.exback'); if (xb) { api('/api/emp/restore', {uid: xb.dataset.uid}); return; }
+  const xh = ev.target.closest('.exunhide'); if (xh) { api('/api/history/hide', {key: xh.dataset.key, hide: false}); return; }
+  const xd = ev.target.closest('.exdrop');
+  if (xd) { ask('Usunąć zmiany tej osoby po jej odejściu? Te dni trzeba będzie obsadzić.').then(ok => { if (ok) api('/api/emp/exit', {uid: xd.dataset.uid, date: xd.dataset.date, drop: true}); }); return; }
+  if (ev.target.closest('.kstaff')) { staffSheet(); return; }
+  if (ev.target.closest('.kgen')) {
+    ask('Wrócić do wersji zaraz po ostatnim «Ułóż»? Późniejsze ręczne zmiany znikną (można je przywrócić przyciskiem ↩️ Cofnij).' + (S.raw.month.published && uKind() === 'emp' ? ' Grafik jest już u pracowników: dostaną wiadomości o zmianach.' : ''))
+      .then(ok => { if (ok) api('/api/undo/gen', {kind: uKind()}).then(j => { if (j && !j.error) toast('Przywrócono wersję wygenerowaną.'); }); });
+    return;
+  }
+  if (ev.target.closest('.knorm')) { normSheet(); return; }
+  if (ev.target.closest('.kclosed')) { closedSheet(S.raw.month.ym); return; }
+  const hl = ev.target.closest('.hlink');
+  if (hl) { linkSheet(hl.dataset.uid); return; }
+  const hu = ev.target.closest('.hunl');
+  if (hu) { unlinkedSheet(hu.dataset.key); return; }
+  const hm = ev.target.closest('.hmonth');
+  if (hm) { loadHistory(hm.dataset.ym); return; }
+  const hk = ev.target.closest('.hkind');
+  if (hk) { S.histKind = hk.dataset.k; S.data = histData(); render(); return; }
+  if (ev.target.closest('.hexcel')) {
+    api('/api/history/excel', {ym: S.hist.ym}).then(j => { if (j && !j.error) toast('Wysłałem Excel do Telegramu.'); });
+    return;
+  }
+  if (ev.target.closest('.htpl')) {
+    api('/api/history/template', {}).then(j => { if (j && !j.error) toast('Wysłałem wzór do Telegramu.'); });
+    return;
+  }
+  const kb = ev.target.closest('.kbuild');
+  if (kb) { api('/api/kadry/build', kb.dataset.force ? {force: true} : {}); return; }
+  const r2 = ev.target.closest('.pr2');
+  if (r2) { api('/api/kadry/prevr2', {uid: r2.dataset.uid, on: r2.dataset.on !== '1'}); return; }
+  if (ev.target.closest('.kexp')) {
+    api('/api/kadry/export', {}).then(j => { if (j && !j.error) toast('Wysłałem Excel «Grafik dla kadr» do Telegramu.'); });
+    return;
+  }
+  const ps = ev.target.closest('.psun');
+  if (ps) { api('/api/kadry/prevsun', {uid: ps.dataset.uid, date: ps.dataset.date, worked: ps.dataset.on !== '1'}); return; }
+  const ask = ev.target.closest('.askbtn');
+  if (ask) { askSheet(ask.dataset.ask); return; }
+  const chip = ev.target.closest('.echip');
+  if (chip) { S.sel = chip.dataset.uid || null; S.move = null; render(); return; }
+  const card = ev.target.closest('.dcard');
+  if (card && S.sel) { pickDay(S.sel, +card.dataset.d); return; }
+  const dc = ev.target.closest('.dc');
+  if (dc) { const d = +dc.dataset.d; if (S.sel) pickDay(S.sel, d); else daySheet(d); return; }
+  const dh = ev.target.closest('[data-dayd]');
+  if (dh) { daySheet(+dh.dataset.dayd); return; }
+  const th = ev.target.closest('tbody th.name');
+  if (th) { const uid = th.parentElement.dataset.uid; S.sel = S.sel === uid ? null : uid; S.move = null; render(); return; }
+  const td = ev.target.closest('td.cell');
+  if (td) {
+    const uid = td.parentElement.dataset.uid;
+    if (!S.move && S.sel !== uid) { S.sel = uid; render(); }
+    pickDay(uid, +td.dataset.d);
+  }
+});
+
+let drag = null;
+$('main').addEventListener('dragstart', ev => {
+  const chip = ev.target.closest('td .chip'); if (!chip) return;
+  const td = chip.parentElement, tr = td.parentElement, e = emp(tr.dataset.uid);
+  drag = {uid: e.uid, d: +td.dataset.d}; S.dragging = true;
+  ev.dataTransfer.setData('text/plain', 'x'); ev.dataTransfer.effectAllowed = 'move';
+  tr.querySelectorAll('td.cell').forEach(c => { const d = +c.dataset.d; if (!e.sched[d] && (e.avail[d] || []).length) c.classList.add('target'); });
+});
+$('main').addEventListener('dragover', ev => {
+  const td = ev.target.closest('td.cell');
+  if (drag && td && td.parentElement.dataset.uid === drag.uid && !td.querySelector('.chip')) ev.preventDefault();
+});
+$('main').addEventListener('drop', ev => {
+  const td = ev.target.closest('td.cell'); if (!drag || !td) return;
+  ev.preventDefault();
+  const x = drag; drag = null; S.dragging = false;
+  doMove(x.uid, x.d, +td.dataset.d);
+});
+$('main').addEventListener('dragend', () => { if (drag) { drag = null; S.dragging = false; render(); } });
+
+$('shade').onclick = closeSheet;
+$('undo').onclick = () => doUndo(false);
+$('redo').onclick = () => doUndo(true);
+document.addEventListener('keydown', ev => {
+  if ((ev.ctrlKey || ev.metaKey) && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) {
+    const k = ev.key.toLowerCase();
+    if (k === 'z' && !ev.shiftKey) { ev.preventDefault(); doUndo(false); }
+    else if (k === 'y' || (k === 'z' && ev.shiftKey)) { ev.preventDefault(); doUndo(true); }
+  }
+});
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { closeSheet(); if (S.move) { S.move = null; render(); } } });
+$('bcancel').onclick = () => { S.move = null; render(); };
+$('view').onclick = () => { S.view = S.view === 'cal' ? 'table' : 'cal'; S.viewChosen = true; render(); };
+
+// Pełny ekran (Telegram 8.0+) albo otwarcie w zwykłej przeglądarce.
+const canFull = !!(tg && INIT && tg.isVersionAtLeast && tg.isVersionAtLeast('8.0') && tg.requestFullscreen);
+if (canFull) $('fs').style.display = '';
+if (tg && INIT) $('ext').style.display = '';
+const fsLabel = () => { $('fs').textContent = tg.isFullscreen ? '⤡ Zwiń' : '⛶ Pełny ekran'; };
+$('fs').onclick = () => { if (tg.isFullscreen) tg.exitFullscreen(); else tg.requestFullscreen(); };
+if (canFull) {
+  tg.onEvent('fullscreenChanged', () => { fsLabel(); onResize(); });
+  tg.onEvent('fullscreenFailed', () => { if (!autoFull) toast('Ten Telegram nie pozwala na pełny ekran. Użyj «🖥 W przeglądarce».'); autoFull = false; });
+}
+// «Grafik» od razu otwiera się na cały ekran; «⤡ Zwiń» wraca do zwykłego okna.
+let autoFull = false;
+if (canFull && !tg.isFullscreen) { autoFull = true; try { tg.requestFullscreen(); } catch (e) { autoFull = false; } setTimeout(() => { autoFull = false; }, 3000); }
+$('ext').onclick = async () => {
+  try {
+    const r = await fetch('/api/token', {method: 'POST', headers: {...authHeaders(), 'X-Pool': '1', 'Content-Type': 'application/json'}, body: '{}'});
+    const j = await r.json();
+    if (!j.token) { toast(j.error || 'Nie udało się.'); return; }
+    tg.openLink(location.origin + location.pathname + '#t=' + j.token);
+  } catch (e) { toast('Brak połączenia z botem.'); }
+};
+function onResize() {
+  if (S.viewChosen) return;
+  const v = innerWidth < 760 ? 'cal' : 'table';
+  if (v !== S.view) { S.view = v; if (S.data) render(); }
+}
+addEventListener('resize', onResize);
+$('build').onclick = async () => {
+  if (K()) {
+    if (!S.data.month.built || await ask('Ułożyć grafik dla kadr od nowa z obecnego szkicu? Ręczne zmiany w grafiku dla kadr przepadną.')) api('/api/kadry/build', {});
+    return;
+  }
+  const msg = S.data.month.built ? 'Ułożyć grafik od nowa? Ręczne zmiany przepadną.' : 'Ułożyć szkic grafiku z dyspozycji?';
+  if (await ask(msg)) api('/api/build', {});
+};
+$('mode').onclick = () => {
+  S.mode = K() ? 'disp' : 'kadry'; S.move = null; S.sel = null;
+  if (S.raw) { S.data = derive(S.raw); render(); }
+};
+$('launch').onclick = () => {
+  api('/api/launch/ask', {}).then(j => { if (j && !j.error) toast('Potwierdź uruchomienie w czacie z botem («✅ Tak, uruchom»).'); });
+};
+$('asemp').onclick = () => {
+  if (S.previewUid) { S.previewUid = null; S.sel = null; api('/api/state'); return; }
+  if (S.raw && S.raw.emps) asEmpSheet();
+};
+$('upd').onclick = async () => {
+  const up = S.raw && S.raw.update;
+  if (!up) return;
+  if (!up.owner) { toast('Aktualizację może zainstalować kierownik lub właściciel bota.'); return; }
+  if (!await ask(`Nowa wersja bota ${up.version}.\n\n${up.notes || ''}\n\nZainstalować teraz? Bot uruchomi się ponownie (ok. 30 s), dane zostają.`)) return;
+  const j = await api('/api/update', {});
+  if (j && j.ok) {
+    $('upd').hidden = true;
+    $('main').innerHTML = '<p class="empty">⏳ Instaluję aktualizację. Za ok. 30 s bot napisze w Telegramie, czy wszystko działa. Potem zamknij «Grafik» i otwórz go ponownie.</p>';
+  }
+};
+$('help').onclick = () => {
+  api('/api/ticket/start', {}).then(j => {
+    if (j && !j.error) toast('Opisz problem w czacie z botem: bot już czeka na Twoją wiadomość (możesz dodać zrzut ekranu).');
+  });
+};
+$('hist').onclick = () => {
+  S.move = null; S.sel = null;
+  if (H()) { S.mode = 'disp'; S.data = derive(S.raw); render(); return; }
+  S.mode = 'hist';
+  const list = S.raw.history || [];
+  if (list.length && !S.hist) loadHistory(list[0].ym); else { S.data = histData(); render(); }
+};
+setInterval(() => {
+  if (!S.move && !S.dragging && !$('sheet').classList.contains('on') && document.visibilityState === 'visible') api('/api/state');
+}, 20000);
+api('/api/state');
+</script>
+</body></html>
