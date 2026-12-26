@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798301612,
- "generated_at_iso": "2026-12-26 16:13 UTC",
+ "generated_at": 1798303421,
+ "generated_at_iso": "2026-12-26 16:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.62,
    "vs_sma200h_pct": 2.13,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 0.32
   },
   "QQQ": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.13,
    "ret_24h_pct": 1.99,
    "ret_7d_pct": 1.95,
-   "rsi14_1h": 63.4,
+   "rsi14_1h": 63.2,
    "atr1h_pct": 0.49,
    "vs_sma50h_pct": 3.66,
    "vs_sma200h_pct": 5.85,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 3.5,
    "vs_sma200h_pct": 13.07,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 1.19
   },
   "TSLA": {
@@ -248,6 +248,9 @@
   }
  },
  "news": [
+  "5 things you probably didn't know about Nvidia CEO Jensen Huang",
+  "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+  "Meet President Donald Trump's 3 Largest Stock Holdings",
   "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
   "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
   "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
@@ -259,15 +262,14 @@
   "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
   "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”",
   "Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most?",
-  "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
+  "Could $10,000 in Joby Aviation Stock Become $1 Million or More?",
   "Billionaire Stanley Druckenmiller Says He’s Just Trying “to Not Lose Money.” Yet 29% of His Portfolio Sits in 1 Growth Stock.",
   "Wipro’s AI Metrics: Distinguishing Activity from Outcome",
-  "Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.",
-  "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
   "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
   "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s",
-  "Who Should Control Access to AI? Nadim Kobeissi Says Not the AI Labs",
   "4 Forever Stocks to Buy Right Now for 2027",
+  "Analysts See 69% Upside for Coinbase Stock by 2027",
+  "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
   "Costco's $489 million windfall is showing up in shopping carts",
   "AI Can “Transfer Your Account to the Cheapest Safe Provider,” per Naval Ravikant. That’s a Warning for JPMorgan",
   "Netflix Has Fallen Behind Spotify. Is It Time to Switch Sides?",
@@ -275,9 +277,7 @@
   "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
   "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
   "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
-  "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It?",
-  "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
-  "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom"
+  "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It?"
  ],
  "portfolio": {
   "cash": 1018.23,
