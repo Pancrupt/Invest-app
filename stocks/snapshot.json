@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798274670,
- "generated_at_iso": "2026-12-26 08:44 UTC",
+ "generated_at": 1798278147,
+ "generated_at_iso": "2026-12-26 09:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.62,
    "vs_sma200h_pct": 2.13,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 0.32
   },
   "QQQ": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.13,
    "ret_24h_pct": 1.99,
    "ret_7d_pct": 1.95,
-   "rsi14_1h": 63.4,
+   "rsi14_1h": 63.2,
    "atr1h_pct": 0.49,
    "vs_sma50h_pct": 3.66,
    "vs_sma200h_pct": 5.85,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 3.5,
    "vs_sma200h_pct": 13.07,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 1.19
   },
   "TSLA": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+  "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+  "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+  "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
   "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
   "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
   "What Does Meta Platforms (META) Dutch Smart Glasses Ban Mean For AI?",
   "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
   "Apple shoppers face a surprising deadline after Christmas",
   "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-  "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-  "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
   "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
   "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
   "Lucid sends Elon Musk a 35,000-car message",
-  "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
-  "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+  "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
   "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
+  "Chips Are “Forecast to Have Somewhere Around 80% Growth” Next Year, Says CIO. Micron Can’t Be the One That Misses",
+  "A $9.4 Billion Fund Has 18% of Its Stock Portfolio in Berkshire Hathaway, Which Is Up 18% Since Sept. 30",
   "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-  "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
-  "Spotify and YouTube have a Jan. 1 problem",
+  "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
   "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
   "If I Were in My 20s, I'd Build a Portfolio Around These 3 Growth Stocks",
   "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
   "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
-  "What Eli Lilly (LLY) Bulls Got Right",
   "Michael Burry is buying a chip supplier to Google",
-  "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
-  "Coinbase confirms exploit",
-  "Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple",
   "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
   "The 3 Best Stocks to Buy Before the New Year",
   "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: ‘Would Save Americans $100 Billion a Year’",
-  "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money"
+  "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
+  "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+  "Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas"
  ],
  "portfolio": {
   "cash": 914.33,
@@ -291,7 +291,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 66.0
+    "held_h": 66.9
    }
   ],
   "max_positions": 3,
