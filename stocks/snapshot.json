@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798245882,
- "generated_at_iso": "2026-12-26 00:44 UTC",
+ "generated_at": 1798253587,
+ "generated_at_iso": "2026-12-26 02:53 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,15 +248,16 @@
   }
  },
  "news": [
+  "Apple shoppers face a surprising deadline after Christmas",
+  "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+  "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
   "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
   "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
   "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
   "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
-  "1 Bold Prediction for GE Vernova in 2027",
   "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
   "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-  "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
-  "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+  "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
   "Spotify and YouTube have a Jan. 1 problem",
   "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
   "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
@@ -267,11 +268,11 @@
   "Michael Burry is buying a chip supplier to Google",
   "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
   "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
-  "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
-  "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
   "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
   "The 3 Best Stocks to Buy Before the New Year",
   "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+  "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: ‘Would Save Americans $100 Billion a Year’",
+  "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
   "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
   "Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas",
   "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
@@ -289,7 +290,7 @@
     "weight_pct": 10.2,
     "stop": 62.435520000000004,
     "tp": 66.3936,
-    "held_h": 58.0
+    "held_h": 60.1
    }
   ],
   "max_positions": 3,
