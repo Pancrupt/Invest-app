@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-22b",
-  "notes": "Można zamknąć tylko rano albo tylko popołudnie i ustawić, od której zaczyna się zmiana (np. 14:30), także dla kilku dni naraz: «Grafik» → kliknij dzień → «🕝 Pół dnia / inna godzina rozpoczęcia». Jeśli grafik jest już wysłany, bot sam napisze do osób, których to dotyczy. Zawiera wszystkie wcześniejsze zmiany.",
-  "zip": "aktualizacja-20261222b.zip",
-  "sha256": "b5164321e1df8706fca7dd136003a54f6cf1beccf6f3dc6924b10d1e85958c91"
+  "version": "2026-12-26",
+  "notes": "Zmiana z późniejszym początkiem (np. od 14:30) liczy się do godzin jak cała: 8 h. Można zamknąć tylko rano albo tylko popołudnie i ustawić, od której zaczyna się zmiana, także dla kilku dni naraz: «Grafik» → kliknij dzień → «🕝 Pół dnia / inna godzina rozpoczęcia». Jeśli grafik jest już wysłany, bot sam napisze do osób, których to dotyczy. Zawiera wszystkie wcześniejsze zmiany.",
+  "zip": "aktualizacja-20261226.zip",
+  "sha256": "9861fc2e0b595d228a2e9490a23f099b6c55ba910ccf15639aad79fea6b98daf"
 }
