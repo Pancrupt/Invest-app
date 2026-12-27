@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798346682,
- "generated_at_iso": "2026-12-27 04:44 UTC",
+ "generated_at": 1798354801,
+ "generated_at_iso": "2026-12-27 07:00 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.62,
    "vs_sma200h_pct": 2.13,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 0.32
   },
   "QQQ": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.13,
    "ret_24h_pct": 1.99,
    "ret_7d_pct": 1.95,
-   "rsi14_1h": 63.2,
+   "rsi14_1h": 63.4,
    "atr1h_pct": 0.49,
    "vs_sma50h_pct": 3.66,
    "vs_sma200h_pct": 5.85,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 3.5,
    "vs_sma200h_pct": 13.07,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 1.19
   },
   "TSLA": {
@@ -248,6 +248,9 @@
   }
  },
  "news": [
+  "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+  "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+  "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
   "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
   "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
   "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
@@ -255,19 +258,16 @@
   "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Shouldn’t Ignore Either",
   "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
   "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
-  "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
-  "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock",
-  "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-  "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+  "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
   "After Its Big IPO, Is SpaceX Set Up for a Big 2027?",
   "SoftBank's $500B Ohio plan has a money problem",
   "America Got Left Behind on EV Tech",
   "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
-  "Billionaire Nelson Peltz’s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
   "Taiwan's Taiex forecast to reach 50,000 points in 2027",
+  "Mark Cuban Rejected an 18-Year-Old Jake Paul Who Vowed to Frame the Email and Mocked the ‘Shark Tank’ Star’s Own App as ‘Trying to Be Snapchat’",
   "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
-  "If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio",
   "Netflix subscribers face a surprising $216 question",
+  "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says",
   "Coinbase Hit by Christmas Day Exploit, Onchain Analysts Estimate Up to $86 Million Taken",
   "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
   "Coinbase hit by Christmas Day hack via deposit bug",
