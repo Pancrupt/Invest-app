@@ -1,25 +1,23 @@
 {
- "ts": 1798375379,
+ "ts": 1798375500,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "BTC: вышел срок удержания (-0.39%)"
-     ],
-     "ts": 1798375379,
-     "equity": 1002.69,
-     "bench_hold": 849.16,
-     "basket_hold": 917.14
+     "log": [],
+     "ts": 1798375500,
+     "equity": 1002.72,
+     "bench_hold": 849.34,
+     "basket_hold": 917.56
     },
     "rules": {
      "log": [],
-     "ts": 1798375379,
+     "ts": 1798375500,
      "equity": 933.79,
-     "bench_hold": 849.16,
-     "basket_hold": 917.14
+     "bench_hold": 849.34,
+     "basket_hold": 917.56
     }
    }
   },
@@ -28,15 +26,17 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798375379,
+     "log": [
+      "рынок закрыт, заявка ИИ ждёт открытия"
+     ],
+     "ts": 1798375500,
      "equity": 1018.23,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
      "log": [],
-     "ts": 1798375379,
+     "ts": 1798375500,
      "equity": 1027.87,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02

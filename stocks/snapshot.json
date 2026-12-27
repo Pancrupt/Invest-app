@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798375379,
- "generated_at_iso": "2026-12-27 12:42 UTC",
+ "generated_at": 1798375500,
+ "generated_at_iso": "2026-12-27 12:45 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.62,
    "vs_sma200h_pct": 2.13,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 0.32
   },
   "QQQ": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.13,
    "ret_24h_pct": 1.99,
    "ret_7d_pct": 1.95,
-   "rsi14_1h": 63.2,
+   "rsi14_1h": 63.4,
    "atr1h_pct": 0.49,
    "vs_sma50h_pct": 3.66,
    "vs_sma200h_pct": 5.85,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 3.5,
    "vs_sma200h_pct": 13.07,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 1.19
   },
   "TSLA": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
   "Should You Buy Nvidia Stock Right Now?",
   "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
   "Meta’s Muse Hits 9.2 Million Daily Users, More Than Triple October’s, Citi Says. That’s Great News for Meta’s Ad Machine",
@@ -259,13 +260,12 @@
   "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
   "Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk’s Tunnels Winning",
   "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
-  "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
   "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
+  "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
   "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
   "“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
   "The Ultimate Dividend Growth Stock for Investors in Their 30s",
   "Why Nebius Stock Is Likely to Struggle in 2027",
-  "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
   "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
   "CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards",
   "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit",
