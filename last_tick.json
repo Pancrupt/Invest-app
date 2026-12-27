@@ -1,23 +1,25 @@
 {
- "ts": 1798332185,
+ "ts": 1798332321,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798332185,
-     "equity": 1001.23,
-     "bench_hold": 840.92,
-     "basket_hold": 908.76
+     "log": [
+      "ETH: вышел срок удержания (+1.00%)"
+     ],
+     "ts": 1798332321,
+     "equity": 1001.09,
+     "bench_hold": 841.04,
+     "basket_hold": 909.25
     },
     "rules": {
      "log": [],
-     "ts": 1798332185,
+     "ts": 1798332321,
      "equity": 933.79,
-     "bench_hold": 840.92,
-     "basket_hold": 908.76
+     "bench_hold": 841.04,
+     "basket_hold": 909.25
     }
    }
   },
@@ -27,14 +29,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798332185,
+     "ts": 1798332321,
      "equity": 1018.23,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
     },
     "rules": {
      "log": [],
-     "ts": 1798332185,
+     "ts": 1798332321,
      "equity": 1027.87,
      "bench_hold": 1027.05,
      "basket_hold": 1054.02
