@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798433101,
- "generated_at_iso": "2026-12-28 04:45 UTC",
+ "generated_at": 1798437435,
+ "generated_at_iso": "2026-12-28 05:57 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.62,
    "vs_sma200h_pct": 2.13,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 0.32
   },
   "QQQ": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.13,
    "ret_24h_pct": 1.99,
    "ret_7d_pct": 1.95,
-   "rsi14_1h": 63.4,
+   "rsi14_1h": 63.2,
    "atr1h_pct": 0.49,
    "vs_sma50h_pct": 3.66,
    "vs_sma200h_pct": 5.85,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 3.5,
    "vs_sma200h_pct": 13.07,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 1.19
   },
   "TSLA": {
@@ -248,7 +248,11 @@
   }
  },
  "news": [
+  "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+  "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+  "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
   "Singapore charges Megaspeed with financial crimes",
+  "Megaspeed Has Until February on Criminal Charges",
   "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
   "Singapore charges Megaspeed over alleged handling of criminal proceeds",
   "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It ‘This Decade’s iPhone’ – Musk Says ‘Believe The Exponential’",
@@ -257,16 +261,11 @@
   "Asian stocks sink as Trump to allow US chip bill to become law",
   "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
   "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
-  "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
-  "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
-  "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
   "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
   "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
   "Cathie Wood trims top bet after $1.1 billion Musk surge",
   "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
   "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
-  "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
-  "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
   "What Does Eli Lilly (LLY) See In Its $18 Billion Genetic Medicine Bet?",
   "Waymo Raised Money “Basically at Uber’s Valuation.” That Makes Uber Look Cheap",
   "COST Stock Investors — And Costco Shoppers — Get a Surprise From Tariff Refunds",
@@ -276,8 +275,9 @@
   "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
   "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
   "It arrived months ago, it's easy to forget, and the warehouse club won't bend on the date.",
+  "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
   "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-  "Bank of America Is Down 15% in 2026. Its CEO Just Added $200 Million a Quarter to Cyber Costs"
+  "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules"
  ],
  "portfolio": {
   "cash": 1018.23,
