@@ -1,5 +1,5 @@
 {
- "ts": 1798490591,
+ "ts": 1798490682,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798490591,
+     "ts": 1798490682,
      "equity": 999.62,
-     "bench_hold": 828.2,
-     "basket_hold": 879.73
+     "bench_hold": 828.44,
+     "basket_hold": 879.46
     },
     "rules": {
      "log": [],
-     "ts": 1798490591,
+     "ts": 1798490682,
      "equity": 933.79,
-     "bench_hold": 828.2,
-     "basket_hold": 879.73
+     "bench_hold": 828.44,
+     "basket_hold": 879.46
     }
    }
   },
@@ -27,19 +27,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798490591,
-     "equity": 1019.13,
-     "bench_hold": 1026.23,
-     "basket_hold": 1052.7
+     "ts": 1798490682,
+     "equity": 1019.07,
+     "bench_hold": 1026.24,
+     "basket_hold": 1052.72
     },
     "rules": {
-     "log": [
-      "купил QQQ на $308"
-     ],
-     "ts": 1798490591,
-     "equity": 1027.41,
-     "bench_hold": 1026.23,
-     "basket_hold": 1052.7
+     "log": [],
+     "ts": 1798490682,
+     "equity": 1027.46,
+     "bench_hold": 1026.24,
+     "basket_hold": 1052.72
     }
    }
   }
