@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798414840,
- "generated_at_iso": "2026-12-27 23:40 UTC",
+ "generated_at": 1798418588,
+ "generated_at_iso": "2026-12-28 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.29,
    "vs_sma50h_pct": 2.62,
    "vs_sma200h_pct": 2.13,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 0.32
   },
   "QQQ": {
@@ -71,7 +71,7 @@
    "ret_1h_pct": 0.13,
    "ret_24h_pct": 1.99,
    "ret_7d_pct": 1.95,
-   "rsi14_1h": 63.4,
+   "rsi14_1h": 63.2,
    "atr1h_pct": 0.49,
    "vs_sma50h_pct": 3.66,
    "vs_sma200h_pct": 5.85,
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 3.5,
    "vs_sma200h_pct": 13.07,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 1.19
   },
   "TSLA": {
@@ -248,21 +248,21 @@
   }
  },
  "news": [
+  "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
+  "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+  "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
   "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
   "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
   "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
   "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
   "Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True",
-  "3 ETFs to Buy and Hold for the Next Decade, According to Vanguard Analysts",
-  "Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It",
-  "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today",
   "Elon Musk's one big wish has SpaceX stock investors watching",
   "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
   "Fantastic News for SpaceX Stock Investors",
   "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
   "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
   "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
-  "Is Procter & Gamble Stock a Buy Before 2027?",
+  "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
   "Rocket Lab Just Closed Its $8 Billion Iridium Deal. Here's What the Combined Company Earns -- and What I'd Pay for the Stock.",
   "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
   "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
