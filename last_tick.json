@@ -1,5 +1,5 @@
 {
- "ts": 1798461886,
+ "ts": 1798474537,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,39 +7,40 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798461886,
+     "ts": 1798474537,
      "equity": 999.62,
-     "bench_hold": 823.46,
-     "basket_hold": 879.32
+     "bench_hold": 825.93,
+     "basket_hold": 878.26
     },
     "rules": {
      "log": [],
-     "ts": 1798461886,
+     "ts": 1798474537,
      "equity": 933.79,
-     "bench_hold": 823.46,
-     "basket_hold": 879.32
+     "bench_hold": 825.93,
+     "basket_hold": 878.26
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
      "log": [
-      "рынок закрыт, заявка ИИ ждёт открытия"
+      "купил META на $122",
+      "купил AMZN на $102"
      ],
-     "ts": 1798461886,
-     "equity": 1018.23,
-     "bench_hold": 1027.05,
-     "basket_hold": 1054.02
+     "ts": 1798474537,
+     "equity": 1017.89,
+     "bench_hold": 1023.23,
+     "basket_hold": 1046.45
     },
     "rules": {
      "log": [],
-     "ts": 1798461886,
+     "ts": 1798474537,
      "equity": 1027.87,
-     "bench_hold": 1027.05,
-     "basket_hold": 1054.02
+     "bench_hold": 1023.23,
+     "basket_hold": 1046.45
     }
    }
   }
