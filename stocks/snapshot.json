@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798531502,
- "generated_at_iso": "2026-12-29 08:05 UTC",
+ "generated_at": 1798533785,
+ "generated_at_iso": "2026-12-29 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.25,
    "vs_sma50h_pct": 1.52,
    "vs_sma200h_pct": 2.16,
-   "volume_24h_vs_avg": 0.58,
+   "volume_24h_vs_avg": 0.57,
    "pct_below_7d_high": 0.37
   },
   "QQQ": {
@@ -99,12 +99,12 @@
    "atr1h_pct": 0.64,
    "vs_sma50h_pct": 1.11,
    "vs_sma200h_pct": 11.35,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 2.13
   },
   "TSLA": {
    "price": 385.829987,
-   "ret_1h_pct": 0.04,
+   "ret_1h_pct": 0.03,
    "ret_24h_pct": -0.95,
    "ret_7d_pct": 7.71,
    "rsi14_1h": 31.8,
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": 3.41,
    "vs_sma200h_pct": 17.31,
-   "volume_24h_vs_avg": 0.51,
+   "volume_24h_vs_avg": 0.52,
    "pct_below_7d_high": 0.12
   },
   "NFLX": {
@@ -200,11 +200,11 @@
   },
   "PLTR": {
    "price": 206.820007,
-   "ret_1h_pct": 0.0,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": 1.13,
    "ret_7d_pct": 41.61,
-   "rsi14_1h": 43.7,
-   "atr1h_pct": 0.76,
+   "rsi14_1h": 43.8,
+   "atr1h_pct": 0.77,
    "vs_sma50h_pct": 1.85,
    "vs_sma200h_pct": 15.4,
    "volume_24h_vs_avg": 0.6,
@@ -216,7 +216,7 @@
    "ret_24h_pct": 4.2,
    "ret_7d_pct": -8.12,
    "rsi14_1h": 50.4,
-   "atr1h_pct": 1.44,
+   "atr1h_pct": 1.43,
    "vs_sma50h_pct": 2.77,
    "vs_sma200h_pct": -3.64,
    "volume_24h_vs_avg": 0.64,
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
   "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
   "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
   "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
@@ -262,8 +263,8 @@
   "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
   "Jim Cramer calls major tech stock a 'buy, buy, buy'",
   "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-  "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
   "Trump’s Power To Move Wall Street Is Fading, Says Analyst — Flags Bigger Threats To Markets In 2027",
+  "Handwave closes 2026 with its palm payments platform live and Baltic pilots ahead",
   "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance",
   "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
   "Uber Will Buy “100%+ of Rivian’s 500k Car Capacity” if It Solves Autonomy, per Jason Calacanis. Time to Buy Rivian?",
@@ -271,12 +272,11 @@
   "Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds",
   "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
   "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
-  "Alcon to Present at 2027 Annual J.P. Morgan Healthcare Conference",
+  "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
   "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
   "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
   "SITM Stock's Dip Pays Only If The Cash Follows",
   "He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses",
-  "Trump Says He’ll Ditch Secret Service for Uber, CEO Dara Khosrowshahi Offers to Build 'Uber Secret Service'",
   "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?"
  ],
  "portfolio": {
@@ -291,7 +291,7 @@
     "weight_pct": 12.1,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 15.8
+    "held_h": 16.5
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 15.8
+    "held_h": 16.5
    }
   ],
   "max_positions": 3,
