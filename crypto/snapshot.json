@@ -1,34 +1,34 @@
 {
  "market": "crypto",
  "title": "Крипта",
- "generated_at": 1798562580,
- "generated_at_iso": "2026-12-29 16:43 UTC",
+ "generated_at": 1798562665,
+ "generated_at_iso": "2026-12-29 16:44 UTC",
  "session_open": true,
  "benchmark": "BTC",
  "features": {
   "BTC": {
-   "price": 48048.89,
-   "ret_1h_pct": -0.37,
-   "ret_24h_pct": -1.12,
-   "ret_7d_pct": 6.02,
-   "rsi14_1h": 31.8,
+   "price": 48077.48,
+   "ret_1h_pct": -0.31,
+   "ret_24h_pct": -1.06,
+   "ret_7d_pct": 6.08,
+   "rsi14_1h": 32.3,
    "atr1h_pct": 0.7,
-   "vs_sma50h_pct": -1.45,
-   "vs_sma200h_pct": -0.05,
+   "vs_sma50h_pct": -1.39,
+   "vs_sma200h_pct": 0.01,
    "volume_24h_vs_avg": 0.67,
-   "pct_below_7d_high": 5.48
+   "pct_below_7d_high": 5.42
   },
   "ETH": {
-   "price": 1539.76,
-   "ret_1h_pct": -0.22,
-   "ret_24h_pct": -0.42,
-   "ret_7d_pct": 4.86,
-   "rsi14_1h": 27.0,
+   "price": 1540.11,
+   "ret_1h_pct": -0.2,
+   "ret_24h_pct": -0.4,
+   "ret_7d_pct": 4.89,
+   "rsi14_1h": 27.1,
    "atr1h_pct": 0.81,
-   "vs_sma50h_pct": -1.3,
-   "vs_sma200h_pct": -0.34,
+   "vs_sma50h_pct": -1.28,
+   "vs_sma200h_pct": -0.32,
    "volume_24h_vs_avg": 0.74,
-   "pct_below_7d_high": 5.5
+   "pct_below_7d_high": 5.47
   },
   "SOL": {
    "price": 59.56,
@@ -43,40 +43,40 @@
    "pct_below_7d_high": 5.19
   },
   "XRP": {
-   "price": 0.7497,
-   "ret_1h_pct": 0.11,
-   "ret_24h_pct": -1.47,
-   "ret_7d_pct": 1.5,
-   "rsi14_1h": 27.5,
+   "price": 0.75,
+   "ret_1h_pct": 0.15,
+   "ret_24h_pct": -1.43,
+   "ret_7d_pct": 1.54,
+   "rsi14_1h": 28.1,
    "atr1h_pct": 0.76,
-   "vs_sma50h_pct": -2.89,
-   "vs_sma200h_pct": -4.1,
+   "vs_sma50h_pct": -2.86,
+   "vs_sma200h_pct": -4.06,
    "volume_24h_vs_avg": 0.82,
-   "pct_below_7d_high": 11.02
+   "pct_below_7d_high": 10.97
   },
   "ADA": {
-   "price": 0.12232,
-   "ret_1h_pct": -0.05,
-   "ret_24h_pct": -0.14,
-   "ret_7d_pct": -0.54,
-   "rsi14_1h": 38.3,
+   "price": 0.12241,
+   "ret_1h_pct": 0.02,
+   "ret_24h_pct": -0.07,
+   "ret_7d_pct": -0.47,
+   "rsi14_1h": 38.9,
    "atr1h_pct": 0.93,
-   "vs_sma50h_pct": -0.97,
-   "vs_sma200h_pct": -3.39,
+   "vs_sma50h_pct": -0.9,
+   "vs_sma200h_pct": -3.32,
    "volume_24h_vs_avg": 1.43,
-   "pct_below_7d_high": 9.85
+   "pct_below_7d_high": 9.77
   },
   "DOGE": {
-   "price": 0.04599,
-   "ret_1h_pct": -0.2,
-   "ret_24h_pct": -2.54,
-   "ret_7d_pct": -2.83,
-   "rsi14_1h": 26.3,
+   "price": 0.04601,
+   "ret_1h_pct": -0.15,
+   "ret_24h_pct": -2.5,
+   "ret_7d_pct": -2.79,
+   "rsi14_1h": 26.5,
    "atr1h_pct": 0.93,
-   "vs_sma50h_pct": -2.86,
-   "vs_sma200h_pct": -5.57,
+   "vs_sma50h_pct": -2.82,
+   "vs_sma200h_pct": -5.53,
    "volume_24h_vs_avg": 0.66,
-   "pct_below_7d_high": 14.22
+   "pct_below_7d_high": 14.17
   },
   "AVAX": {
    "price": 5.542,
@@ -91,16 +91,16 @@
    "pct_below_7d_high": 10.38
   },
   "LINK": {
-   "price": 7.488,
-   "ret_1h_pct": -0.15,
-   "ret_24h_pct": 0.21,
-   "ret_7d_pct": -0.77,
-   "rsi14_1h": 42.8,
+   "price": 7.485,
+   "ret_1h_pct": -0.19,
+   "ret_24h_pct": 0.17,
+   "ret_7d_pct": -0.81,
+   "rsi14_1h": 42.5,
    "atr1h_pct": 1.02,
-   "vs_sma50h_pct": -1.37,
-   "vs_sma200h_pct": -3.13,
+   "vs_sma50h_pct": -1.41,
+   "vs_sma200h_pct": -3.17,
    "volume_24h_vs_avg": 1.17,
-   "pct_below_7d_high": 8.29
+   "pct_below_7d_high": 8.34
   },
   "DOT": {
    "price": 0.5188,
@@ -115,40 +115,40 @@
    "pct_below_7d_high": 12.26
   },
   "LTC": {
-   "price": 39.971,
-   "ret_1h_pct": -0.09,
-   "ret_24h_pct": 0.69,
-   "ret_7d_pct": -4.16,
-   "rsi14_1h": 52.2,
+   "price": 39.984,
+   "ret_1h_pct": -0.06,
+   "ret_24h_pct": 0.72,
+   "ret_7d_pct": -4.12,
+   "rsi14_1h": 52.5,
    "atr1h_pct": 0.94,
-   "vs_sma50h_pct": -1.52,
-   "vs_sma200h_pct": -4.08,
+   "vs_sma50h_pct": -1.49,
+   "vs_sma200h_pct": -4.05,
    "volume_24h_vs_avg": 1.16,
-   "pct_below_7d_high": 9.22
+   "pct_below_7d_high": 9.18
   },
   "BCH": {
-   "price": 180.18,
-   "ret_1h_pct": -0.06,
-   "ret_24h_pct": -0.41,
-   "ret_7d_pct": 2.33,
-   "rsi14_1h": 16.1,
+   "price": 180.23,
+   "ret_1h_pct": -0.03,
+   "ret_24h_pct": -0.38,
+   "ret_7d_pct": 2.36,
+   "rsi14_1h": 16.2,
    "atr1h_pct": 0.88,
-   "vs_sma50h_pct": -1.76,
-   "vs_sma200h_pct": -1.45,
-   "volume_24h_vs_avg": 1.45,
-   "pct_below_7d_high": 6.43
+   "vs_sma50h_pct": -1.74,
+   "vs_sma200h_pct": -1.42,
+   "volume_24h_vs_avg": 1.46,
+   "pct_below_7d_high": 6.4
   },
   "UNI": {
-   "price": 4.6019,
-   "ret_1h_pct": -0.27,
-   "ret_24h_pct": 3.0,
-   "ret_7d_pct": 9.62,
-   "rsi14_1h": 43.2,
+   "price": 4.6033,
+   "ret_1h_pct": -0.24,
+   "ret_24h_pct": 3.03,
+   "ret_7d_pct": 9.65,
+   "rsi14_1h": 43.3,
    "atr1h_pct": 1.5,
-   "vs_sma50h_pct": 0.96,
-   "vs_sma200h_pct": 3.75,
+   "vs_sma50h_pct": 0.99,
+   "vs_sma200h_pct": 3.78,
    "volume_24h_vs_avg": 1.36,
-   "pct_below_7d_high": 5.39
+   "pct_below_7d_high": 5.36
   },
   "ATOM": {
    "price": 0.902,
@@ -163,28 +163,28 @@
    "pct_below_7d_high": 9.06
   },
   "NEAR": {
-   "price": 2.266,
-   "ret_1h_pct": 1.28,
-   "ret_24h_pct": 6.47,
-   "ret_7d_pct": 9.59,
-   "rsi14_1h": 62.6,
+   "price": 2.262,
+   "ret_1h_pct": 1.1,
+   "ret_24h_pct": 6.29,
+   "ret_7d_pct": 9.39,
+   "rsi14_1h": 61.8,
    "atr1h_pct": 1.4,
-   "vs_sma50h_pct": 3.83,
-   "vs_sma200h_pct": 2.95,
+   "vs_sma50h_pct": 3.65,
+   "vs_sma200h_pct": 2.77,
    "volume_24h_vs_avg": 1.29,
-   "pct_below_7d_high": 2.2
+   "pct_below_7d_high": 2.38
   },
   "AAVE": {
-   "price": 94.72,
-   "ret_1h_pct": -0.11,
-   "ret_24h_pct": 2.92,
-   "ret_7d_pct": 5.55,
-   "rsi14_1h": 32.3,
+   "price": 94.66,
+   "ret_1h_pct": -0.17,
+   "ret_24h_pct": 2.86,
+   "ret_7d_pct": 5.48,
+   "rsi14_1h": 32.0,
    "atr1h_pct": 1.31,
-   "vs_sma50h_pct": 0.53,
-   "vs_sma200h_pct": 1.34,
+   "vs_sma50h_pct": 0.47,
+   "vs_sma200h_pct": 1.28,
    "volume_24h_vs_avg": 0.87,
-   "pct_below_7d_high": 5.15
+   "pct_below_7d_high": 5.22
   }
  },
  "news": [
@@ -221,14 +221,14 @@
  ],
  "portfolio": {
   "cash": 917.37,
-  "equity": 995.49,
+  "equity": 995.51,
   "positions": [
    {
     "symbol": "UNI",
     "entry": 4.705151399999999,
-    "now": 4.6019,
-    "pnl_pct": -2.19,
-    "weight_pct": 7.8,
+    "now": 4.6033,
+    "pnl_pct": -2.16,
+    "weight_pct": 7.9,
     "stop": 4.538202,
     "tp": 4.961454,
     "held_h": 8.0
