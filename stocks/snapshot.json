@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798548200,
- "generated_at_iso": "2026-12-29 12:43 UTC",
+ "generated_at": 1798548289,
+ "generated_at_iso": "2026-12-29 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.25,
    "vs_sma50h_pct": 1.52,
    "vs_sma200h_pct": 2.16,
-   "volume_24h_vs_avg": 0.57,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 0.37
   },
   "QQQ": {
@@ -99,12 +99,12 @@
    "atr1h_pct": 0.64,
    "vs_sma50h_pct": 1.11,
    "vs_sma200h_pct": 11.35,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 2.13
   },
   "TSLA": {
    "price": 385.829987,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -0.95,
    "ret_7d_pct": 7.71,
    "rsi14_1h": 31.8,
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": 3.41,
    "vs_sma200h_pct": 17.31,
-   "volume_24h_vs_avg": 0.52,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 0.12
   },
   "NFLX": {
@@ -200,11 +200,11 @@
   },
   "PLTR": {
    "price": 206.820007,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 1.13,
    "ret_7d_pct": 41.61,
-   "rsi14_1h": 43.8,
-   "atr1h_pct": 0.77,
+   "rsi14_1h": 43.7,
+   "atr1h_pct": 0.76,
    "vs_sma50h_pct": 1.85,
    "vs_sma200h_pct": 15.4,
    "volume_24h_vs_avg": 0.6,
@@ -216,7 +216,7 @@
    "ret_24h_pct": 4.2,
    "ret_7d_pct": -8.12,
    "rsi14_1h": 50.4,
-   "atr1h_pct": 1.43,
+   "atr1h_pct": 1.44,
    "vs_sma50h_pct": 2.77,
    "vs_sma200h_pct": -3.64,
    "volume_24h_vs_avg": 0.64,
