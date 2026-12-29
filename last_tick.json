@@ -1,5 +1,5 @@
 {
- "ts": 1798561620,
+ "ts": 1798562580,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,17 +7,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798561620,
-     "equity": 996.08,
-     "bench_hold": 820.29,
-     "basket_hold": 885.99
+     "ts": 1798562580,
+     "equity": 995.49,
+     "bench_hold": 819.34,
+     "basket_hold": 884.73
     },
     "rules": {
      "log": [],
-     "ts": 1798561620,
-     "equity": 934.84,
-     "bench_hold": 820.29,
-     "basket_hold": 885.99
+     "ts": 1798562580,
+     "equity": 932.7,
+     "bench_hold": 819.34,
+     "basket_hold": 884.73
     }
    }
   },
@@ -26,20 +26,18 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил NFLX на $102"
-     ],
-     "ts": 1798561620,
-     "equity": 1018.14,
-     "bench_hold": 1023.98,
-     "basket_hold": 1048.82
+     "log": [],
+     "ts": 1798562580,
+     "equity": 1018.09,
+     "bench_hold": 1023.77,
+     "basket_hold": 1048.32
     },
     "rules": {
      "log": [],
-     "ts": 1798561620,
-     "equity": 1027.38,
-     "bench_hold": 1023.98,
-     "basket_hold": 1048.82
+     "ts": 1798562580,
+     "equity": 1027.39,
+     "bench_hold": 1023.77,
+     "basket_hold": 1048.32
     }
    }
   }
