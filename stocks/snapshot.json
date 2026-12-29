@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798505833,
- "generated_at_iso": "2026-12-29 00:57 UTC",
+ "generated_at": 1798519381,
+ "generated_at_iso": "2026-12-29 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.25,
    "vs_sma50h_pct": 1.52,
    "vs_sma200h_pct": 2.16,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 0.37
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.38,
    "vs_sma50h_pct": 1.13,
    "vs_sma200h_pct": 3.73,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.53,
    "pct_below_7d_high": 0.71
   },
   "AAPL": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.46,
    "vs_sma50h_pct": 2.07,
    "vs_sma200h_pct": -1.22,
-   "volume_24h_vs_avg": 0.51,
+   "volume_24h_vs_avg": 0.42,
    "pct_below_7d_high": 9.79
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 1.01,
    "vs_sma50h_pct": 2.84,
    "vs_sma200h_pct": 0.39,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.53,
    "pct_below_7d_high": 20.9
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.44,
    "vs_sma50h_pct": 2.31,
    "vs_sma200h_pct": 5.86,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.52,
    "pct_below_7d_high": 0.56
   },
   "GOOGL": {
@@ -99,19 +99,19 @@
    "atr1h_pct": 0.64,
    "vs_sma50h_pct": 1.11,
    "vs_sma200h_pct": 11.35,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 2.13
   },
   "TSLA": {
    "price": 385.829987,
-   "ret_1h_pct": 0.03,
+   "ret_1h_pct": 0.04,
    "ret_24h_pct": -0.95,
    "ret_7d_pct": 7.71,
    "rsi14_1h": 31.8,
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": -0.31,
    "vs_sma200h_pct": 0.84,
-   "volume_24h_vs_avg": 0.58,
+   "volume_24h_vs_avg": 0.55,
    "pct_below_7d_high": 11.58
   },
   "AMD": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.76,
    "vs_sma50h_pct": 3.41,
    "vs_sma200h_pct": 17.31,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 0.12
   },
   "NFLX": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.68,
    "vs_sma50h_pct": 2.64,
    "vs_sma200h_pct": 6.89,
-   "volume_24h_vs_avg": 0.78,
+   "volume_24h_vs_avg": 0.7,
    "pct_below_7d_high": 1.78
   },
   "JPM": {
@@ -195,16 +195,16 @@
    "atr1h_pct": 0.42,
    "vs_sma50h_pct": 1.51,
    "vs_sma200h_pct": -2.19,
-   "volume_24h_vs_avg": 0.54,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 7.8
   },
   "PLTR": {
    "price": 206.820007,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": 0.0,
    "ret_24h_pct": 1.13,
    "ret_7d_pct": 41.61,
-   "rsi14_1h": 43.8,
-   "atr1h_pct": 0.77,
+   "rsi14_1h": 43.7,
+   "atr1h_pct": 0.76,
    "vs_sma50h_pct": 1.85,
    "vs_sma200h_pct": 15.4,
    "volume_24h_vs_avg": 0.6,
@@ -216,7 +216,7 @@
    "ret_24h_pct": 4.2,
    "ret_7d_pct": -8.12,
    "rsi14_1h": 50.4,
-   "atr1h_pct": 1.43,
+   "atr1h_pct": 1.44,
    "vs_sma50h_pct": 2.77,
    "vs_sma200h_pct": -3.64,
    "volume_24h_vs_avg": 0.64,
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+  "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+  "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+  "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+  "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+  "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+  "Should You Buy Tesla Stock Before Earnings?",
+  "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+  "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+  "Microsoft CEO pours cold water on Wall Street’s biggest bet",
   "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-  "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
-  "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
-  "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-  "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
-  "Would Warren Buffett Buy Nvidia Right Now?",
-  "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
-  "Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
-  "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-  "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
-  "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-  "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario",
-  "Shopify jumps 22 places higher on the Roundtable 100",
-  "Why Dell Technologies Stock Got Mashed on Monday",
-  "Why Vera Therapeutics Stock Topped the Market Today",
-  "SITM Stock's Dip Pays Only If The Cash Follows",
-  "Is Trade Desk's Cash Worth Buying While Sales Stall?",
-  "Why VB's 7% Dip Matters Less Than Your Stake",
+  "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+  "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+  "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
+  "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+  "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+  "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
+  "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+  "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
+  "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+  "Uber Will Buy “100%+ of Rivian’s 500k Car Capacity” if It Solves Autonomy, per Jason Calacanis. Time to Buy Rivian?",
+  "Why ASML Holding Stock Triumphed Today",
   "Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds",
   "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
   "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
   "Alcon to Present at 2027 Annual J.P. Morgan Healthcare Conference",
   "Zimmer Biomet to Present at the 45th Annual J.P. Morgan Healthcare Conference",
   "BD to Present at the J.P. Morgan 2027 Healthcare Conference",
-  "TransMedics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "10x Genomics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "Ceribell to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-  "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
-  "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027"
+  "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
+  "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
+  "SITM Stock's Dip Pays Only If The Cash Follows"
  ],
  "portfolio": {
   "cash": 794.23,
@@ -291,7 +291,7 @@
     "weight_pct": 12.1,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 8.7
+    "held_h": 12.5
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 8.7
+    "held_h": 12.5
    }
   ],
   "max_positions": 3,
