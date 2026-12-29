@@ -1,28 +1,23 @@
 {
- "ts": 1798576975,
+ "ts": 1798577058,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "UNI: стоп-лосс (-3.79%)"
-     ],
-     "ts": 1798576975,
+     "log": [],
+     "ts": 1798577058,
      "equity": 994.29,
-     "bench_hold": 816.7,
-     "basket_hold": 874.94
+     "bench_hold": 816.93,
+     "basket_hold": 875.29
     },
     "rules": {
-     "log": [
-      "AAVE: стоп-лосс (-3.46%)",
-      "закрыл UNI"
-     ],
-     "ts": 1798576975,
-     "equity": 917.38,
-     "bench_hold": 816.7,
-     "basket_hold": 874.94
+     "log": [],
+     "ts": 1798577058,
+     "equity": 917.43,
+     "bench_hold": 816.93,
+     "basket_hold": 875.29
     }
    }
   },
@@ -32,17 +27,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798576975,
-     "equity": 1017.07,
-     "bench_hold": 1023.25,
-     "basket_hold": 1045.12
+     "ts": 1798577058,
+     "equity": 1016.94,
+     "bench_hold": 1023.04,
+     "basket_hold": 1044.85
     },
     "rules": {
      "log": [],
-     "ts": 1798576975,
-     "equity": 1026.12,
-     "bench_hold": 1023.25,
-     "basket_hold": 1045.12
+     "ts": 1798577058,
+     "equity": 1026.0,
+     "bench_hold": 1023.04,
+     "basket_hold": 1044.85
     }
    }
   }
