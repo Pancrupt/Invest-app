@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798634579,
- "generated_at_iso": "2026-12-30 12:42 UTC",
+ "generated_at": 1798634651,
+ "generated_at_iso": "2026-12-30 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.21,
    "vs_sma50h_pct": 0.65,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.61,
    "pct_below_7d_high": 0.69
   },
   "QQQ": {
@@ -23,7 +23,7 @@
    "ret_1h_pct": 0.01,
    "ret_24h_pct": 0.41,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 43.7,
+   "rsi14_1h": 43.6,
    "atr1h_pct": 0.32,
    "vs_sma50h_pct": 0.08,
    "vs_sma200h_pct": 3.09,
@@ -32,14 +32,14 @@
   },
   "AAPL": {
    "price": 343.399994,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": -0.0,
    "ret_24h_pct": 0.62,
    "ret_7d_pct": -1.43,
    "rsi14_1h": 46.1,
    "atr1h_pct": 0.35,
    "vs_sma50h_pct": 0.67,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.49,
+   "volume_24h_vs_avg": 0.5,
    "pct_below_7d_high": 4.69
   },
   "MSFT": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -0.43,
    "vs_sma200h_pct": 9.74,
-   "volume_24h_vs_avg": 0.51,
+   "volume_24h_vs_avg": 0.5,
    "pct_below_7d_high": 3.13
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 0.9,
    "vs_sma200h_pct": 14.79,
-   "volume_24h_vs_avg": 0.51,
+   "volume_24h_vs_avg": 0.5,
    "pct_below_7d_high": 1.93
   },
   "NFLX": {
@@ -259,8 +259,8 @@
   "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
   "$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&P 500",
   "Should You Buy Anthropic Stock Before Jan. 5?",
-  "Will Netflix Stock Recover Before You Need The Money?",
   "Which Dates Could Move Intel Stock The Most?",
+  "Will Netflix Stock Recover Before You Need The Money?",
   "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
   "Anonymous proof claims part of math's grand unified theory",
   "Jobs Fell 6,000. Sell Stocks If They Fall Again?",
