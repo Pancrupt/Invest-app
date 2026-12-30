@@ -1,25 +1,23 @@
 {
- "ts": 1798663383,
+ "ts": 1798663481,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "NEAR: тейк-профит (+6.73%)"
-     ],
-     "ts": 1798663383,
+     "log": [],
+     "ts": 1798663481,
      "equity": 999.53,
-     "bench_hold": 823.31,
-     "basket_hold": 891.12
+     "bench_hold": 823.34,
+     "basket_hold": 890.16
     },
     "rules": {
      "log": [],
-     "ts": 1798663383,
-     "equity": 958.33,
-     "bench_hold": 823.31,
-     "basket_hold": 891.12
+     "ts": 1798663481,
+     "equity": 956.0,
+     "bench_hold": 823.34,
+     "basket_hold": 890.16
     }
    }
   },
@@ -29,19 +27,19 @@
    "books": {
     "ai": {
      "log": [
-      "NFLX: стоп-лосс (-2.39%)"
+      "купил PLTR на $101"
      ],
-     "ts": 1798663383,
-     "equity": 1010.77,
-     "bench_hold": 1013.97,
-     "basket_hold": 1035.88
+     "ts": 1798663481,
+     "equity": 1010.69,
+     "bench_hold": 1014.19,
+     "basket_hold": 1036.06
     },
     "rules": {
      "log": [],
-     "ts": 1798663383,
+     "ts": 1798663481,
      "equity": 1021.95,
-     "bench_hold": 1013.97,
-     "basket_hold": 1035.88
+     "bench_hold": 1014.19,
+     "basket_hold": 1036.06
     }
    }
   }
