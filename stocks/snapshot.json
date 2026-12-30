@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798583992,
- "generated_at_iso": "2026-12-29 22:39 UTC",
+ "generated_at": 1798591386,
+ "generated_at_iso": "2026-12-30 00:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
+  "One AI Stock to Buy in 2027 and Hold for Five Years",
+  "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
+  "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
+  "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+  "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
+  "Why Micron Stock Keeps Falling",
+  "HPQ Owners Should Watch Profit Per Share, Not P/E",
+  "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+  "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+  "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
+  "Elon Musk Says Manually Driving a Gas Car Will Be ‘Like Riding a Horse While Using a Flip Phone’ as Autonomous EVs Take Over Nearly 100% of Miles",
   "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
-  "Cathie Wood Bet $5 Million on Herself at an Age When Most Americans Are Planning for Retirement",
-  "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong",
-  "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
-  "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
-  "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
-  "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-  "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings",
-  "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
-  "3 of My Favorite AI Stocks for 2027",
-  "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-  "Oracle Stock Halved, Yet Buying Now May Be Early",
-  "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
-  "Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields",
-  "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+  "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+  "Why NGL Energy Partners Stock Soared 12% Higher Today",
   "Why StubHub Stock Took a Hit on Tuesday",
-  "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-  "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-  "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
+  "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
+  "After 167%, Palo Alto Networks' Upside Starts Small",
+  "Why Fortinet Stock Was Up Today",
+  "Costco's best perk is costing some members money",
+  "3 of My Favorite AI Stocks for 2027",
+  "Here's Why ASML (ASML) Fell More Than Broader Market",
+  "Why Coinbase Global, Inc. (COIN) Dipped More Than Broader Market Today",
+  "Why Uber Technologies (UBER) Dipped More Than Broader Market Today",
+  "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+  "Michael Burry Warns Netflix Could Make a Surprising Mistake",
   "Banks Are Readying for “a Post-Quantum Future by July of 2027,” per Josh Brown. That’s Great News for IBM",
   "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-  "New York Judge Blocks CFTC Nod For Single-Stock Perp Trading, Hurting Coinbase, Kalshi",
-  "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-  "Netflix vs. Disney: valuation comparison and pairs trade thesis",
-  "Michael Burry Is Shorting Palantir Stock Again at a $500 Billion Valuation",
-  "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?",
-  "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
-  "What Are Eli Lilly Stock Holders Overlooking?",
-  "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
-  "Pharma’s “Major Patent Cliff” Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping"
+  "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
+  "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings"
  ],
  "portfolio": {
   "cash": 692.41,
@@ -291,7 +291,7 @@
     "weight_pct": 12.0,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 30.4
+    "held_h": 32.5
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 30.4
+    "held_h": 32.5
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 62.23503,
     "tp": 65.79495,
-    "held_h": 6.2
+    "held_h": 8.3
    }
   ],
   "max_positions": 3,
