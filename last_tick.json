@@ -1,25 +1,26 @@
 {
- "ts": 1798649098,
+ "ts": 1798658590,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил BTC на $150"
-     ],
-     "ts": 1798649098,
-     "equity": 996.7,
-     "bench_hold": 830.18,
-     "basket_hold": 895.88
+     "log": [],
+     "ts": 1798658590,
+     "equity": 996.26,
+     "bench_hold": 822.28,
+     "basket_hold": 883.98
     },
     "rules": {
-     "log": [],
-     "ts": 1798649098,
-     "equity": 945.55,
-     "bench_hold": 830.18,
-     "basket_hold": 895.88
+     "log": [
+      "SOL: стоп-лосс (-2.39%)",
+      "купил UNI на $283"
+     ],
+     "ts": 1798658590,
+     "equity": 942.9,
+     "bench_hold": 822.28,
+     "basket_hold": 883.98
     }
    }
   },
@@ -28,20 +29,20 @@
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил V на $152"
-     ],
-     "ts": 1798649098,
-     "equity": 1013.19,
-     "bench_hold": 1017.05,
-     "basket_hold": 1038.43
+     "log": [],
+     "ts": 1798658590,
+     "equity": 1011.24,
+     "bench_hold": 1011.43,
+     "basket_hold": 1031.31
     },
     "rules": {
-     "log": [],
-     "ts": 1798649098,
-     "equity": 1024.5,
-     "bench_hold": 1017.05,
-     "basket_hold": 1038.43
+     "log": [
+      "закрыл QQQ"
+     ],
+     "ts": 1798658590,
+     "equity": 1021.95,
+     "bench_hold": 1011.43,
+     "basket_hold": 1031.31
     }
    }
   }
