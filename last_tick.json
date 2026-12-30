@@ -1,25 +1,26 @@
 {
- "ts": 1798620260,
+ "ts": 1798631052,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил NEAR на $99"
-     ],
-     "ts": 1798620260,
-     "equity": 994.14,
-     "bench_hold": 830.16,
-     "basket_hold": 895.47
+     "log": [],
+     "ts": 1798631052,
+     "equity": 997.33,
+     "bench_hold": 832.42,
+     "basket_hold": 901.97
     },
     "rules": {
-     "log": [],
-     "ts": 1798620260,
-     "equity": 946.0,
-     "bench_hold": 830.16,
-     "basket_hold": 895.47
+     "log": [
+      "NEAR: тейк-профит (+7.83%)",
+      "купил SOL на $286"
+     ],
+     "ts": 1798631052,
+     "equity": 953.97,
+     "bench_hold": 832.42,
+     "basket_hold": 901.97
     }
    }
   },
@@ -29,14 +30,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798620260,
+     "ts": 1798631052,
      "equity": 1016.98,
      "bench_hold": 1023.31,
      "basket_hold": 1044.9
     },
     "rules": {
      "log": [],
-     "ts": 1798620260,
+     "ts": 1798631052,
      "equity": 1026.09,
      "bench_hold": 1023.31,
      "basket_hold": 1044.9
