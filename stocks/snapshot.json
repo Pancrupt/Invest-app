@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798591386,
- "generated_at_iso": "2026-12-30 00:43 UTC",
+ "generated_at": 1798591475,
+ "generated_at_iso": "2026-12-30 00:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.21,
    "vs_sma50h_pct": 0.65,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 0.69
   },
   "QQQ": {
@@ -23,23 +23,23 @@
    "ret_1h_pct": 0.01,
    "ret_24h_pct": 0.41,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 43.6,
+   "rsi14_1h": 43.7,
    "atr1h_pct": 0.32,
    "vs_sma50h_pct": 0.08,
    "vs_sma200h_pct": 3.09,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.71,
    "pct_below_7d_high": 1.3
   },
   "AAPL": {
    "price": 343.399994,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": 0.62,
    "ret_7d_pct": -1.43,
    "rsi14_1h": 46.1,
    "atr1h_pct": 0.35,
    "vs_sma50h_pct": 0.67,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 4.69
   },
   "MSFT": {
@@ -51,7 +51,7 @@
    "atr1h_pct": 0.43,
    "vs_sma50h_pct": 0.78,
    "vs_sma200h_pct": -1.17,
-   "volume_24h_vs_avg": 0.54,
+   "volume_24h_vs_avg": 0.42,
    "pct_below_7d_high": 8.65
   },
   "NVDA": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 0.97,
    "vs_sma50h_pct": 0.56,
    "vs_sma200h_pct": -0.38,
-   "volume_24h_vs_avg": 0.61,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 19.19
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.39,
    "vs_sma50h_pct": 1.31,
    "vs_sma200h_pct": 5.67,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 0.58
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -0.71,
    "vs_sma200h_pct": 1.31,
-   "volume_24h_vs_avg": 0.63,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 5.65
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -0.43,
    "vs_sma200h_pct": 9.74,
-   "volume_24h_vs_avg": 0.55,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 3.13
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": -1.16,
    "vs_sma200h_pct": 0.4,
-   "volume_24h_vs_avg": 0.54,
+   "volume_24h_vs_avg": 0.69,
    "pct_below_7d_high": 12.04
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.05,
    "vs_sma50h_pct": -1.94,
    "vs_sma200h_pct": 4.67,
-   "volume_24h_vs_avg": 0.5,
+   "volume_24h_vs_avg": 0.46,
    "pct_below_7d_high": 8.11
   },
   "AVGO": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 0.9,
    "vs_sma200h_pct": 14.79,
-   "volume_24h_vs_avg": 0.63,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 1.93
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": 1.04,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.55,
+   "volume_24h_vs_avg": 0.56,
    "pct_below_7d_high": 6.02
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": 1.81,
    "vs_sma200h_pct": 4.43,
-   "volume_24h_vs_avg": 0.98,
+   "volume_24h_vs_avg": 0.76,
    "pct_below_7d_high": 0.39
   },
   "COST": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.4,
    "vs_sma50h_pct": 1.56,
    "vs_sma200h_pct": -1.63,
-   "volume_24h_vs_avg": 0.47,
+   "volume_24h_vs_avg": 0.53,
    "pct_below_7d_high": 7.47
   },
   "PLTR": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 1.24,
    "vs_sma200h_pct": 15.35,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 1.17
   },
   "COIN": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -2.53,
    "vs_sma200h_pct": -6.62,
-   "volume_24h_vs_avg": 0.88,
+   "volume_24h_vs_avg": 0.97,
    "pct_below_7d_high": 15.12
   },
   "ASML": {
@@ -243,7 +243,7 @@
    "atr1h_pct": 0.69,
    "vs_sma50h_pct": -0.24,
    "vs_sma200h_pct": 2.55,
-   "volume_24h_vs_avg": 0.81,
+   "volume_24h_vs_avg": 0.62,
    "pct_below_7d_high": 4.79
   }
  },
@@ -260,7 +260,7 @@
   "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
   "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
   "Elon Musk Says Manually Driving a Gas Car Will Be ‘Like Riding a Horse While Using a Flip Phone’ as Autonomous EVs Take Over Nearly 100% of Miles",
-  "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+  "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
   "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
   "Why NGL Energy Partners Stock Soared 12% Higher Today",
   "Why StubHub Stock Took a Hit on Tuesday",
