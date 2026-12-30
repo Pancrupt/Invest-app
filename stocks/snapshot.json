@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798601163,
- "generated_at_iso": "2026-12-30 03:26 UTC",
+ "generated_at": 1798605773,
+ "generated_at_iso": "2026-12-30 04:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.21,
    "vs_sma50h_pct": 0.65,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.61,
    "pct_below_7d_high": 0.69
   },
   "QQQ": {
@@ -23,7 +23,7 @@
    "ret_1h_pct": 0.01,
    "ret_24h_pct": 0.41,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 43.7,
+   "rsi14_1h": 43.6,
    "atr1h_pct": 0.32,
    "vs_sma50h_pct": 0.08,
    "vs_sma200h_pct": 3.09,
@@ -32,14 +32,14 @@
   },
   "AAPL": {
    "price": 343.399994,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": -0.0,
    "ret_24h_pct": 0.62,
    "ret_7d_pct": -1.43,
    "rsi14_1h": 46.1,
    "atr1h_pct": 0.35,
    "vs_sma50h_pct": 0.67,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.49,
+   "volume_24h_vs_avg": 0.5,
    "pct_below_7d_high": 4.69
   },
   "MSFT": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -0.43,
    "vs_sma200h_pct": 9.74,
-   "volume_24h_vs_avg": 0.51,
+   "volume_24h_vs_avg": 0.5,
    "pct_below_7d_high": 3.13
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 0.9,
    "vs_sma200h_pct": 14.79,
-   "volume_24h_vs_avg": 0.51,
+   "volume_24h_vs_avg": 0.5,
    "pct_below_7d_high": 1.93
   },
   "NFLX": {
@@ -248,6 +248,12 @@
   }
  },
  "news": [
+  "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
+  "Amazon’s low-price promise is about to go on trial",
+  "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
+  "How Cleaning Up Cheese Created Apple Jacks",
+  "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
+  "‘Totally Dumb and Wrong’: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
   "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
   "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
   "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
@@ -257,27 +263,21 @@
   "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
   "One AI Stock to Buy in 2027 and Hold for Five Years",
   "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-  "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
-  "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-  "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
-  "Why Micron Stock Keeps Falling",
-  "HPQ Owners Should Watch Profit Per Share, Not P/E",
   "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-  "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-  "Why NGL Energy Partners Stock Soared 12% Higher Today",
+  "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
   "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-  "Why Fortinet Stock Was Up Today",
+  "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+  "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back?",
   "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
   "BTIG Cuts Coinbase Target on Security Worries but Sees Strong Q4 Trading",
   "Costco's best perk is costing some members money",
+  "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
   "3 of My Favorite AI Stocks for 2027",
   "Here's Why ASML (ASML) Fell More Than Broader Market",
   "Why Coinbase Global, Inc. (COIN) Dipped More Than Broader Market Today",
   "Why Uber Technologies (UBER) Dipped More Than Broader Market Today",
   "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
-  "Michael Burry Warns Netflix Could Make a Surprising Mistake",
-  "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
-  "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026"
+  "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information"
  ],
  "portfolio": {
   "cash": 692.41,
@@ -291,7 +291,7 @@
     "weight_pct": 12.0,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 35.2
+    "held_h": 36.5
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 35.2
+    "held_h": 36.5
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 62.23503,
     "tp": 65.79495,
-    "held_h": 11.0
+    "held_h": 12.3
    }
   ],
   "max_positions": 3,
