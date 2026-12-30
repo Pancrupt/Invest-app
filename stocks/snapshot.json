@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798631052,
- "generated_at_iso": "2026-12-30 11:44 UTC",
+ "generated_at": 1798634579,
+ "generated_at_iso": "2026-12-30 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.21,
    "vs_sma50h_pct": 0.65,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.61,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 0.69
   },
   "QQQ": {
@@ -23,7 +23,7 @@
    "ret_1h_pct": 0.01,
    "ret_24h_pct": 0.41,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 43.6,
+   "rsi14_1h": 43.7,
    "atr1h_pct": 0.32,
    "vs_sma50h_pct": 0.08,
    "vs_sma200h_pct": 3.09,
@@ -32,14 +32,14 @@
   },
   "AAPL": {
    "price": 343.399994,
-   "ret_1h_pct": -0.0,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": 0.62,
    "ret_7d_pct": -1.43,
    "rsi14_1h": 46.1,
    "atr1h_pct": 0.35,
    "vs_sma50h_pct": 0.67,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.5,
+   "volume_24h_vs_avg": 0.49,
    "pct_below_7d_high": 4.69
   },
   "MSFT": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -0.43,
    "vs_sma200h_pct": 9.74,
-   "volume_24h_vs_avg": 0.5,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 3.13
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 0.9,
    "vs_sma200h_pct": 14.79,
-   "volume_24h_vs_avg": 0.5,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 1.93
   },
   "NFLX": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
-  "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
-  "If You Have $100 a Month to Invest, Here's the No. 1 ETF I'd Start With",
-  "4 Financial Stocks to Buy That Haven't Had a Losing Year Since 2022",
-  "3 Unstoppable Consumer Stocks to Hold Through 2030",
-  "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-  "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
-  "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
-  "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
-  "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
-  "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-  "Elon Musk Holds a Surprising Advantage Over Amazon",
-  "Prediction: Sandisk Stock Has Bottomed Out, and Now Is the Time to Buy",
-  "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?",
-  "Berkshire Hathaway Is Sending a Clear Warning As 2027 Approaches: 3 Things Investors Should Do",
-  "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now",
-  "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
-  "Power shift on Capitol Hill next year provides insulation around Fed independence",
-  "The Q-day threat became real this year. It might get even more real in 2027.",
-  "Stanley Druckenmiller and Dozens of Other Big Funds Bought Internet Stocks. Nebius Is Down 61% Since. Time to Buy?",
-  "Meet the Cornerstone Quantum Computing Stock Billionaires Have Piled Into for 2027 (It's Not IonQ, Rigetti Computing, or D-Wave Quantum!)",
+  "Tesla is on the cusp of record annual sales after 2 years of declines",
+  "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
+  "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027",
+  "Big AI Companies Are “Accumulating Power Like No One’s Ever Seen Before.” Alphabet and Meta Holders Should Expect Antitrust Heat",
+  "Should You Buy Microsoft Stock Before Jan. 27?",
+  "What’s next for markets? Analyst shares his outlook for stocks, forex, gold",
+  "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+  "Microsoft AI Chief Predicts 100,000 Humanoid Robot Shipments",
+  "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
+  "$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&P 500",
+  "Should You Buy Anthropic Stock Before Jan. 5?",
+  "Will Netflix Stock Recover Before You Need The Money?",
+  "Which Dates Could Move Intel Stock The Most?",
+  "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
+  "Anonymous proof claims part of math's grand unified theory",
+  "Jobs Fell 6,000. Sell Stocks If They Fall Again?",
+  "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+  "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+  "Can DTE Energy Stock Jump 40% After Its Run?",
+  "These 3 Tech Giants Keep Raising Their Dividends and One Has Done It for 23 Straight Years",
+  "Own Eli Lilly? Its Supply Quiet Is Good News",
+  "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
+  "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
+  "Pulse Biosciences to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "ASML Stock: A 29% Growth Forecast Meets New Export Rules on Chip Tools",
+  "Bank Stocks’ Selloff Is the Best Buying Opportunity Since 2023, per Baird. Time to Buy JPMorgan?",
   "Coinbase Says Fake Solana Deposits Let Attacker Withdraw $87.5 Million on Christmas Day",
   "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
-  "Oracle secures $16bn Broadcom loan for OpenAI chips",
-  "David Tepper and 11 Other Big Funds Bought ASML Last Quarter. It’s Down 24% Since. Time to Buy?",
-  "Judge Freezes the CFTC Approvals That Let Coinbase and Kalshi Offer Stock Perpetuals",
-  "US Court Blocks Kalshi and Coinbase Stock Perpetuals — Is the $10.75B Market in Jeopardy?",
-  "SK Hynix Stock Rises Premarket After $7B ASML Order",
-  "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
-  "Michael Burry Worries Netflix Will Make a Bad Acquisition. Here's Why I'm Less Concerned.",
-  "Missed Visa (V)'s Rally? What Holders Had To Believe"
+  "C3.ai Plummeted 52% Over The Last Month: This Boutique Investment Bank Predicts 230% Returns From Here",
+  "“Less Than 1% of All Corporations” Use AI Agents Yet, per Dan Niles. That’s a Long Runway for Microsoft"
  ],
  "portfolio": {
   "cash": 692.41,
@@ -291,7 +291,7 @@
     "weight_pct": 12.0,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 43.5
+    "held_h": 44.5
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 43.5
+    "held_h": 44.5
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 62.23503,
     "tp": 65.79495,
-    "held_h": 19.3
+    "held_h": 20.3
    }
   ],
   "max_positions": 3,
