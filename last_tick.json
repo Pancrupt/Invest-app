@@ -1,5 +1,5 @@
 {
- "ts": 1798634651,
+ "ts": 1798649000,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,39 +7,41 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798634651,
-     "equity": 998.04,
-     "bench_hold": 829.99,
-     "basket_hold": 901.07
+     "ts": 1798649000,
+     "equity": 996.25,
+     "bench_hold": 830.32,
+     "basket_hold": 895.47
     },
     "rules": {
      "log": [
-      "купил NEAR на $286"
+      "купил ETH на $283"
      ],
-     "ts": 1798634651,
-     "equity": 952.69,
-     "bench_hold": 829.99,
-     "basket_hold": 901.07
+     "ts": 1798649000,
+     "equity": 943.68,
+     "bench_hold": 830.32,
+     "basket_hold": 895.47
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798634651,
-     "equity": 1016.98,
-     "bench_hold": 1023.31,
-     "basket_hold": 1044.9
+     "log": [
+      "META: стоп-лосс (-2.49%)"
+     ],
+     "ts": 1798649000,
+     "equity": 1013.21,
+     "bench_hold": 1016.9,
+     "basket_hold": 1038.3
     },
     "rules": {
      "log": [],
-     "ts": 1798634651,
-     "equity": 1026.09,
-     "bench_hold": 1023.31,
-     "basket_hold": 1044.9
+     "ts": 1798649000,
+     "equity": 1024.38,
+     "bench_hold": 1016.9,
+     "basket_hold": 1038.3
     }
    }
   }
