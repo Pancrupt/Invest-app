@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798605854,
- "generated_at_iso": "2026-12-30 04:44 UTC",
+ "generated_at": 1798620173,
+ "generated_at_iso": "2026-12-30 08:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -248,35 +248,35 @@
   }
  },
  "news": [
-  "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
-  "Amazon’s low-price promise is about to go on trial",
-  "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
-  "How Cleaning Up Cheese Created Apple Jacks",
-  "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-  "‘Totally Dumb and Wrong’: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
-  "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
-  "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-  "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-  "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
-  "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-  "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-  "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
-  "One AI Stock to Buy in 2027 and Hold for Five Years",
-  "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-  "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-  "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
-  "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-  "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+  "Amazon Just Signed Up for 20 Years of Nuclear Power",
+  "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
+  "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
+  "5 AI Infrastructure Stocks With Massive Upside in 2027",
+  "Meta AI chief apologizes for using a slur to describe humans, says comments ‘taken out of context’",
+  "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+  "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+  "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
+  "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
+  "5 Stocks I Like More Than Nvidia for 2027",
+  "Amazon sends a surprising signal to SpaceX stock investors",
+  "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+  "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+  "2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade",
+  "I’m an investing expert. Here’s where I’d put £20,000 in 2027",
+  "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
+  "Will Alphabet Reach a $5 Trillion Valuation in 2027?",
+  "Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher",
+  "Missed Visa (V)'s Rally? What Holders Had To Believe",
+  "Coinbase’s ‘Ghost Deposit’ Exploit Didn’t Happen Overnight — Attacker Had Been Circling Exchange For 6 Months",
+  "Goldman and JPMorgan Got China Stocks Wrong. Can 2027 Prove Them Right?",
+  "Satoshi Nakamoto’s Bitcoin Fortune May Be $1B Bigger Than Estimated, Coinbase Exec Says",
   "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back?",
+  "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
   "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
   "BTIG Cuts Coinbase Target on Security Worries but Sees Strong Q4 Trading",
   "Costco's best perk is costing some members money",
-  "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-  "3 of My Favorite AI Stocks for 2027",
-  "Here's Why ASML (ASML) Fell More Than Broader Market",
-  "Why Coinbase Global, Inc. (COIN) Dipped More Than Broader Market Today",
-  "Why Uber Technologies (UBER) Dipped More Than Broader Market Today",
-  "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+  "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001",
+  "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
   "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information"
  ],
  "portfolio": {
@@ -291,7 +291,7 @@
     "weight_pct": 12.0,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 36.5
+    "held_h": 40.5
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 36.5
+    "held_h": 40.5
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 62.23503,
     "tp": 65.79495,
-    "held_h": 12.3
+    "held_h": 16.3
    }
   ],
   "max_positions": 3,
