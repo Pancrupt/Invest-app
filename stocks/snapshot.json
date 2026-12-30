@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798591475,
- "generated_at_iso": "2026-12-30 00:44 UTC",
+ "generated_at": 1798601163,
+ "generated_at_iso": "2026-12-30 03:26 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.21,
    "vs_sma50h_pct": 0.65,
    "vs_sma200h_pct": 1.9,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 0.69
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.32,
    "vs_sma50h_pct": 0.08,
    "vs_sma200h_pct": 3.09,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 1.3
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.35,
    "vs_sma50h_pct": 0.67,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.49,
    "pct_below_7d_high": 4.69
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 0.97,
    "vs_sma50h_pct": 0.56,
    "vs_sma200h_pct": -0.38,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.57,
    "pct_below_7d_high": 19.19
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.39,
    "vs_sma50h_pct": 1.31,
    "vs_sma200h_pct": 5.67,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.49,
    "pct_below_7d_high": 0.58
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.53,
    "vs_sma50h_pct": -0.71,
    "vs_sma200h_pct": 1.31,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.55,
    "pct_below_7d_high": 5.65
   },
   "META": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": -1.16,
    "vs_sma200h_pct": 0.4,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.54,
    "pct_below_7d_high": 12.04
   },
   "AMD": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 0.9,
    "vs_sma200h_pct": 14.79,
-   "volume_24h_vs_avg": 0.58,
+   "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 1.93
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": 1.04,
    "vs_sma200h_pct": -0.46,
-   "volume_24h_vs_avg": 0.56,
+   "volume_24h_vs_avg": 0.53,
    "pct_below_7d_high": 6.02
   },
   "V": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": 1.81,
    "vs_sma200h_pct": 4.43,
-   "volume_24h_vs_avg": 0.76,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 0.39
   },
   "COST": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.4,
    "vs_sma50h_pct": 1.56,
    "vs_sma200h_pct": -1.63,
-   "volume_24h_vs_avg": 0.53,
+   "volume_24h_vs_avg": 0.47,
    "pct_below_7d_high": 7.47
   },
   "PLTR": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 0.67,
    "vs_sma50h_pct": 1.24,
    "vs_sma200h_pct": 15.35,
-   "volume_24h_vs_avg": 0.72,
+   "volume_24h_vs_avg": 0.58,
    "pct_below_7d_high": 1.17
   },
   "COIN": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.63,
    "vs_sma50h_pct": -2.53,
    "vs_sma200h_pct": -6.62,
-   "volume_24h_vs_avg": 0.97,
+   "volume_24h_vs_avg": 0.75,
    "pct_below_7d_high": 15.12
   },
   "ASML": {
@@ -248,6 +248,12 @@
   }
  },
  "news": [
+  "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
+  "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+  "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+  "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+  "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+  "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
   "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
   "One AI Stock to Buy in 2027 and Hold for Five Years",
   "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
@@ -256,17 +262,13 @@
   "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
   "Why Micron Stock Keeps Falling",
   "HPQ Owners Should Watch Profit Per Share, Not P/E",
-  "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-  "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-  "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
-  "Elon Musk Says Manually Driving a Gas Car Will Be ‘Like Riding a Horse While Using a Flip Phone’ as Autonomous EVs Take Over Nearly 100% of Miles",
   "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
   "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
   "Why NGL Energy Partners Stock Soared 12% Higher Today",
-  "Why StubHub Stock Took a Hit on Tuesday",
-  "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
-  "After 167%, Palo Alto Networks' Upside Starts Small",
+  "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
   "Why Fortinet Stock Was Up Today",
+  "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+  "BTIG Cuts Coinbase Target on Security Worries but Sees Strong Q4 Trading",
   "Costco's best perk is costing some members money",
   "3 of My Favorite AI Stocks for 2027",
   "Here's Why ASML (ASML) Fell More Than Broader Market",
@@ -274,10 +276,8 @@
   "Why Uber Technologies (UBER) Dipped More Than Broader Market Today",
   "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
   "Michael Burry Warns Netflix Could Make a Surprising Mistake",
-  "Banks Are Readying for “a Post-Quantum Future by July of 2027,” per Josh Brown. That’s Great News for IBM",
-  "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
   "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
-  "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings"
+  "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026"
  ],
  "portfolio": {
   "cash": 692.41,
@@ -291,7 +291,7 @@
     "weight_pct": 12.0,
     "stop": 707.7786,
     "tp": 749.7532000000001,
-    "held_h": 32.5
+    "held_h": 35.2
    },
    {
     "symbol": "AMZN",
@@ -301,7 +301,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 32.5
+    "held_h": 35.2
    },
    {
     "symbol": "NFLX",
@@ -311,7 +311,7 @@
     "weight_pct": 9.9,
     "stop": 62.23503,
     "tp": 65.79495,
-    "held_h": 8.3
+    "held_h": 11.0
    }
   ],
   "max_positions": 3,
