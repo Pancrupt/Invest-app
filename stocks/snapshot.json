@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798678735,
- "generated_at_iso": "2026-12-31 00:58 UTC",
+ "generated_at": 1798692186,
+ "generated_at_iso": "2026-12-31 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -15,7 +15,7 @@
    "atr1h_pct": 0.23,
    "vs_sma50h_pct": -0.4,
    "vs_sma200h_pct": 1.0,
-   "volume_24h_vs_avg": 1.16,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 1.6
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.37,
    "vs_sma50h_pct": -0.66,
    "vs_sma200h_pct": 2.25,
-   "volume_24h_vs_avg": 0.84,
+   "volume_24h_vs_avg": 0.55,
    "pct_below_7d_high": 2.07
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.39,
    "vs_sma50h_pct": -0.57,
    "vs_sma200h_pct": -1.32,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.56,
    "pct_below_7d_high": 5.74
   },
   "MSFT": {
@@ -63,7 +63,7 @@
    "atr1h_pct": 0.89,
    "vs_sma50h_pct": -1.73,
    "vs_sma200h_pct": -2.38,
-   "volume_24h_vs_avg": 0.82,
+   "volume_24h_vs_avg": 0.54,
    "pct_below_7d_high": 17.06
   },
   "AMZN": {
@@ -75,7 +75,7 @@
    "atr1h_pct": 0.45,
    "vs_sma50h_pct": 0.06,
    "vs_sma200h_pct": 4.63,
-   "volume_24h_vs_avg": 0.7,
+   "volume_24h_vs_avg": 0.52,
    "pct_below_7d_high": 1.38
   },
   "GOOGL": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -1.95,
    "vs_sma200h_pct": 0.08,
-   "volume_24h_vs_avg": 0.75,
+   "volume_24h_vs_avg": 0.62,
    "pct_below_7d_high": 6.96
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.59,
    "vs_sma50h_pct": -2.64,
    "vs_sma200h_pct": 6.72,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.57,
    "pct_below_7d_high": 5.59
   },
   "TSLA": {
@@ -111,7 +111,7 @@
    "atr1h_pct": 0.71,
    "vs_sma50h_pct": -0.38,
    "vs_sma200h_pct": 1.21,
-   "volume_24h_vs_avg": 0.69,
+   "volume_24h_vs_avg": 0.54,
    "pct_below_7d_high": 11.08
   },
   "AMD": {
@@ -123,7 +123,7 @@
    "atr1h_pct": 1.09,
    "vs_sma50h_pct": -1.87,
    "vs_sma200h_pct": 4.0,
-   "volume_24h_vs_avg": 0.53,
+   "volume_24h_vs_avg": 0.47,
    "pct_below_7d_high": 9.0
   },
   "AVGO": {
@@ -147,7 +147,7 @@
    "atr1h_pct": 0.66,
    "vs_sma50h_pct": -2.05,
    "vs_sma200h_pct": 2.82,
-   "volume_24h_vs_avg": 0.83,
+   "volume_24h_vs_avg": 0.72,
    "pct_below_7d_high": 5.57
   },
   "JPM": {
@@ -171,7 +171,7 @@
    "atr1h_pct": 0.25,
    "vs_sma50h_pct": 0.41,
    "vs_sma200h_pct": 3.36,
-   "volume_24h_vs_avg": 0.78,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 1.25
   },
   "COST": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.4,
    "vs_sma50h_pct": 0.44,
    "vs_sma200h_pct": -2.24,
-   "volume_24h_vs_avg": 0.5,
+   "volume_24h_vs_avg": 0.44,
    "pct_below_7d_high": 8.36
   },
   "PLTR": {
@@ -207,7 +207,7 @@
    "atr1h_pct": 0.92,
    "vs_sma50h_pct": 2.54,
    "vs_sma200h_pct": 16.54,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 1.53
   },
   "COIN": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.64,
    "vs_sma50h_pct": -3.22,
    "vs_sma200h_pct": -6.99,
-   "volume_24h_vs_avg": 1.09,
+   "volume_24h_vs_avg": 0.87,
    "pct_below_7d_high": 16.29
   },
   "ASML": {
@@ -248,25 +248,28 @@
   }
  },
  "news": [
-  "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
-  "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-  "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
-  "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models",
-  "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-  "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
-  "Google Could Match Nvidia's AI Chip Production in 2027",
-  "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-  "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
-  "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
-  "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
-  "Why Cisco Stock Bumped Higher Today",
-  "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
-  "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
-  "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-  "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
-  "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
-  "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-  "OpenAI's chip bet could change its IPO story",
+  "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+  "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+  "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
+  "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+  "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+  "Why AI hardware wins or loses before customers ever use it",
+  "Nvidia-linked stock hits 52-week high despite declining revenue",
+  "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+  "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+  "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+  "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+  "Why Akamai Technologies Stock Was a Winner on Wednesday",
+  "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+  "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
+  "SentinelOne (S) Smashes Record Ahead of 2027",
+  "Why BlackBerry (BB) Just Hit a New High Ahead of 2027",
+  "AvePoint (AVPT) Just Surged to All-Time High Ahead of 2027. Here’s Why",
+  "Hackers Are Coming for AI’s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft",
+  "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+  "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+  "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+  "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
   "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
   "Uber Stock's Dip Record Favors Buyers Who Hold On",
   "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
@@ -274,10 +277,7 @@
   "Here’s the 1 ETF I Would Put $1,000 Into This January",
   "Palantir Stock Climbs to an Intraday All-Time High",
   "Michael Burry Shorted Palantir Stock at $208. It Just Hit a One-Year High",
-  "Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts",
-  "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
-  "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
-  "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips"
+  "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers"
  ],
  "portfolio": {
   "cash": 657.84,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 56.7
+    "held_h": 60.5
    },
    {
     "symbol": "V",
@@ -301,7 +301,7 @@
     "weight_pct": 14.9,
     "stop": 436.98199999999997,
     "tp": 461.50649999999996,
-    "held_h": 8.2
+    "held_h": 12.0
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 4.2
+    "held_h": 8.0
    }
   ],
   "max_positions": 3,

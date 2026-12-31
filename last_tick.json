@@ -1,5 +1,5 @@
 {
- "ts": 1798678735,
+ "ts": 1798692186,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,20 +7,22 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798678735,
-     "equity": 1006.25,
-     "bench_hold": 869.39,
-     "basket_hold": 931.93
+     "ts": 1798692186,
+     "equity": 1005.36,
+     "bench_hold": 872.38,
+     "basket_hold": 933.72
     },
     "rules": {
      "log": [
-      "ETH: тейк-профит (+3.84%)",
-      "купил BCH на $297"
+      "UNI: тейк-профит (+6.38%)",
+      "BCH: стоп-лосс (-3.24%)",
+      "купил UNI на $295",
+      "купил AAVE на $295"
      ],
-     "ts": 1798678735,
-     "equity": 988.08,
-     "bench_hold": 869.39,
-     "basket_hold": 931.93
+     "ts": 1798692186,
+     "equity": 983.82,
+     "bench_hold": 872.38,
+     "basket_hold": 933.72
     }
    }
   },
@@ -30,16 +32,14 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798678735,
+     "ts": 1798692186,
      "equity": 1010.95,
      "bench_hold": 1014.05,
      "basket_hold": 1036.27
     },
     "rules": {
-     "log": [
-      "PLTR: рынок закрыт"
-     ],
-     "ts": 1798678735,
+     "log": [],
+     "ts": 1798692186,
      "equity": 1021.95,
      "bench_hold": 1014.05,
      "basket_hold": 1036.27
