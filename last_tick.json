@@ -1,5 +1,5 @@
 {
- "ts": 1798721074,
+ "ts": 1798733743,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,39 +7,45 @@
    "books": {
     "ai": {
      "log": [
-      "купил AAVE на $101"
+      "SOL: стоп-лосс (-2.79%)"
      ],
-     "ts": 1798721074,
-     "equity": 1007.6,
-     "bench_hold": 869.18,
-     "basket_hold": 935.34
+     "ts": 1798733743,
+     "equity": 998.32,
+     "bench_hold": 844.03,
+     "basket_hold": 904.03
     },
     "rules": {
-     "log": [],
-     "ts": 1798721074,
-     "equity": 988.88,
-     "bench_hold": 869.18,
-     "basket_hold": 935.34
+     "log": [
+      "AAVE: стоп-лосс (-3.89%)",
+      "купил ATOM на $287"
+     ],
+     "ts": 1798733743,
+     "equity": 956.7,
+     "bench_hold": 844.03,
+     "basket_hold": 904.03
     }
    }
   },
   "stocks": {
-   "session_open": false,
+   "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798721074,
-     "equity": 1010.95,
-     "bench_hold": 1014.05,
-     "basket_hold": 1036.27
+     "log": [
+      "AMZN: вышел срок удержания (-1.81%)",
+      "V: стоп-лосс (-2.29%)"
+     ],
+     "ts": 1798733743,
+     "equity": 1005.55,
+     "bench_hold": 1003.5,
+     "basket_hold": 1024.63
     },
     "rules": {
      "log": [],
-     "ts": 1798721074,
+     "ts": 1798733743,
      "equity": 1021.95,
-     "bench_hold": 1014.05,
-     "basket_hold": 1036.27
+     "bench_hold": 1003.5,
+     "basket_hold": 1024.63
     }
    }
   }
