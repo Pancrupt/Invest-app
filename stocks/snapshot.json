@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798677887,
- "generated_at_iso": "2026-12-31 00:44 UTC",
+ "generated_at": 1798678735,
+ "generated_at_iso": "2026-12-31 00:58 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -259,9 +259,9 @@
   "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
   "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
   "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
-  "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
   "Why Cisco Stock Bumped Higher Today",
   "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
+  "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
   "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
   "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
   "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 56.5
+    "held_h": 56.7
    },
    {
     "symbol": "V",
@@ -301,7 +301,7 @@
     "weight_pct": 14.9,
     "stop": 436.98199999999997,
     "tp": 461.50649999999996,
-    "held_h": 8.0
+    "held_h": 8.2
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 4.0
+    "held_h": 4.2
    }
   ],
   "max_positions": 3,
