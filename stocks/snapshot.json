@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798703485,
- "generated_at_iso": "2026-12-31 07:51 UTC",
+ "generated_at": 1798706588,
+ "generated_at_iso": "2026-12-31 08:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -257,6 +257,7 @@
   "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
   "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
   "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
+  "Procter & Gamble Is the Top Consumer Stock in Vanguard's High Dividend Yield ETF. Is It a Buy for 2027?",
   "VanEck Reveals 6 Stocks To Watch For 2027",
   "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
   "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
@@ -276,8 +277,7 @@
   "Uber Stock's Dip Record Favors Buyers Who Hold On",
   "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
   "New Year’s Day 2027: What’s open & what’s closed?",
-  "Here’s the 1 ETF I Would Put $1,000 Into This January",
-  "Palantir Stock Climbs to an Intraday All-Time High"
+  "Here’s the 1 ETF I Would Put $1,000 Into This January"
  ],
  "portfolio": {
   "cash": 657.84,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 63.6
+    "held_h": 64.5
    },
    {
     "symbol": "V",
@@ -301,7 +301,7 @@
     "weight_pct": 14.9,
     "stop": 436.98199999999997,
     "tp": 461.50649999999996,
-    "held_h": 15.1
+    "held_h": 16.0
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 11.1
+    "held_h": 12.0
    }
   ],
   "max_positions": 3,
