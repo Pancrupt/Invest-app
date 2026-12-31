@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798692297,
- "generated_at_iso": "2026-12-31 04:44 UTC",
+ "generated_at": 1798703485,
+ "generated_at_iso": "2026-12-31 07:51 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -35,7 +35,7 @@
    "ret_1h_pct": 0.05,
    "ret_24h_pct": -1.42,
    "ret_7d_pct": -3.3,
-   "rsi14_1h": 32.5,
+   "rsi14_1h": 32.6,
    "atr1h_pct": 0.39,
    "vs_sma50h_pct": -0.57,
    "vs_sma200h_pct": -1.32,
@@ -60,7 +60,7 @@
    "ret_24h_pct": -4.54,
    "ret_7d_pct": -9.77,
    "rsi14_1h": 19.3,
-   "atr1h_pct": 0.89,
+   "atr1h_pct": 0.88,
    "vs_sma50h_pct": -1.73,
    "vs_sma200h_pct": -2.38,
    "volume_24h_vs_avg": 0.54,
@@ -97,9 +97,9 @@
    "ret_7d_pct": 19.8,
    "rsi14_1h": 15.9,
    "atr1h_pct": 0.59,
-   "vs_sma50h_pct": -2.64,
+   "vs_sma50h_pct": -2.63,
    "vs_sma200h_pct": 6.72,
-   "volume_24h_vs_avg": 0.57,
+   "volume_24h_vs_avg": 0.56,
    "pct_below_7d_high": 5.59
   },
   "TSLA": {
@@ -116,11 +116,11 @@
   },
   "AMD": {
    "price": 473.049988,
-   "ret_1h_pct": 0.11,
+   "ret_1h_pct": 0.17,
    "ret_24h_pct": -3.09,
    "ret_7d_pct": 18.86,
-   "rsi14_1h": 35.8,
-   "atr1h_pct": 1.09,
+   "rsi14_1h": 36.0,
+   "atr1h_pct": 1.1,
    "vs_sma50h_pct": -1.87,
    "vs_sma200h_pct": 4.0,
    "volume_24h_vs_avg": 0.47,
@@ -133,7 +133,7 @@
    "ret_7d_pct": 30.96,
    "rsi14_1h": 21.0,
    "atr1h_pct": 0.75,
-   "vs_sma50h_pct": -0.4,
+   "vs_sma50h_pct": -0.41,
    "vs_sma200h_pct": 12.9,
    "volume_24h_vs_avg": 0.51,
    "pct_below_7d_high": 3.04
@@ -216,7 +216,7 @@
    "ret_24h_pct": -8.78,
    "ret_7d_pct": -9.39,
    "rsi14_1h": 24.7,
-   "atr1h_pct": 1.35,
+   "atr1h_pct": 1.36,
    "vs_sma50h_pct": -3.21,
    "vs_sma200h_pct": -6.72,
    "volume_24h_vs_avg": 0.63,
@@ -248,26 +248,28 @@
   }
  },
  "news": [
+  "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+  "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+  "Michael Burry sends a strong signal to Nvidia stock investors",
+  "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+  "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
   "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+  "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
   "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
   "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
-  "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
-  "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
-  "Why AI hardware wins or loses before customers ever use it",
-  "Nvidia-linked stock hits 52-week high despite declining revenue",
+  "VanEck Reveals 6 Stocks To Watch For 2027",
   "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-  "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
-  "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
-  "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
-  "Why Akamai Technologies Stock Was a Winner on Wednesday",
+  "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+  "The Smartest Dividend Stocks to Buy With $2,000 Right Now",
   "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
   "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
   "SentinelOne (S) Smashes Record Ahead of 2027",
   "Why BlackBerry (BB) Just Hit a New High Ahead of 2027",
   "AvePoint (AVPT) Just Surged to All-Time High Ahead of 2027. Here’s Why",
-  "Hackers Are Coming for AI’s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft",
-  "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+  "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+  "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
   "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+  "Why AI hardware wins or loses before customers ever use it",
   "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
   "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
   "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
@@ -275,9 +277,7 @@
   "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
   "New Year’s Day 2027: What’s open & what’s closed?",
   "Here’s the 1 ETF I Would Put $1,000 Into This January",
-  "Palantir Stock Climbs to an Intraday All-Time High",
-  "Michael Burry Shorted Palantir Stock at $208. It Just Hit a One-Year High",
-  "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers"
+  "Palantir Stock Climbs to an Intraday All-Time High"
  ],
  "portfolio": {
   "cash": 657.84,
@@ -291,7 +291,7 @@
     "weight_pct": 10.0,
     "stop": 267.50079999999997,
     "tp": 281.69471999999996,
-    "held_h": 60.5
+    "held_h": 63.6
    },
    {
     "symbol": "V",
@@ -301,7 +301,7 @@
     "weight_pct": 14.9,
     "stop": 436.98199999999997,
     "tp": 461.50649999999996,
-    "held_h": 12.0
+    "held_h": 15.1
    },
    {
     "symbol": "PLTR",
@@ -311,7 +311,7 @@
     "weight_pct": 10.0,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 8.0
+    "held_h": 11.1
    }
   ],
   "max_positions": 3,
