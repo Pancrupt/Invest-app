@@ -1,5 +1,5 @@
 {
- "ts": 1798735376,
+ "ts": 1798735457,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,19 @@
    "books": {
     "ai": {
      "log": [
-      "AAVE: стоп-лосс (-3.79%)"
+      "купил NEAR на $100"
      ],
-     "ts": 1798735376,
-     "equity": 997.8,
-     "bench_hold": 838.24,
-     "basket_hold": 898.15
+     "ts": 1798735457,
+     "equity": 997.65,
+     "bench_hold": 838.29,
+     "basket_hold": 898.56
     },
     "rules": {
      "log": [],
-     "ts": 1798735376,
-     "equity": 951.3,
-     "bench_hold": 838.24,
-     "basket_hold": 898.15
+     "ts": 1798735457,
+     "equity": 951.43,
+     "bench_hold": 838.29,
+     "basket_hold": 898.56
     }
    }
   },
@@ -29,17 +29,17 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798735376,
-     "equity": 1005.41,
-     "bench_hold": 1002.84,
-     "basket_hold": 1024.13
+     "ts": 1798735457,
+     "equity": 1005.39,
+     "bench_hold": 1002.75,
+     "basket_hold": 1024.03
     },
     "rules": {
      "log": [],
-     "ts": 1798735376,
+     "ts": 1798735457,
      "equity": 1021.95,
-     "bench_hold": 1002.84,
-     "basket_hold": 1024.13
+     "bench_hold": 1002.75,
+     "basket_hold": 1024.03
     }
    }
   }
