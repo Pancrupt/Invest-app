@@ -1,45 +1,47 @@
 {
- "ts": 1798663481,
+ "ts": 1798677782,
  "markets": {
   "crypto": {
    "session_open": true,
    "errors": [],
    "books": {
     "ai": {
-     "log": [],
-     "ts": 1798663481,
-     "equity": 999.53,
-     "bench_hold": 823.34,
-     "basket_hold": 890.16
+     "log": [
+      "BTC: тейк-профит (+3.24%)"
+     ],
+     "ts": 1798677782,
+     "equity": 1005.84,
+     "bench_hold": 867.05,
+     "basket_hold": 925.71
     },
     "rules": {
      "log": [],
-     "ts": 1798663481,
-     "equity": 956.0,
-     "bench_hold": 823.34,
-     "basket_hold": 890.16
+     "ts": 1798677782,
+     "equity": 982.58,
+     "bench_hold": 867.05,
+     "basket_hold": 925.71
     }
    }
   },
   "stocks": {
-   "session_open": true,
+   "session_open": false,
    "errors": [],
    "books": {
     "ai": {
-     "log": [
-      "купил PLTR на $101"
-     ],
-     "ts": 1798663481,
-     "equity": 1010.69,
-     "bench_hold": 1014.19,
-     "basket_hold": 1036.06
+     "log": [],
+     "ts": 1798677782,
+     "equity": 1010.95,
+     "bench_hold": 1014.05,
+     "basket_hold": 1036.27
     },
     "rules": {
-     "log": [],
-     "ts": 1798663481,
+     "log": [
+      "PLTR: рынок закрыт"
+     ],
+     "ts": 1798677782,
      "equity": 1021.95,
-     "bench_hold": 1014.19,
-     "basket_hold": 1036.06
+     "bench_hold": 1014.05,
+     "basket_hold": 1036.27
     }
    }
   }
