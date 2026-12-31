@@ -1,5 +1,5 @@
 {
- "ts": 1798677782,
+ "ts": 1798677887,
  "markets": {
   "crypto": {
    "session_open": true,
@@ -7,19 +7,19 @@
    "books": {
     "ai": {
      "log": [
-      "BTC: тейк-профит (+3.24%)"
+      "купил SOL на $151"
      ],
-     "ts": 1798677782,
-     "equity": 1005.84,
-     "bench_hold": 867.05,
-     "basket_hold": 925.71
+     "ts": 1798677887,
+     "equity": 1005.61,
+     "bench_hold": 867.85,
+     "basket_hold": 926.08
     },
     "rules": {
      "log": [],
-     "ts": 1798677782,
-     "equity": 982.58,
-     "bench_hold": 867.05,
-     "basket_hold": 925.71
+     "ts": 1798677887,
+     "equity": 982.5,
+     "bench_hold": 867.85,
+     "basket_hold": 926.08
     }
    }
   },
@@ -29,7 +29,7 @@
    "books": {
     "ai": {
      "log": [],
-     "ts": 1798677782,
+     "ts": 1798677887,
      "equity": 1010.95,
      "bench_hold": 1014.05,
      "basket_hold": 1036.27
@@ -38,7 +38,7 @@
      "log": [
       "PLTR: рынок закрыт"
      ],
-     "ts": 1798677782,
+     "ts": 1798677887,
      "equity": 1021.95,
      "bench_hold": 1014.05,
      "basket_hold": 1036.27
