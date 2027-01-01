@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798792990,
- "generated_at_iso": "2027-01-01 08:43 UTC",
+ "generated_at": 1798793079,
+ "generated_at_iso": "2027-01-01 08:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
