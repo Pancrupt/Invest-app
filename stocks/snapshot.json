@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798807371,
- "generated_at_iso": "2027-01-01 12:42 UTC",
+ "generated_at": 1798807451,
+ "generated_at_iso": "2027-01-01 12:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,7 +11,7 @@
    "ret_1h_pct": 0.04,
    "ret_24h_pct": -2.07,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 25.2,
+   "rsi14_1h": 25.1,
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": -1.1,
    "vs_sma200h_pct": 0.19,
@@ -56,11 +56,11 @@
   },
   "NVDA": {
    "price": 134.850006,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -4.35,
    "ret_7d_pct": -5.11,
-   "rsi14_1h": 28.2,
-   "atr1h_pct": 0.82,
+   "rsi14_1h": 27.9,
+   "atr1h_pct": 0.81,
    "vs_sma50h_pct": -2.38,
    "vs_sma200h_pct": -3.23,
    "volume_24h_vs_avg": 0.57,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -1.83,
    "vs_sma200h_pct": -0.17,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.26
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.46,
    "vs_sma200h_pct": 5.95,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 5.9
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.72,
    "vs_sma50h_pct": -1.95,
    "vs_sma200h_pct": 10.53,
-   "volume_24h_vs_avg": 0.53,
+   "volume_24h_vs_avg": 0.52,
    "pct_below_7d_high": 4.86
   },
   "NFLX": {
@@ -259,15 +259,16 @@
   "Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?",
   "The Next Amazon Is Already Here in 2027. And It’s Trading for a Massive Discount",
   "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
-  "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
   "SoFi's 17.1 Million Members Equal About 1 in 20 Americans. How Much Room Does the Stock Have to Grow?",
   "T. Rowe Price Stock Is Down More Than 50% From Its 2021 High and Yields 5.5%. Is the Dividend Reason Enough to Buy?",
   "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
   "A Major Research Firm Says Memory Prices Are Cooling: Does That Make Micron a Sell?",
+  "How Much Further Could Take-Two Stock Fall?",
   "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
   "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
   "SpaceX Is Building Itself “Into the Next Biggest Hyperscaler,” per Dan Ives. Jim Chanos Sees a Neocloud. Who’s Right?",
-  "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027.",
+  "Google’s AI Overviews Will “Monetize Just as Well” as Core Search, Analyst Says. That’s Great News for Alphabet",
+  "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
   "Eli Lilly Dropped by 5% Over a Month: This Analyst Says 33% Gains Are Coming Despite Broader Patient and Payer Access",
   "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
   "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach",
@@ -276,8 +277,7 @@
   "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?",
   "Crypto Hackers Ended 2026 With Their Busiest Month of the Year",
   "Does Eli Lilly (LLY) New Obesity Savings Push Change The Growth Story?",
-  "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-  "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)"
+  "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall"
  ],
  "portfolio": {
   "cash": 906.33,
