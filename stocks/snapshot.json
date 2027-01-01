@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798764289,
- "generated_at_iso": "2027-01-01 00:44 UTC",
+ "generated_at": 1798774948,
+ "generated_at_iso": "2027-01-01 03:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,11 +11,11 @@
    "ret_1h_pct": 0.04,
    "ret_24h_pct": -2.07,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 25.1,
+   "rsi14_1h": 25.2,
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": -1.1,
    "vs_sma200h_pct": 0.19,
-   "volume_24h_vs_avg": 1.55,
+   "volume_24h_vs_avg": 0.81,
    "pct_below_7d_high": 2.48
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.4,
    "vs_sma50h_pct": -1.39,
    "vs_sma200h_pct": 1.15,
-   "volume_24h_vs_avg": 1.02,
+   "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 3.16
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.42,
    "vs_sma50h_pct": -1.23,
    "vs_sma200h_pct": -1.93,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.61,
    "pct_below_7d_high": 6.57
   },
   "MSFT": {
@@ -51,19 +51,19 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -0.62,
    "vs_sma200h_pct": -1.43,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.54,
    "pct_below_7d_high": 9.44
   },
   "NVDA": {
    "price": 134.850006,
-   "ret_1h_pct": 0.01,
+   "ret_1h_pct": 0.05,
    "ret_24h_pct": -4.35,
    "ret_7d_pct": -5.11,
-   "rsi14_1h": 27.9,
-   "atr1h_pct": 0.81,
+   "rsi14_1h": 28.2,
+   "atr1h_pct": 0.82,
    "vs_sma50h_pct": -2.38,
    "vs_sma200h_pct": -3.23,
-   "volume_24h_vs_avg": 0.77,
+   "volume_24h_vs_avg": 0.57,
    "pct_below_7d_high": 18.64
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -1.83,
    "vs_sma200h_pct": -0.17,
-   "volume_24h_vs_avg": 0.67,
+   "volume_24h_vs_avg": 0.65,
    "pct_below_7d_high": 7.26
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.46,
    "vs_sma200h_pct": 5.95,
-   "volume_24h_vs_avg": 0.59,
+   "volume_24h_vs_avg": 0.6,
    "pct_below_7d_high": 5.9
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.72,
    "vs_sma50h_pct": -1.95,
    "vs_sma200h_pct": 10.53,
-   "volume_24h_vs_avg": 0.63,
+   "volume_24h_vs_avg": 0.53,
    "pct_below_7d_high": 4.86
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.31,
    "vs_sma50h_pct": -1.09,
    "vs_sma200h_pct": -1.83,
-   "volume_24h_vs_avg": 0.66,
+   "volume_24h_vs_avg": 0.54,
    "pct_below_7d_high": 8.06
   },
   "V": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.42,
    "vs_sma50h_pct": -0.65,
    "vs_sma200h_pct": -2.98,
-   "volume_24h_vs_avg": 0.52,
+   "volume_24h_vs_avg": 0.48,
    "pct_below_7d_high": 9.39
   },
   "PLTR": {
@@ -248,36 +248,36 @@
   }
  },
  "news": [
+  "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+  "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+  "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
   "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
   "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
   "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
   "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
   "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
   "3 Tech Giants to Buy in January and Hold for 20 Years",
-  "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+  "Quanta Services' $63.7 Billion Backlog, Explained",
+  "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+  "Why JetBlue Stock Dived by Almost 14% Today",
   "Why Savara Stock Flatlined on Thursday",
   "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-  "Anthropic's privacy problem just hit Wall Street",
   "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
   "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems",
-  "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
-  "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
-  "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
-  "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+  "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
   "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+  "Does Eli Lilly (LLY) New Obesity Savings Push Change The Growth Story?",
+  "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+  "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+  "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
   "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
   "Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
   "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
   "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
-  "Palantir Stock at a Record High: Strong Business, Steep Price",
-  "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
-  "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
-  "CORRECTION – JPMorgan Asset Management (Canada) Inc.",
+  "KKR Real Estate Finance Trust (KREF) Stock Fair Value Moves Lower As Analysts Turn Cautious",
   "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
   "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
-  "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle",
-  "3 US Bank Stocks With Earnings Leverage to Higher Long Term Yields",
-  "What Was the Best Bet of 2026? One Founder Says It Was Shorting Altcoins"
+  "3 US Bank Stocks With Earnings Leverage to Higher Long Term Yields"
  ],
  "portfolio": {
   "cash": 906.33,
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 28.0
+    "held_h": 31.0
    }
   ],
   "max_positions": 3,
