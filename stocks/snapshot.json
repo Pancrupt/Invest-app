@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798764204,
- "generated_at_iso": "2027-01-01 00:43 UTC",
+ "generated_at": 1798764289,
+ "generated_at_iso": "2027-01-01 00:44 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,11 +11,11 @@
    "ret_1h_pct": 0.04,
    "ret_24h_pct": -2.07,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 25.2,
+   "rsi14_1h": 25.1,
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": -1.1,
    "vs_sma200h_pct": 0.19,
-   "volume_24h_vs_avg": 1.24,
+   "volume_24h_vs_avg": 1.55,
    "pct_below_7d_high": 2.48
   },
   "QQQ": {
@@ -27,7 +27,7 @@
    "atr1h_pct": 0.4,
    "vs_sma50h_pct": -1.39,
    "vs_sma200h_pct": 1.15,
-   "volume_24h_vs_avg": 1.15,
+   "volume_24h_vs_avg": 1.02,
    "pct_below_7d_high": 3.16
   },
   "AAPL": {
@@ -39,7 +39,7 @@
    "atr1h_pct": 0.42,
    "vs_sma50h_pct": -1.23,
    "vs_sma200h_pct": -1.93,
-   "volume_24h_vs_avg": 0.71,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 6.57
   },
   "MSFT": {
@@ -56,14 +56,14 @@
   },
   "NVDA": {
    "price": 134.850006,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -4.35,
    "ret_7d_pct": -5.11,
-   "rsi14_1h": 28.2,
-   "atr1h_pct": 0.82,
+   "rsi14_1h": 27.9,
+   "atr1h_pct": 0.81,
    "vs_sma50h_pct": -2.38,
    "vs_sma200h_pct": -3.23,
-   "volume_24h_vs_avg": 0.73,
+   "volume_24h_vs_avg": 0.77,
    "pct_below_7d_high": 18.64
   },
   "AMZN": {
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -1.83,
    "vs_sma200h_pct": -0.17,
-   "volume_24h_vs_avg": 0.68,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.26
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.46,
    "vs_sma200h_pct": 5.95,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 5.9
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.72,
    "vs_sma50h_pct": -1.95,
    "vs_sma200h_pct": 10.53,
-   "volume_24h_vs_avg": 0.53,
+   "volume_24h_vs_avg": 0.63,
    "pct_below_7d_high": 4.86
   },
   "NFLX": {
@@ -159,7 +159,7 @@
    "atr1h_pct": 0.31,
    "vs_sma50h_pct": -1.09,
    "vs_sma200h_pct": -1.83,
-   "volume_24h_vs_avg": 0.63,
+   "volume_24h_vs_avg": 0.66,
    "pct_below_7d_high": 8.06
   },
   "V": {
@@ -195,7 +195,7 @@
    "atr1h_pct": 0.42,
    "vs_sma50h_pct": -0.65,
    "vs_sma200h_pct": -2.98,
-   "volume_24h_vs_avg": 0.58,
+   "volume_24h_vs_avg": 0.52,
    "pct_below_7d_high": 9.39
   },
   "PLTR": {
@@ -231,7 +231,7 @@
    "atr1h_pct": 0.59,
    "vs_sma50h_pct": -2.55,
    "vs_sma200h_pct": -6.24,
-   "volume_24h_vs_avg": 0.96,
+   "volume_24h_vs_avg": 0.95,
    "pct_below_7d_high": 16.09
   },
   "ASML": {
