@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798836278,
- "generated_at_iso": "2027-01-01 20:44 UTC",
+ "generated_at": 1798836415,
+ "generated_at_iso": "2027-01-01 20:46 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -280,37 +280,13 @@
   "3 Rare Earth Stocks as US Supply Chains Shift Away From China"
  ],
  "portfolio": {
-  "cash": 906.33,
-  "equity": 1006.23,
-  "positions": [
-   {
-    "symbol": "PLTR",
-    "entry": 212.8113525,
-    "now": 210.5399932861328,
-    "pnl_pct": -1.07,
-    "weight_pct": 9.9,
-    "stop": 206.32385,
-    "tp": 223.34025000000003,
-    "held_h": 48.0
-   }
-  ],
+  "cash": 1006.08,
+  "equity": 1006.08,
+  "positions": [],
   "max_positions": 3,
   "max_position_pct": 30.0
  },
  "recent_trades": [
-  {
-   "ts": 1798301612,
-   "side": "sell",
-   "symbol": "NFLX",
-   "price": 65.52541792297363,
-   "qty": 1.5871733275802011,
-   "usd": 104.0001956058894,
-   "fee": 0.1040001956058894,
-   "pnl": 2.4189103198566784,
-   "pnl_pct": 2.3836963293816713,
-   "reason": "вышел срок удержания",
-   "held_h": 73.4
-  },
   {
    "ts": 1798474537,
    "side": "buy",
@@ -412,6 +388,19 @@
    "pnl_pct": -2.2936572203897807,
    "reason": "стоп-лосс",
    "held_h": 23.5
+  },
+  {
+   "ts": 1798836415,
+   "side": "sell",
+   "symbol": "PLTR",
+   "price": 210.43472328948977,
+   "qty": 0.47451988026805225,
+   "usd": 99.8554596995694,
+   "fee": 0.0998554596995694,
+   "pnl": -1.3286975699222268,
+   "pnl_pct": -1.3144450187947143,
+   "reason": "вышел срок удержания",
+   "held_h": 48.0
   }
  ],
  "rules": {
