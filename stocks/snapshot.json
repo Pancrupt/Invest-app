@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798774948,
- "generated_at_iso": "2027-01-01 03:42 UTC",
+ "generated_at": 1798778607,
+ "generated_at_iso": "2027-01-01 04:43 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -11,7 +11,7 @@
    "ret_1h_pct": 0.04,
    "ret_24h_pct": -2.07,
    "ret_7d_pct": 3.38,
-   "rsi14_1h": 25.2,
+   "rsi14_1h": 25.1,
    "atr1h_pct": 0.28,
    "vs_sma50h_pct": -1.1,
    "vs_sma200h_pct": 0.19,
@@ -56,11 +56,11 @@
   },
   "NVDA": {
    "price": 134.850006,
-   "ret_1h_pct": 0.05,
+   "ret_1h_pct": 0.01,
    "ret_24h_pct": -4.35,
    "ret_7d_pct": -5.11,
-   "rsi14_1h": 28.2,
-   "atr1h_pct": 0.82,
+   "rsi14_1h": 27.9,
+   "atr1h_pct": 0.81,
    "vs_sma50h_pct": -2.38,
    "vs_sma200h_pct": -3.23,
    "volume_24h_vs_avg": 0.57,
@@ -87,7 +87,7 @@
    "atr1h_pct": 0.54,
    "vs_sma50h_pct": -1.83,
    "vs_sma200h_pct": -0.17,
-   "volume_24h_vs_avg": 0.65,
+   "volume_24h_vs_avg": 0.67,
    "pct_below_7d_high": 7.26
   },
   "META": {
@@ -99,7 +99,7 @@
    "atr1h_pct": 0.57,
    "vs_sma50h_pct": -2.46,
    "vs_sma200h_pct": 5.95,
-   "volume_24h_vs_avg": 0.6,
+   "volume_24h_vs_avg": 0.59,
    "pct_below_7d_high": 5.9
   },
   "TSLA": {
@@ -135,7 +135,7 @@
    "atr1h_pct": 0.72,
    "vs_sma50h_pct": -1.95,
    "vs_sma200h_pct": 10.53,
-   "volume_24h_vs_avg": 0.53,
+   "volume_24h_vs_avg": 0.52,
    "pct_below_7d_high": 4.86
   },
   "NFLX": {
@@ -248,6 +248,7 @@
   }
  },
  "news": [
+  "China just handed Tesla a battery problem",
   "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
   "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
   "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
@@ -256,7 +257,6 @@
   "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
   "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
   "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-  "3 Tech Giants to Buy in January and Hold for 20 Years",
   "Quanta Services' $63.7 Billion Backlog, Explained",
   "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
   "Why JetBlue Stock Dived by Almost 14% Today",
@@ -266,6 +266,7 @@
   "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems",
   "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
   "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+  "Crypto Hackers Ended 2026 With Their Busiest Month of the Year",
   "Does Eli Lilly (LLY) New Obesity Savings Push Change The Growth Story?",
   "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
   "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
@@ -273,7 +274,6 @@
   "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
   "Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
   "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-  "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
   "KKR Real Estate Finance Trust (KREF) Stock Fair Value Moves Lower As Analysts Turn Cautious",
   "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
   "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 31.0
+    "held_h": 32.0
    }
   ],
   "max_positions": 3,
