@@ -1,8 +1,8 @@
 {
  "market": "stocks",
  "title": "Акции США",
- "generated_at": 1798806716,
- "generated_at_iso": "2027-01-01 12:31 UTC",
+ "generated_at": 1798807371,
+ "generated_at_iso": "2027-01-01 12:42 UTC",
  "session_open": false,
  "benchmark": "SPY",
  "features": {
@@ -291,7 +291,7 @@
     "weight_pct": 9.9,
     "stop": 206.32385,
     "tp": 223.34025000000003,
-    "held_h": 39.8
+    "held_h": 40.0
    }
   ],
   "max_positions": 3,
