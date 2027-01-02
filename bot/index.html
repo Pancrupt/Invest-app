@@ -50,7 +50,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const when = ts => new Date(ts * 1000).toLocaleString("ru-RU", {day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
 function maxDD(arr) { let peak = -1, dd = 0; for (const v of arr) { peak = Math.max(peak, v); dd = Math.min(dd, pct(v, peak)); } return dd; }
 function stats(eq, trades, start) {
-  const sells = trades.filter(t => t.side === "sell"), wins = sells.filter(t => t.pnl > 0);
+  const sells = trades.filter(t => t.side === "sell" || t.side === "cover"), wins = sells.filter(t => t.pnl > 0);
   const last = eq.length ? eq[eq.length - 1].equity : start;
   return { ret: pct(last, start), dd: maxDD(eq.map(e => e.equity)), n: sells.length, win: sells.length ? wins.length / sells.length * 100 : null, fees: trades.reduce((s, t) => s + (t.fee || 0), 0) };
 }
@@ -79,7 +79,7 @@ async function render(m) {
     ${last ? `<p><b>${esc(last.summary)}</b></p>${roles}` : `<p class="note">Сеанс Claude ещё не принимал решений.</p>`}</div>
   <div class="card"><h3 style="margin-top:0">Сделки</h3><div class="scroll"><table>
     <tr><th>Когда</th><th>Счёт</th><th>Сделка</th><th>Цена</th><th>Итог</th><th>Причина</th></tr>
-    ${trades.map(t => `<tr><td>${when(t.ts)}</td><td>${t.who}</td><td>${t.side === "buy" ? "купил" : "продал"} ${esc(t.symbol)}</td><td>${t.price.toPrecision(6)}</td><td class="${t.pnl != null ? cls(t.pnl) : ""}">${t.pnl != null ? fmt(t.pnl_pct) : "—"}</td><td>${esc(t.reason)}</td></tr>`).join("") || `<tr><td colspan="6" class="note">Сделок пока нет</td></tr>`}
+    ${trades.map(t => `<tr><td>${when(t.ts)}</td><td>${t.who}</td><td>${({buy: "купил", sell: "продал", short: "шорт (CFD)", cover: "закрыл шорт"})[t.side] || t.side} ${esc(t.symbol)}</td><td>${t.price.toPrecision(6)}</td><td class="${t.pnl != null ? cls(t.pnl) : ""}">${t.pnl != null ? fmt(t.pnl_pct) : "—"}</td><td>${esc(t.reason)}</td></tr>`).join("") || `<tr><td colspan="6" class="note">Сделок пока нет</td></tr>`}
   </table></div></div>`;
   const rulesBy = new Map(eqRules.map(e => [e.ts, e.equity]));
   if (chart) chart.destroy();

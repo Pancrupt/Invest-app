@@ -36,14 +36,14 @@ def validate_orders(doc, universe):
             errs.append(f"нет поля {k}")
     for i, a in enumerate(doc.get("actions") or []):
         t, s = a.get("type"), a.get("symbol")
-        if t not in ("buy", "close"):
-            errs.append(f"actions[{i}].type должен быть buy или close")
+        if t not in ("buy", "short", "close"):
+            errs.append(f"actions[{i}].type должен быть buy, short или close")
             continue
         if s not in universe:
             errs.append(f"actions[{i}].symbol {s} не из списка тикеров")
             continue
         n = {"type": t, "symbol": s, "reason": str(a.get("reason", ""))[:300]}
-        if t == "buy":
+        if t in ("buy", "short"):
             for k, (lo, hi) in LIMITS.items():
                 if k not in a:
                     errs.append(f"actions[{i}] нет {k}")
@@ -78,6 +78,11 @@ def apply_actions(book, actions, feats, prices, now, session_open):
             continue
         usd = book.value(prices) * a["size_pct"] / 100
         p = prices[s]
+        if a["type"] == "short":
+            t = book.short(s, p, usd, p * (1 + a["stop_pct"] / 100), p * (1 - a["take_profit_pct"] / 100),
+                           a["max_hold_h"], a["reason"], now)
+            log.append(f"шорт {s} (CFD) на ${usd:.0f}" if t else f"{s}: мало кэша")
+            continue
         t = book.buy(s, p, usd, p * (1 - a["stop_pct"] / 100), p * (1 + a["take_profit_pct"] / 100),
                      a["max_hold_h"], a["reason"], now)
         log.append(f"купил {s} на ${usd:.0f}" if t else f"{s}: мало кэша")
@@ -120,7 +125,8 @@ def tick():
             "features": feats, "news": market.news(name),
             "portfolio": ai.snapshot(prices),
             "recent_trades": ai.trades[-10:],
-            "rules": {"max_positions": MAX_POSITIONS, "limits": LIMITS, "fee_pct": 0.1, "slippage_pct": 0.05},
+            "rules": {"max_positions": MAX_POSITIONS, "limits": LIMITS, "fee_pct": 0.1, "slippage_pct": 0.05,
+                      "short": "type short = CFD без плеча, стоп выше входа, цель ниже; плата за перенос — portfolio.short_funding_pct_year"},
         })
         summary["markets"][name] = msum
     save_json(os.path.join(STATE_ROOT, "last_tick.json"), summary)
