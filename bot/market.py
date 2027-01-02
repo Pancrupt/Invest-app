@@ -16,7 +16,8 @@ MARKETS = {
         "title": "Крипта",
         "benchmark": "BTC",
         "universe": ["BTC", "ETH", "SOL", "XRP", "ADA", "DOGE", "AVAX", "LINK",
-                     "DOT", "LTC", "BCH", "UNI", "ATOM", "NEAR", "AAVE"],
+                     "DOT", "LTC", "BCH", "UNI", "ATOM", "NEAR", "AAVE",
+                     "SUI", "XLM", "HBAR", "SHIB", "APT", "ARB", "FIL", "ICP"],
         "news": ["https://www.coindesk.com/arc/outboundfeeds/rss/",
                  "https://cointelegraph.com/rss",
                  "https://decrypt.co/feed"],
@@ -25,9 +26,12 @@ MARKETS = {
         "title": "Акции США",
         "benchmark": "SPY",
         "universe": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD",
-                     "AVGO", "NFLX", "JPM", "V", "COST", "LLY", "PLTR", "COIN", "UBER", "ASML"],
+                     "AVGO", "NFLX", "JPM", "V", "COST", "LLY", "PLTR", "COIN", "UBER", "ASML",
+                     # сырьё, облигации, малые компании, сектор; ETF с плечом 3× и обратные (−3×)
+                     "GLD", "SLV", "USO", "TLT", "IWM", "SMH", "TQQQ", "SQQQ", "SOXL", "SOXS"],
         "news": ["https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,AAPL,MSFT,NVDA,AMZN,GOOGL,META,TSLA&region=US&lang=en-US",
-                 "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AMD,AVGO,NFLX,JPM,V,COST,LLY,PLTR,COIN,UBER,ASML&region=US&lang=en-US"],
+                 "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AMD,AVGO,NFLX,JPM,V,COST,LLY,PLTR,COIN,UBER,ASML&region=US&lang=en-US",
+                 "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GLD,SLV,USO,TLT,IWM,SMH&region=US&lang=en-US"],
     },
 }
 
@@ -147,6 +151,19 @@ def features(cs):
 
 
 # ---------------------------------------------------------------- новости
+def sofr():
+    """Последняя ставка SOFR (% годовых) от ФРБ Нью-Йорка — нужна для платы за перенос CFD на акции.
+    None, если не удалось получить (тогда движок оставляет прошлое значение)."""
+    if mock():
+        return None
+    try:
+        r = requests.get("https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json", headers=HEADERS, timeout=20)
+        r.raise_for_status()
+        return float(r.json()["refRates"][0]["percentRate"])
+    except Exception:
+        return None
+
+
 def news(name, limit=30):
     if mock():
         return ["(mock) Fed minutes due this week", "(mock) Large ETF inflows reported"]
