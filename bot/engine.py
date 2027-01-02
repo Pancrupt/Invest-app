@@ -15,18 +15,19 @@ import time
 
 import market
 import rules
-from portfolio import MAX_POSITION_PCT, MAX_POSITIONS, STATE_ROOT, Book, load_json, save_json
+from portfolio import (AI_MAX_POSITION_PCT, AI_MAX_POSITIONS, MAX_LEVERAGE, MAX_POSITION_PCT, MAX_POSITIONS,
+                       STATE_ROOT, Book, load_json, save_json)
 
 STRATEGIES = ("ai", "rules")
 ORDER_TTL_H = {"crypto": 6, "stocks": 30}  # заявка ИИ протухает, если её не успели исполнить
-LIMITS = {"size_pct": (1, MAX_POSITION_PCT), "stop_pct": (1.5, 15), "take_profit_pct": (1.5, 60), "max_hold_h": (4, 336)}
+LIMITS = {"size_pct": (1, AI_MAX_POSITION_PCT), "stop_pct": (1.5, 15), "take_profit_pct": (1.5, 60), "max_hold_h": (4, 336)}
 
 
 def clamp(v, lo, hi):
     return max(lo, min(hi, float(v)))
 
 
-def validate_orders(doc, universe):
+def validate_orders(doc, universe, max_lev=1.0):
     """Возвращает (список ошибок, нормализованные действия). Жёсткие лимиты риска — в коде, а не в промпте."""
     errs, acts = [], []
     if not isinstance(doc, dict):
@@ -50,13 +51,24 @@ def validate_orders(doc, universe):
                     break
                 n[k] = clamp(a[k], lo, hi)
             else:
+                lev = a.get("leverage", 1)
+                try:
+                    lev = float(lev)
+                except (TypeError, ValueError):
+                    errs.append(f"actions[{i}].leverage должен быть числом")
+                    continue
+                if lev > max_lev:
+                    errs.append(f"actions[{i}].leverage {lev} больше предела {max_lev}, урезано")
+                n["leverage"] = clamp(lev, 1, max_lev)
+                if n["stop_pct"] * n["leverage"] >= 50:
+                    errs.append(f"actions[{i}]: стоп {n['stop_pct']}% × плечо {n['leverage']:g} ≥ 50% — ликвидация наступит раньше стопа")
                 acts.append(n)
             continue
         acts.append(n)
     return errs, acts
 
 
-def apply_actions(book, actions, feats, prices, now, session_open):
+def apply_actions(book, actions, feats, prices, now, session_open, max_positions=MAX_POSITIONS):
     log = []
     for a in actions:
         s = a["symbol"]
@@ -73,25 +85,28 @@ def apply_actions(book, actions, feats, prices, now, session_open):
         if s in book.state["positions"]:
             log.append(f"{s}: уже в портфеле")
             continue
-        if len(book.state["positions"]) >= MAX_POSITIONS:
-            log.append(f"{s}: лимит {MAX_POSITIONS} позиций")
+        if len(book.state["positions"]) >= max_positions:
+            log.append(f"{s}: лимит {max_positions} позиций")
             continue
         usd = book.value(prices) * a["size_pct"] / 100
         p = prices[s]
+        lev = a.get("leverage", 1)
+        lev_txt = f", плечо {lev:g}×" if lev > 1 else ""
         if a["type"] == "short":
             t = book.short(s, p, usd, p * (1 + a["stop_pct"] / 100), p * (1 - a["take_profit_pct"] / 100),
-                           a["max_hold_h"], a["reason"], now)
-            log.append(f"шорт {s} (CFD) на ${usd:.0f}" if t else f"{s}: мало кэша")
+                           a["max_hold_h"], a["reason"], now, leverage=lev)
+            log.append(f"шорт {s} (CFD) на ${usd:.0f}{lev_txt}" if t else f"{s}: мало кэша")
             continue
         t = book.buy(s, p, usd, p * (1 - a["stop_pct"] / 100), p * (1 + a["take_profit_pct"] / 100),
-                     a["max_hold_h"], a["reason"], now)
-        log.append(f"купил {s} на ${usd:.0f}" if t else f"{s}: мало кэша")
+                     a["max_hold_h"], a["reason"], now, leverage=lev)
+        log.append(f"купил {s} на ${usd:.0f}{lev_txt}" if t else f"{s}: мало кэша")
     return log
 
 
 def tick():
     now = int(time.time())
     summary = {"ts": now, "markets": {}}
+    sofr = market.sofr()
     for name, cfg in market.MARKETS.items():
         data, session_open, errors = market.load_market(name)
         if cfg["benchmark"] not in data:
@@ -105,6 +120,8 @@ def tick():
             book = Book(name, strat)
             if not book.started:
                 book.start(prices, cfg["benchmark"], now)
+            if sofr is not None:
+                book.state["sofr_pct"] = sofr
             exits = book.check_exits(data, now)
             log = [f"{t['symbol']}: {t['reason']} ({t['pnl_pct']:+.2f}%)" for t in exits]
             if strat == "rules":
@@ -125,8 +142,9 @@ def tick():
             "features": feats, "news": market.news(name),
             "portfolio": ai.snapshot(prices),
             "recent_trades": ai.trades[-10:],
-            "rules": {"max_positions": MAX_POSITIONS, "limits": LIMITS, "fee_pct": 0.1, "slippage_pct": 0.05,
-                      "short": "type short = CFD без плеча, стоп выше входа, цель ниже; плата за перенос — portfolio.short_funding_pct_year"},
+            "rules": {"max_positions": AI_MAX_POSITIONS, "max_leverage": MAX_LEVERAGE[name], "limits": LIMITS, "fee_pct": 0.1, "slippage_pct": 0.05,
+                      "short": "type short = CFD, стоп выше входа, цель ниже",
+                      "leverage": "необязательное поле buy/short, 1..max_leverage; size_pct — маржа; ликвидация при марже 50%; плата за перенос CFD — portfolio.cfd_funding_pct_year"},
         })
         summary["markets"][name] = msum
     save_json(os.path.join(STATE_ROOT, "last_tick.json"), summary)
@@ -138,7 +156,7 @@ def run_ai_orders(book, name, feats, prices, now, session_open):
     doc = load_json(path, None)
     if not doc or doc.get("id") in book.state["executed_orders"]:
         return []
-    errs, acts = validate_orders(doc, market.MARKETS[name]["universe"])
+    errs, acts = validate_orders(doc, market.MARKETS[name]["universe"], MAX_LEVERAGE[name])
     age_h = (now - int(doc.get("created_ts", now))) / 3600
     if age_h > ORDER_TTL_H[name]:
         book.state["executed_orders"].append(doc.get("id"))
@@ -146,7 +164,7 @@ def run_ai_orders(book, name, feats, prices, now, session_open):
     if not session_open and any(a["type"] for a in acts):
         return ["рынок закрыт, заявка ИИ ждёт открытия"]
     log = [f"ошибка в заявке: {e}" for e in errs]
-    log += apply_actions(book, acts, feats, prices, now, session_open)
+    log += apply_actions(book, acts, feats, prices, now, session_open, AI_MAX_POSITIONS)
     book.state["executed_orders"] = (book.state["executed_orders"] + [doc.get("id")])[-100:]
     return log
 
@@ -159,7 +177,7 @@ def validate_cli():
         if doc is None:
             print(f"{name}: orders.json нет")
             continue
-        errs, acts = validate_orders(doc, cfg["universe"])
+        errs, acts = validate_orders(doc, cfg["universe"], MAX_LEVERAGE[name])
         if "created_ts" not in doc:
             errs.append("нет поля created_ts (unix-время)")
         print(f"{name}: {len(acts)} действий, ошибок {len(errs)}")

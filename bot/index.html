@@ -79,7 +79,7 @@ async function render(m) {
     ${last ? `<p><b>${esc(last.summary)}</b></p>${roles}` : `<p class="note">Сеанс Claude ещё не принимал решений.</p>`}</div>
   <div class="card"><h3 style="margin-top:0">Сделки</h3><div class="scroll"><table>
     <tr><th>Когда</th><th>Счёт</th><th>Сделка</th><th>Цена</th><th>Итог</th><th>Причина</th></tr>
-    ${trades.map(t => `<tr><td>${when(t.ts)}</td><td>${t.who}</td><td>${({buy: "купил", sell: "продал", short: "шорт (CFD)", cover: "закрыл шорт"})[t.side] || t.side} ${esc(t.symbol)}</td><td>${t.price.toPrecision(6)}</td><td class="${t.pnl != null ? cls(t.pnl) : ""}">${t.pnl != null ? fmt(t.pnl_pct) : "—"}</td><td>${esc(t.reason)}</td></tr>`).join("") || `<tr><td colspan="6" class="note">Сделок пока нет</td></tr>`}
+    ${trades.map(t => `<tr><td>${when(t.ts)}</td><td>${t.who}</td><td>${({buy: "купил", sell: "продал", short: "шорт (CFD)", cover: "закрыл шорт"})[t.side] || t.side} ${esc(t.symbol)}${t.leverage > 1 ? " ×" + t.leverage : ""}</td><td>${t.price.toPrecision(6)}</td><td class="${t.pnl != null ? cls(t.pnl) : ""}">${t.pnl != null ? fmt(t.pnl_pct) : "—"}</td><td>${esc(t.reason)}</td></tr>`).join("") || `<tr><td colspan="6" class="note">Сделок пока нет</td></tr>`}
   </table></div></div>`;
   const rulesBy = new Map(eqRules.map(e => [e.ts, e.equity]));
   if (chart) chart.destroy();
